@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyber-audit"
+version = "0.1.0"
+description = "Auditable unseen-device N-BaIoT evaluation"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "pyarrow", "duckdb", "joblib", "psutil", "matplotlib", "streamlit", "shap"]
+
+[project.optional-dependencies]
+dev = ["pytest", "python-docx", "python-pptx"]
+
+[project.scripts]
+cyber-audit = "cyber_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "status": "draft_before_external_model_scores",
+  "authorisation": "user requested independent dataset research, download and academic strengthening",
+  "datasets": ["iot23_v2", "kitsune"],
+  "allow_external_inference": false,
+  "gates_pending": ["semantic feature identity, order, units and decay implementation", "compatible pinned extractor for IoT PCAP", "packet-to-flow label alignment with ambiguity accounting", "cross-source overlap diagnostic", "capture reset/warm-up policy frozen before scoring"],
+  "source_reference": "frozen local 81-condition protocol plus separately labelled GPU backend; never select the best source model on target labels",
+  "fitting_on_target": false,
+  "target_quantile_threshold": false,
+  "target_scaler_fitting": false,
+  "unknown_target_label": -1,
+  "default_primary_threshold": "saved source-benign higher 99th percentile; strict >",
+  "reporting": "capture-wise and equal-capture aggregate AP with prevalence, recall with FPR, worst supported benign capture; single-class unsupported metrics NA",
+  "native_data_paths": {"iot23_v2": "data/external/iot23_v2", "kitsune": "data/external/kitsune"},
+  "schema_note": "native 115-column Kitsune data are not yet verified as the ordered 115-feature source contract; native IoT-23 flow statistics are not a replacement for source packet-window statistics",
+  "new_training_backend_if_needed": "cuDF/CuPy/cuML GPU-native; no CPU estimator fallback"
+}

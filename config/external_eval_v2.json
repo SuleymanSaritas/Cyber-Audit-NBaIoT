@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "status": "label_support_correction_after_preliminary_cpu_inference_before_final_evaluation",
+  "source_fold": 1,
+  "source_fold_selection": "first lexicographic original source fold, selected before external scores; bounded pilot, not all nine source folds",
+  "seeds": [
+    17,
+    42,
+    2026
+  ],
+  "models": [
+    "lr",
+    "rf",
+    "if"
+  ],
+  "source_gpu_budget": 25000,
+  "expected_per_backend": 63,
+  "backends": [
+    "frozen sklearn CPU models",
+    "frozen cuML GPU models"
+  ],
+  "target_fit_or_tuning": false,
+  "threshold": "each saved source model's original benign higher-99th percentile, strict >",
+  "target_rows": "all aligned rows scored; -1 unknown labels excluded only from metric denominators, never feature history",
+  "capture_reset": true,
+  "warmup_rows_excluded": 0,
+  "metric_aggregation": "seed mean within capture then equal-capture macro; single-class AP/recall unsupported NA",
+  "comparability": "CPU native float64 target features, GPU transport float32 then original LR float64 computation; different trained implementations, not pure hardware timing",
+  "gates": "alignment_verification.json passed, held-out 20000x115 fixture at rtol1e-5/atol1e-5, separate metadata, PCAP framing and label accounting",
+  "no_new_estimator_fits": true,
+  "previous_profile_sha256": "f91db38fc88b83b17587fdce2b5da2f901131313fee5baa2f56d05afc39753b6",
+  "label_support_policy": "entire oversubscribed flow intervals become unknown; predictions/features untouched; final metrics reconstructed"
+}
