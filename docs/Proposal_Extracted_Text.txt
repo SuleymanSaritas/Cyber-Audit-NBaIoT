@@ -1,0 +1,263 @@
+T.C.
+BAHÇEŞEHİR UNIVERSITY
+GRADUATE SCHOOL
+DEPARTMENT OF BIG DATA ANALYTICS AND MANAGEMENT
+AUDITABLE EVALUATION OF INTRUSION DETECTION MODELS ON UNSEEN IOT DEVICES USING PUBLIC NETWORK TRAFFIC DATA
+NON-THESIS MASTER’S PROJECT PROPOSAL
+Süleyman Sarıtaş
+Student number: 1803046
+Big Data Analytics and Management
+Project advisor: Assist. Prof. Md Imran Hosen
+Expected final submission: January 2027
+ISTANBUL 2027
+
+APPROVAL PAGE
+This draft is submitted for advisor feedback. The official approval form and signatures will be completed in accordance with the programme’s requirements.
+Programme: Big Data Analytics and Management
+Student: Süleyman Sarıtaş
+Student number: 1803046
+Project title: Auditable Evaluation of Intrusion Detection Models on Unseen IoT Devices Using Public Network Traffic Data
+Supervisor: Assist. Prof. Md Imran Hosen
+Approval date and signatures: Pending
+ETHICAL CONDUCT
+This draft states the proposed ethical conduct of the project. The applicable institutional review or exemption requirements will be confirmed before the research begins.
+The research will use only the licensed public traffic dataset identified in this proposal. All sources will be acknowledged, experimental choices will be documented and anticipated outcomes will remain separate from observed results. No employer systems, bank or customer records, confidential audit findings or identifying personal information will be collected or added. Malware will not be executed and attacks will not be generated.
+The final ethical conduct declaration will be completed by the student in accordance with the university’s requirements.
+Name, surname: Süleyman Sarıtaş
+Signature: 
+Ethics review or exemption status: To be confirmed
+ABSTRACT
+AUDITABLE EVALUATION OF INTRUSION DETECTION MODELS ON UNSEEN IOT DEVICES USING PUBLIC NETWORK TRAFFIC DATA
+Sarıtaş, SüleymanBig Data Analytics and ManagementProject Advisor: Assist. Prof. Md Imran HosenJanuary 2027, 30 pages
+This project proposes a reproducible framework for evaluating intrusion detection models on IoT devices excluded from model development. It will use the public N-BaIoT benchmark and compare logistic regression, Random Forest and Isolation Forest. A validated data pipeline will convert source files into partitioned analytical tables while preserving provenance, labels and device identities for evaluation. Each outer fold will allocate separate devices to fitting, threshold calibration and testing. Hyperparameter selection will remain within the fitting devices. The evaluation will report device-level average precision, recall, false positive rates and explanation stability, with random row splitting retained only as a diagnostic reference. Processing time, memory and storage measurements will establish the implementation’s computational requirements. A local dashboard will connect results to data versions, partition manifests, model configurations and selected explanations. The anticipated contribution is an inspectable cyber audit prototype that exposes the limits of model transfer and threshold portability. No employer systems, bank data, customer information or confidential audit findings will be used. The findings will be limited to the benchmark’s laboratory devices and attack conditions; they will not establish operational effectiveness, zero-day detection or the security posture of a financial institution.
+Keywords: Cyber auditing, Intrusion detection, Device generalization, Explainability, Public data
+ÖZ
+KAMUYA AÇIK AĞ TRAFIĞI VERISIYLE GÖRÜLMEMIŞ IOT CIHAZLARINDA SALDIRI TESPIT MODELLERININ DENETLENEBILIR DEĞERLENDIRILMESI
+Sarıtaş, SüleymanBig Data Analytics and ManagementProje Danışmanı: Assist. Prof. Md Imran HosenOcak 2027, 30 sayfa
+Bu proje, model geliştirme sürecine dâhil edilmemiş IoT cihazlarında saldırı tespit modellerini değerlendirmek için tekrarlanabilir bir çerçeve önermektedir. Kamuya açık N-BaIoT veri seti kullanılarak lojistik regresyon, Random Forest ve Isolation Forest karşılaştırılacaktır. Doğrulanan veri hattı, kaynak dosyaları veri kökenini, etiketleri ve değerlendirme için cihaz kimliklerini koruyarak bölümlenmiş analitik tablolara dönüştürecektir. Her dış deney turunda model eğitimi, karar eşiği kalibrasyonu ve test için ayrı cihazlar kullanılacaktır. Hiperparametre seçimi yalnızca eğitim cihazları içinde gerçekleştirilecektir. Değerlendirmede cihaz bazında ortalama kesinlik, duyarlılık, yanlış pozitif oranı ve açıklama kararlılığı raporlanacak; rastgele satır ayrımı yalnızca tanısal karşılaştırma olarak kullanılacaktır. İşlem süresi, bellek ve depolama ölçümleri uygulamanın hesaplama gereksinimlerini ortaya koyacaktır. Yerel bir gösterge paneli, sonuçları veri sürümlerine, bölümleme kayıtlarına, model yapılandırmalarına ve seçilmiş açıklamalara bağlayacaktır. Beklenen katkı, cihazlar arası genellemenin ve eşik aktarımının sınırlarını gösteren, incelenebilir bir siber denetim prototipidir. İşveren sistemleri, banka verisi, müşteri bilgisi veya gizli denetim bulguları kullanılmayacaktır. Sonuçlar veri setinin laboratuvar cihazları ve saldırı koşullarıyla sınırlı olacak; operasyonel etkinlik, sıfırıncı gün saldırı tespiti veya bir finansal kuruluşun güvenlik seviyesi hakkında kanıt oluşturmayacaktır.
+Anahtar Kelimeler: Siber denetim, Saldırı tespiti, Cihazlar arası genelleme, Açıklanabilirlik, Açık veri
+TABLE OF CONTENTS
+Chapter 1: Introduction1
+1.1 Theoretical Framework1
+1.2 Statement of the Problem2
+1.3 Purpose of the Study2
+1.4 Hypotheses / Research Questions3
+1.5 Significance of the Study4
+1.6 Definitions4
+Chapter 2: Literature Review6
+2.1 Intrusion Detection and Evaluation Across Devices6
+2.2 Generalization and Experimental Validity6
+2.3 Baselines and Explainable Model Behaviour7
+2.4 Metrics and the Research Contribution7
+Chapter 3: Methodology8
+3.1 Research Design8
+3.2 Setting and Participants /Target Population and Participants8
+3.3 Procedures9
+3.3.1 Data Collection Instruments9
+3.3.2 Data Collection Procedures9
+3.3.3 Data Analysis Procedures10
+3.3.4 Reliability and Validity13
+3.4 Limitations14
+Chapter 4: Findings15
+Chapter 5: Discussion and Conclusions16
+5.1 Discussion of Findings for Research Questions16
+5.2 Conclusions16
+5.3 Recommendations17
+REFERENCES18
+APPENDICES19
+A. Dataset Access and Verification19
+B. Experiment and Audit Evidence Register20
+C. Project Schedule and Deliverables20
+LIST OF TABLES
+Table 1 Planned Results Without Observed Values
+Table C1 Planned Semester Schedule
+LIST OF FIGURES
+Figure 1. Device-disjoint evaluation and evidence pipeline.
+Figure 2. Device-level recall and false positive trade-offs.
+These figures are planned for the completed project; no empirical results are shown at this stage.
+LIST OF ABBREVIATIONS
+AP — Average Precision
+CC BY — Creative Commons Attribution
+CSV — Comma-Separated Values
+FPR — False Positive Rate
+IDS — Intrusion Detection System
+IoT — Internet of Things
+LOF — Local Outlier Factor
+NIST — National Institute of Standards and Technology
+PR-AUC — Area Under the Precision–Recall Curve
+ROC-AUC — Area Under the Receiver Operating Characteristic Curve
+SHAP — SHapley Additive exPlanations
+SQL — Structured Query Language
+
+Chapter 1: Introduction
+A security model may distinguish malicious from benign traffic in a familiar dataset while producing excessive false alarms on a device that was absent during training. For a cyber auditor, the relevant question is therefore not only whether a detector achieves a high average score, but whether the evidence supports its proposed use on different devices. An evaluation must make the training population, decision threshold, errors and limits of transfer visible.
+This project will develop an auditable evaluation framework for intrusion detection on unseen Internet of Things (IoT) devices. It will use the publicly available N-BaIoT dataset and compare supervised classifiers with a detector trained on benign traffic. The principal experiment will exclude an entire device from model development and then evaluate that device using a threshold established elsewhere. A reproducible data pipeline and an interactive audit dashboard will connect each reported metric to the underlying dataset version, partition and model configuration.
+The intended professional contribution is an example of independent challenge of a security analytics model. No bank systems, customer records, employer logs, confidential audit findings or institutional information will enter the study. The devices in the public laboratory benchmark do not represent Kuveyt Türk or a banking network. The project will not measure any financial institution’s security posture or certify the effectiveness of its controls.
+1.1 Theoretical Framework
+The conceptual framework combines statistical generalization, distribution shift and evidence traceability. A supervised classifier learns a relationship between features and labels under a particular training distribution. When benign behaviour or attack characteristics differ across devices, performance on a new device may change. An anomaly detector may also confuse unfamiliar legitimate behaviour with malicious activity. Device identity will therefore define an evaluation boundary, even though it will not be a predictive feature.
+Sommer and Paxson (2010) explain why operational interpretation and careful evaluation are central to machine learning for network intrusion detection. Arp et al. (2022) show how experimental pitfalls in security research can produce misleading conclusions. These perspectives motivate a protocol in which data separation, threshold selection and error interpretation receive the same attention as model fitting.
+The audit perspective concerns whether claims can be independently checked. Each result will retain data provenance, the list of excluded and included devices, preprocessing parameters, model configuration, threshold origin and evaluation denominators. NIST’s AI Risk Management Framework provides a voluntary vocabulary for documenting limitations and evaluating model performance in context (Tabassi, 2023). It will serve as a conceptual reference, not as a certification scheme or a statement of regulatory compliance.
+1.2 Statement of the Problem
+A random row split can place records from the same device and related traffic windows in both training and testing. Such a result answers a different question from whether a model transfers to a previously unseen device. Large numbers of correlated rows can also create an impression of stronger evidence than the small number of independent device environments supports.
+For cyber audit purposes, aggregate accuracy is insufficient. A model may detect most attack records while incorrectly flagging much of a new device’s benign traffic. Precision also depends on the attack prevalence in the evaluated sample, which may differ substantially from operational traffic. The practical problem is to establish a reproducible evaluation procedure that exposes these weaknesses and supports bounded conclusions.
+The project will address this problem within one public benchmark. It will evaluate transfer across devices, identify device-specific failures and document the computational cost of processing the data. It will not claim that an unseen device is equivalent to an unseen attack, a new organisation or future traffic.
+1.3 Purpose of the Study
+The aim is to design and evaluate a reproducible framework for assessing the generalization, false alarm burden and explainability of intrusion detection models on unseen IoT devices using public data.
+The objectives are to build a validated CSV-to-Parquet analytical pipeline; establish device-disjoint fitting, calibration and test partitions; compare logistic regression, Random Forest and Isolation Forest; evaluate per-device and per-attack performance at a fixed source calibration policy; produce traceable explanations and audit evidence; and measure ingestion, query and scoring costs. These objectives connect the management and analytics components of the degree to the evaluation of security controls.
+The minimum completed project will contain the full data inventory, nine device holdout evaluations for the three core models, a reproducibility package and a local audit dashboard. Small hyperparameter searches will be restricted to training devices. Local Outlier Factor, a shallow autoencoder and a Spark comparison will be optional extensions. They will not displace the core evaluation or the final report.
+1.4 Hypotheses / Research Questions
+The main research question is: How reliably do intrusion detection models distinguish malicious from benign traffic on IoT devices excluded from model development, and what evidence is needed to make that assessment auditable?
+RQ1 asks how logistic regression, Random Forest and Isolation Forest compare across held-out devices in average precision, attack recall and false positive rate. RQ2 asks whether a threshold calibrated to a one percent false positive target on a separate source device retains that behaviour on the test device. RQ3 asks how the conclusions differ from a conventional random row split and how much that comparison depends on sampling and attack coverage. RQ4 asks whether feature explanations remain consistent across devices and training seeds. RQ5 asks how data representation and batch size affect processing time and memory use.
+H1 is the primary hypothesis: Random Forest will achieve higher mean per-device average precision than logistic regression under the device-disjoint protocol. The paired difference will be computed on the same held-out devices and records. The corresponding null hypothesis is that the difference is zero or negative.
+H2 is exploratory: for Random Forest, the mean held-out-device false positive rate will exceed the nominal one percent source calibration target. The corresponding null is that the mean does not exceed that target. This hypothesis tests threshold transfer; it does not assume a bank’s acceptable false alarm rate. Results will include the device-level values and uncertainty rather than relying on a binary significance label.
+No hypothesis assumes that a complex model must win. Random row comparisons, explanation stability and engineering measurements will be identified as secondary analyses. Negative or inconclusive findings will be reported without redefining the hypotheses after test inspection.
+1.5 Significance of the Study
+The academic contribution will be an integrated, reproducible evaluation of device transfer, threshold portability and explanation stability. Neither intrusion detection nor evaluation across domains is new. The contribution is the operationalisation of these questions as an inspectable cyber audit artifact, with explicit limits on the claims supported by the benchmark.
+The data management contribution will include partitioned storage, schema validation, deterministic labels, source row identifiers, bounded training samples and batch scoring. Runtime and memory measurements will establish what the implementation can process on declared hardware. Millions of rows make this a substantive analytical workload, but do not by themselves prove that a distributed cluster is necessary.
+The professional contribution will be a reusable model review structure: data suitability, leakage checks, unseen-device performance, threshold behaviour, explanations and reproducibility. Its relevance to financial services lies in the discipline of evaluating security analytics. Any future use with employer data would require a separate authorised project and is outside this proposal.
+1.6 Definitions
+An unseen device is a device whose records are excluded from fitting, preprocessing estimation, hyperparameter selection and threshold calibration in the relevant outer fold. A calibration device is a separate device used only to set the decision threshold after model selection. Device-disjoint evaluation means that these roles do not share devices.
+An attack label is a benchmark label derived from the original directory and file structure. A false positive is a benchmark benign record classified as malicious. Average precision summarises the precision–recall curve using recall increments; it is not numerically identical to trapezoidal PR-AUC. A generalization gap is a difference between explicitly defined evaluation conditions, not automatic proof of leakage or causality.
+An audit evidence record links an analytical result to its source, transformation, partition and model. Explainability describes a model’s behaviour; it does not establish the cause of an attack or the effectiveness of an institutional control. Distribution differences between devices will not be called temporal concept drift without time-based evidence.
+Chapter 2: Literature Review
+2.1 Intrusion Detection and Evaluation Across Devices
+Meidan et al. (2018) introduced N-BaIoT using network behaviour statistics and deep autoencoders to detect botnet traffic from commercial IoT devices in a laboratory. Their evaluation trained a separate model on benign data from each device. That setting is an important distinction: learning normal behaviour from the device being assessed is not the same as transferring a detector to a device unavailable during development. The present study will evaluate the latter condition and will not present its results as a direct reproduction of the original experiment.
+Sommer and Paxson (2010) emphasise the variability of network traffic and the gap between an analytical anomaly and its operational meaning. This motivates the explicit reporting of false positives and the separation of benchmark performance from deployment claims. The original dataset is useful for a bounded experiment, while its age and laboratory setting limit claims about contemporary threats.
+2.2 Generalization and Experimental Validity
+Cantone, Marrocco, and Bria (2024) investigate generalization of intrusion detection models across datasets. Their work supports the need to test beyond the distribution used for development. This project will evaluate a narrower form of transfer within N-BaIoT: devices will change, but the collection environment and feature construction will remain shared. The two settings are related but not interchangeable.
+Recent work also investigates explicit alignment between datasets, including the variational autoencoder approach described by Saka, Selis, and Marshall (2025). Such methods show that transfer remains an active research problem. Domain adaptation will not be required here, because using target-device data during adaptation would change the proposed zero-access test condition. Any later adaptation experiment would need its own protocol.
+Arp et al. (2022) provide a broader methodological basis for inspecting security machine learning experiments. The proposed safeguards include independent data roles, training-only transformations, separation of labels from predictors, transparent sampling and disclosure of the limited number of device environments. A high score under a random split will be treated as a diagnostic reference rather than evidence of deployment readiness.
+2.3 Baselines and Explainable Model Behaviour
+Logistic regression will provide an interpretable linear baseline, and Random Forest will represent nonlinear supervised classification. Isolation Forest will provide a separate benign-only novelty detection track, following the isolation-based approach introduced by Liu, Ting, and Zhou (2008). These models answer related questions but use different training information; comparisons will explicitly identify access to attack labels.
+Local Outlier Factor may be added on a computationally bounded matched subset. For unseen observations it will use novelty mode, consistent with the implementation guidance in scikit-learn Developers (n.d.). A shallow autoencoder will be considered only after the core experiment is complete. The objective is a justified comparison, not a catalogue of algorithms.
+Lundberg and Lee (2017) provide the basis for SHAP explanations. In this project, Random Forest explanations will be linked to the exact output being explained and to a training-only background sample. Because the features contain correlated traffic statistics, attribution will be interpreted cautiously and summarised by documented feature families. Explanations will supplement performance analysis rather than substitute for it.
+2.4 Metrics and the Research Contribution
+Saito and Rehmsmeier (2015) explain the value of precision–recall evaluation for imbalanced classification. Accordingly, the project will report average precision, precision, recall and F1 alongside ROC-AUC and confusion matrices. False positive rates and counts will make the cost of unfamiliar benign behaviour visible. Performance will be reported separately for each device before aggregation.
+The contribution is a reproducible combination of device separation, threshold evaluation, data engineering and audit explanations. The literature review will continue during implementation; novelty will be assessed against closely matching protocols.
+Chapter 3: Methodology
+3.1 Research Design
+The study will use a quantitative computational design and produce a software prototype. Its primary outcome is performance under a predefined device-disjoint protocol. Secondary outcomes are sensitivity to evaluation design, explanation stability and engineering cost. All experiments will use the same public dataset release; no research participants or employer systems will be involved.
+Nine outer folds are planned, one for each device. In each fold, seven devices will supply fitting data, one will supply threshold calibration data and one will supply the final test data. Devices will be sorted by their original directory names, and the device immediately following the test device in this fixed cyclic order will serve as the calibration device. This deterministic choice will be frozen before model results are inspected.
+Hyperparameter selection will occur within the seven fitting devices using three group folds, with device identity as the group. After selection, the model will be refitted on those seven devices and its threshold established using only benign records from the calibration device. The test device will then be scored once under the locked configuration. Alternative calibration assignments will be a predefined sensitivity analysis, not a way to select favourable test results.
+3.2 Setting and Participants /Target Population and Participants
+The empirical setting is N-BaIoT, released through the UCI Machine Learning Repository under CC BY 4.0. The catalogue reports 7,062,606 records collected from nine commercial devices, with benign traffic and attacks associated with Mirai and BASHLITE. It describes 115 numerical traffic statistics and ten attack subtypes overall; this does not imply that every subtype occurs on every device (UCI Machine Learning Repository, n.d.).
+A sampled official benign CSV was inspected during proposal preparation. Its header and first 100 data rows contained 115 columns. The header includes statistical feature families such as MI_dir, H, HH, HH_jit and HpHp across several decay settings. No explicit timestamp or label column appeared in this sample. The full archive has not yet been counted or validated locally. The catalogue total is therefore a published count rather than an independently reproduced total.
+The analytical target population is the eligible records of the available benchmark devices. The unit of prediction is a feature vector, and the unit of transfer assessment is a device. The study will not treat millions of vectors as millions of independent environments. No people will be recruited, and the device population will not be described as representative of bank infrastructure or all IoT products.
+3.3 Procedures
+The workflow will preserve an immutable source layer, a validated analytical layer and a result layer. A versioned configuration will control data acquisition, partition construction, preprocessing, fitting, calibration, scoring and reporting. Each stage will produce a log and a manifest so that failures and exclusions remain inspectable.
+3.3.1 Data Collection Instruments. The source instruments are the official UCI catalogue, the downloadable dataset archive and the dataset publication. Python will orchestrate archive handling, schema checks and experiments. PyArrow and Parquet will support columnar storage; DuckDB will support quality queries and aggregates; scikit-learn will implement the core models. SHAP and a local Streamlit interface will support explanations and evidence review. Exact package versions will be pinned when implementation begins.
+The feature matrix will contain only the verified numerical predictor columns. Device identifier, archive path, source filename, row ordinal, attack subtype and binary target will be metadata. These fields will remain available for partitioning, evaluation and provenance but will be excluded from model inputs. The binary target will be zero for verified benign files and one for verified attack files. Unknown file naming patterns will be quarantined instead of assigned a guessed label.
+3.3.2 Data Collection Procedures. The dataset will be acquired from the UCI download endpoint recorded in Appendix A. Acquisition metadata will include the URL, access date, byte size, SHA-256 checksum and licence. Archive members will be inventoried before extraction, and extracted paths will be checked to remain within the intended data directory. Required RAR support will be tested during the initial feasibility milestone. No malware will be executed and no attack traffic will be generated.
+CSV files will be parsed in bounded batches, with reconciliation of source and output row counts. A stable row identifier will combine the source checksum, member path and row ordinal. The resulting Parquet tables will retain source and device metadata, while model features and labels will be selected through explicit column lists. No external datasets will be joined in the minimum scope, thereby avoiding unverified schema harmonisation or label equivalence assumptions.
+The pipeline will verify column order, numeric conversion, missing and nonfinite values, device coverage and label coverage. It will record constant features and exact feature-vector duplicates. Invalid values will be reported; where a numerical imputer is needed, its parameters will be fitted only on the applicable training fold. Variance filters, encoders and scalers will also be fitted separately within each training fold.
+For the primary comparison, exact feature-vector overlaps with calibration or test data will be removed from fitting data, and calibration overlaps with test data will be excluded from calibration. This mechanical hygiene step will use hashes only, not test labels or model performance, and its exclusions will be logged. Test records will remain unchanged. It prevents exact overlap but cannot guarantee the absence of related windows or shared laboratory artefacts. A sensitivity analysis retaining these overlaps will show the effect of the rule.
+3.3.3 Data Analysis Procedures. Exploratory analysis will report counts by device and label, attack coverage, missingness, feature distributions, correlations and duplicate rates. It will distinguish preparation checks from performance evaluation. Before fitting, the experiment register will freeze the hypotheses, device order, candidate settings, training budgets, thresholds, metrics and sensitivity analyses. Test labels will not guide feature selection or model choices.
+For logistic regression, a signed log transformation followed by standardisation will accommodate skewed values while retaining negative covariance values. All learned scaling parameters will come from training data. Random Forest will use the numerical features without a requirement for standardisation. Isolation Forest will use a documented, fixed transformation policy and only benign fitting records. Feature-family membership will be taken from the verified column names and dataset description, not inferred from model outcomes.
+The initial supervised training budget will be at most 100,000 rows per fit, selected reproducibly across fitting devices and binary classes without replacement. Device and class quotas will be balanced where data permit, with actual quotas and unused capacity reported. Logistic regression and Random Forest will use the same sampled rows. Class weights will not be added automatically on top of a balanced sample. Calibration and test sets will retain their eligible benchmark prevalence and will be scored in batches rather than downsampled for convenience.
+Logistic regression will compare regularisation strengths C of 0.1 and 1. Random Forest will use 200 trees, a minimum leaf size of five and candidate maximum depths of 12 and 24. Settings will be selected by mean per-device average precision in the inner group folds. Isolation Forest will use 200 trees and a subsample size of 256, with at most 100,000 benign fitting rows distributed across source devices. These are planned resource-conscious settings, not values known to be optimal. Three fixed random seeds will assess algorithmic and sampling variability. The pilot may reduce a computational budget before test evaluation, with the change documented.
+A no-skill reference will accompany the models. The average precision reference will be the test attack prevalence, and an always-benign classifier will illustrate the limitations of accuracy. Supervised and benign-only models will be reported as separate information settings. An optional LOF comparison will use novelty mode and the same bounded reference and test subsets as an Isolation Forest comparator; subset results will not be presented as full-archive results.
+For each fitted model, larger scores will consistently indicate greater attack suspicion. The threshold will be the conservative empirical 99th percentile of benign scores on the calibration device, with the quantile method and treatment of ties recorded. A record will be flagged only when its score exceeds the threshold. The achieved calibration false positive rate will be reported. This policy targets approximately one percent on the calibration data; it provides no guarantee of one percent on an unseen device. The threshold will not be reset using target labels or target score quantiles.
+Evaluation will report attack precision, recall, F1-score, ROC-AUC, average precision, trapezoidal PR-AUC, confusion matrices and false positive rate. Average precision will be the primary ranking metric, and the two precision–recall summaries will be labelled separately. False positives per 10,000 benign records will be reported as a rescaling of the observed rate, not as alerts per day or incidents. Attack recall will be broken down by subtype and device; missing subtypes will be marked unavailable rather than assigned zero performance.
+The primary aggregation will give each test device equal weight. Pooled metrics and class supports will be secondary, because the largest traffic files should not determine the entire conclusion. H1 will use the paired difference in average precision between Random Forest and logistic regression for each device, averaged across the predefined seeds. The full nine-device difference table, mean, median and range will be reported. A device-resampling interval may be included as a descriptive stability summary, with an explicit warning that only nine devices are available and training sets overlap across folds. No row-based significance test will treat correlated records as independent replications.
+H2 will examine Random Forest’s per-device false positive rates against the source calibration target. Recall will always be shown alongside false positives so that suppressing almost all alerts cannot be presented as successful detection. Because attack prevalence affects precision, sensitivity estimates at hypothetical prevalences of 0.1, 1 and 10 percent will use the observed true and false positive rates. These calculations assume unchanged conditional rates and will not be described as forecasts of a bank’s traffic.
+A conventional stratified random row split will be retained as a secondary diagnostic experiment, with matched training budgets and reported device and label distributions. It will be explicitly marked as allowing device overlap. Its metric difference from device-disjoint testing will be descriptive: the test composition and learning problem differ, so the comparison will not isolate a causal effect of leakage. A same-device block-based reference may be added only if its grouping assumptions can be documented. Row order alone will not be called a chronological split.
+Robustness analyses will vary source calibration targets to 0.1 and 5 percent, use an alternative predefined cyclic calibration assignment, compare training budgets of 25,000 and 100,000 rows, and inspect results after excluding the longest-decay feature group. These experiments will retain the original test boundaries. A common-attack-subtype analysis will help distinguish device transfer from differences in attack coverage. Such checks cannot remove all laboratory-specific confounding.
+Random Forest will receive global and local SHAP explanations for a fixed stratified sample of held-out predictions. The report will state the model output, background sample and explainer configuration, and verify reconstruction of the explained output within numerical tolerance. Logistic regression coefficients and standardised contributions will provide a simpler explanation reference. Isolation Forest examples will include feature deviations from benign source distributions; they will not be presented as exact SHAP attributions without a validated implementation. Feature-family ranking overlap across seeds and devices will assess stability, while correlated features will limit causal interpretation.
+Engineering measurements will cover CSV ingestion, Parquet conversion, storage size, repeated quality queries, model fitting and batch scoring. Representative workloads will use approximately 10, 50 and 100 percent of the available records with documented device coverage. Repeated query runs will distinguish first-run and warm-cache timings. Peak memory, hardware, thread count and input size will accompany runtime results. A bounded CSV query will be compared with its equivalent Parquet query. A Spark extension is optional; no distributed scalability claim will be made from a single-machine test. Inference measurements exclude packet capture and feature extraction, which are not implemented by the released feature-table workflow.
+The dashboard will display the dataset inventory, partition audit, device-by-model results, false alarm and recall trade-offs, explanation examples and engineering measurements. An exported evidence record will contain run identifier, source checksum and row identifier, test device, model version, threshold origin, prediction, benchmark label and explanation reference. It will expose failed evaluations and limitations as well as strong scores. Repeated batch runs will demonstrate a reproducible evaluation workflow, not a deployed continuous network monitoring service.
+3.3.4 Reliability and Validity. Reliability will be supported by immutable source files, pinned dependencies, fixed seeds, deterministic partition manifests, versioned configurations and saved model artifacts. Assertions will verify that fitting, calibration and test device sets are disjoint, that no metadata or target field enters the feature matrix, that row counts reconcile and that transformations are fitted on training data only. A clean rerun will reproduce aggregate metrics within declared numerical tolerance.
+Construct validity depends on measuring what the benchmark can support. Attack detection will be evaluated against the supplied laboratory labels. An unseen device test will not be relabelled as zero-day detection, cross-organisation validation or temporal drift monitoring. Local explanations will describe model behaviour without claiming to validate the underlying security event. The dashboard’s usefulness will be evaluated functionally through traceability and reproducibility; no measured benefit to professional auditors will be asserted without a separate user study.
+Internal validity threats include exact duplicates, dependent traffic windows, device and attack confounding, unequal class coverage and repeated choices after observing test results. The registered design and sensitivity analyses will address these threats without claiming to eliminate them. External validity will remain limited to the observed benchmark conditions and the small set of available devices.
+3.4 Limitations
+The benchmark was published in 2018 and represents a controlled environment and a limited set of devices and botnet behaviours. High performance would not demonstrate detection of current attacks, new device families or a real organisation’s traffic. Nine device groups provide much less independent evidence than the row count might suggest. Moreover, a model may exploit collection-specific patterns that remain shared even when devices are separated.
+The provided features summarise traffic over decay windows. The sampled CSV does not provide an explicit timestamp or capture identifier, so a defensible future-period experiment and exact reconstruction of window overlap are not currently supported. The study will therefore make no claim of measured temporal concept drift, end-to-end alert latency or live throughput. File order will be retained for provenance, not assumed to supply missing time metadata.
+Training will be resource-bounded, and some optional models may be omitted. Full data inventory and batch evaluation will be prioritised over expensive model searches. Labels describe experimental conditions rather than independently adjudicated operational incidents. No financial loss estimates, customer impact, regulatory conclusions or bank-specific security claims can be derived from this dataset.
+Chapter 4: Findings
+No model findings are available at the proposal stage. This chapter defines the planned evidence and anticipated patterns. Data acquisition checks establish limited feasibility; they do not establish detection performance.
+The first results will describe the dataset inventory and the coverage of devices and attack subtypes. Subsequent tables will report each outer fold, the achieved source calibration rate, target-device performance and model cost. The primary comparison will present Random Forest and logistic regression on identical test records. Isolation Forest will appear alongside them with its benign-only training condition clearly labelled.
+Table 1
+Planned Results Without Observed Values
+Output
+Main Measures
+Interpretation
+Device transfer
+AP, ROC-AUC, recall, F1
+Performance on each unseen device
+Threshold portability
+FPR, FP per 10,000 benign rows
+Transfer of source calibration policy
+Explanations
+Feature families and stability
+Model behaviour and its consistency
+Engineering
+Time, memory and storage
+Cost on declared hardware
+
+Anticipated findings include variation across devices, possible differences between random row and device-disjoint results, and a trade-off between attack recall and false positives. These are expectations to be tested. A linear baseline may match or outperform a nonlinear model, and a benign-only model may respond strongly to legitimate device differences. Such outcomes would remain informative for a model audit.
+Planned Figure 1. Device-disjoint evaluation and evidence pipeline. The figure will show public source files, validated analytical tables, disjoint device roles, metrics and audit evidence exports.
+Planned Figure 2. Device-level recall and false positive trade-offs. The figure will show observed device results and calibration targets after the experiments.
+Chapter 5: Discussion and Conclusions
+5.1 Discussion of Findings for Research Questions
+The discussion will interpret performance together with its evaluation boundary. For RQ1, model comparisons will focus on per-device differences and consistency rather than a single pooled score. For RQ2, threshold transfer will be judged through target false positives and recall. For RQ3, random row results will be used to explain how the evaluation question changes when devices overlap, without attributing every difference to leakage alone.
+For RQ4, explanation stability will be examined alongside feature correlation and device differences. A stable explanation may support reproducibility without proving that a feature is causally related to an attack. For RQ5, engineering conclusions will identify the tested hardware and workload; an efficient single-machine pipeline may be the appropriate result even if a cluster offers no benefit.
+The cyber audit interpretation will ask which claims a reviewer can substantiate, which depend on source-device calibration and which require additional operational evidence. Low generalization performance may justify a narrower proposed use or a recommendation for independent validation. It will not imply a vulnerability in the researcher’s employer or a finding against a commercial security product.
+5.2 Conclusions
+The expected deliverable is a reproducible prototype for evaluating intrusion detection models on unseen devices, supported by an auditable data pipeline and transparent evidence. The project will be successful if its research questions are answered with valid, inspectable experiments and appropriately bounded conclusions. Success does not require one model to achieve a predetermined score or to outperform every comparator.
+The intended contribution is the integration of public-data engineering, device-disjoint model assessment and cyber audit reporting within a feasible master’s project. The final conclusions will be written after the experiments and will distinguish observed results from proposals for future use.
+5.3 Recommendations
+Future work may evaluate newer independently licensed datasets, additional device families, documented chronological captures or target adaptation under a separately defined information policy. Any future trial in financial services would require separate authorisation, data governance and operational validation. Such work is not part of this project.
+Within the planned semester, the priority will be the nine-device core evaluation and a complete evidence package. Optional LOF, autoencoder and Spark experiments will proceed only after that milestone. If computation is constrained, training budgets will be reduced before test evaluation while retaining the disjoint protocol and full batch scoring where feasible. If a device cannot be acquired or parsed, the missing coverage will be disclosed and the claim narrowed rather than silently replacing it with a convenient subset.
+REFERENCES
+Arp, D., Quiring, E., Pendlebury, F., Warnecke, A., Pierazzi, F., Wressnegger, C., ... Rieck, K. (2022). Dos and don’ts of machine learning in computer security. In 31st USENIX Security Symposium (USENIX Security 22) (pp. 3971–3988). USENIX Association. Retrieved from https://www.usenix.org/conference/usenixsecurity22/presentation/arp
+Cantone, M., Marrocco, C., & Bria, A. (2024). Machine learning in network intrusion detection: A cross-dataset generalization study. IEEE Access, 12, 144489–144508. doi:10.1109/ACCESS.2024.3472907
+Liu, F. T., Ting, K. M., & Zhou, Z.-H. (2008). Isolation forest. In Proceedings of the Eighth IEEE International Conference on Data Mining (pp. 413–422). IEEE. doi:10.1109/ICDM.2008.17
+Lundberg, S. M., & Lee, S.-I. (2017). A unified approach to interpreting model predictions. In Advances in Neural Information Processing Systems 30 (pp. 4765–4774). Retrieved from https://papers.nips.cc/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html
+Meidan, Y., Bohadana, M., Mathov, Y., Mirsky, Y., Shabtai, A., Breitenbacher, D., & Elovici, Y. (2018). N-BaIoT—Network-based detection of IoT botnet attacks using deep autoencoders. IEEE Pervasive Computing, 17(3), 12–22. doi:10.1109/MPRV.2018.03367731
+Saito, T., & Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLOS ONE, 10(3), e0118432. doi:10.1371/journal.pone.0118432
+Saka, S., Selis, V., & Marshall, A. (2025). AlignAD-VAE: A variational autoencoder with MMD-based dataset alignment for network anomaly detection. In 2025 IEEE 24th International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom) (pp. 861–867). IEEE. doi:10.1109/Trustcom66490.2025.00100
+scikit-learn Developers. (n.d.). LocalOutlierFactor. Retrieved October 17, 2026, from https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.LocalOutlierFactor.html
+Sommer, R., & Paxson, V. (2010). Outside the closed world: On using machine learning for network intrusion detection. In 2010 IEEE Symposium on Security and Privacy (pp. 305–316). IEEE. doi:10.1109/SP.2010.25
+Tabassi, E. (2023). Artificial intelligence risk management framework (AI RMF 1.0) (NIST AI 100-1). Gaithersburg, MD: National Institute of Standards and Technology. doi:10.6028/NIST.AI.100-1
+UCI Machine Learning Repository. (n.d.). Detection of IoT botnet attacks N-BaIoT [Dataset catalogue and downloads]. Retrieved October 17, 2026, from https://doi.org/10.24432/C5RC8J
+APPENDICES
+A. Dataset Access and Verification
+Dataset publisher: UCI Machine Learning Repository. Dataset DOI: https://doi.org/10.24432/C5RC8J. Licence: Creative Commons Attribution 4.0 International. Attribution and an indication of transformations will accompany derived outputs. The dataset publication by Meidan et al. (2018) will also be acknowledged.
+Official catalogue: https://archive.ics.uci.edu/dataset/442/detection+of+iot+botnet+attacks+n+baiot
+Official archive: https://archive.ics.uci.edu/static/public/442/detection+of+iot+botnet+attacks+n+baiot.zip
+Verification on 17 October 2026: the catalogue and licence were accessible; the archive endpoint returned HTTP 200 and a ZIP signature. An official Danmini Doorbell benign CSV returned HTTP 200, and its header and first 100 records were inspected. The sampled rows had 115 columns. An official Gafgyt attack archive returned HTTP 200 and a RAR signature; its first member header identified combo.csv. Only this partial access and schema validation has been completed. Full archive integrity, total row counts, every device’s coverage and complete label mappings remain implementation checks.
+The official sample path was https://archive.ics.uci.edu/ml/machine-learning-databases/00442/Danmini_Doorbell/benign_traffic.csv. The first 100 data rows and header had SHA-256 checksum 15f2e3446a07c7ba783f07e9b06e04d34fd70fd88cf00bb38e923a123895365d. This checksum identifies the inspected sample, not the full dataset.
+The primary source schema will be checked across all members. Representative fields already observed include MI_dir_L5_weight, H_L1_mean, HH_L5_std, HH_jit_L0.1_variance and HpHp_L0.01_pcc. The derived metadata fields will include device_id, source_member, source_row, binary_target and attack_subtype. Derived fields will be documented as researcher-created and will not enter the predictor matrix.
+B. Experiment and Audit Evidence Register
+The register will fix device roles, training folds, sample identifiers, random seeds, model settings, transformations and thresholds before testing. It will log exclusions and reasons; changes prompted by test results will be marked exploratory.
+A device coverage matrix will show benign and attack support. Saved scores will link to source rows and model versions. The evidence package will retain the licence, acquisition manifest, partition checks, per-device metrics, explanations and limitations.
+Acceptance checks will confirm device separation, exclusion of metadata predictors and reconstruction of metrics from saved predictions. The dashboard will show failures alongside successful runs. No employer data or confidential findings will be included.
+C. Project Schedule and Deliverables
+The plan assumes fourteen weeks and approximately eight to ten hours per week. This is a planning assumption, not a confirmed programme requirement. A workstation with about 16 GB RAM is the initial planning target; storage and training budgets will be confirmed during the pilot. No GPU or distributed cluster is required for the core models.
+Table C1
+Planned Semester Schedule
+Weeks
+Main Work
+Completion Evidence
+1–2
+Sources, licences, archive and scope
+Verified inventory and agreed protocol
+3–4
+Ingestion, Parquet and quality checks
+Reconciled counts and data dictionary
+5–6
+Device partitions and baseline pilot
+Leakage checks and bounded runtime
+7–8
+Core model fitting and calibration
+Frozen models and threshold records
+9–10
+Held-out testing and robustness
+Per-device metrics and error analysis
+11–12
+Explanations, performance and dashboard
+Evidence exports and engineering table
+13–14
+Interpretation, writing and review
+Final report, code and presentation
+
+Deliverables will be the reproducible acquisition and preparation pipeline, Parquet schema, experiment configurations, fitted model artifacts, saved predictions, evaluation notebooks, audit dashboard, model limitations card, final report and presentation. The minimum scope takes priority over optional neural models and distributed processing.
