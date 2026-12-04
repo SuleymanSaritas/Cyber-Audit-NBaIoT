@@ -1,0 +1,1 @@
+{"status": "passed", "checks": [{"model": "lr", "max_score_difference": 0.0}, {"model": "rf", "max_score_difference": 0.0}, {"model": "if", "max_score_difference": 0.0}]}

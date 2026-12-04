@@ -1,0 +1,20 @@
+{
+  "verified_runs": 81,
+  "expected_runs": 81,
+  "status": "passed",
+  "verified_inner_folds": 81,
+  "checks": [
+    "saved-score metric reconstruction",
+    "strict threshold predictions",
+    "outer device/hash separation",
+    "matched supervised samples",
+    "benign-only IF",
+    "unique sample indices",
+    "sample budgets",
+    "model/config integrity",
+    "full test row/label preservation",
+    "calibration/test hash separation",
+    "inner fitting/validation device and hash separation"
+  ],
+  "created_utc": "2026-10-28T13:46:13.866772+00:00"
+}

@@ -1,0 +1,149 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "variant": "no_longest",
+      "model": "lr",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "no_longest",
+      "model": "rf",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "no_longest",
+      "model": "if",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "alternate_calibration",
+      "model": "lr",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "alternate_calibration",
+      "model": "rf",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "alternate_calibration",
+      "model": "if",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "retain_overlap",
+      "model": "lr",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "retain_overlap",
+      "model": "rf",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "retain_overlap",
+      "model": "if",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "holdout_mirai",
+      "model": "lr",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "holdout_mirai",
+      "model": "rf",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "holdout_mirai",
+      "model": "if",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "holdout_gafgyt",
+      "model": "lr",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "holdout_gafgyt",
+      "model": "rf",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "holdout_gafgyt",
+      "model": "if",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "random_row",
+      "model": "lr",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "random_row",
+      "model": "rf",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    },
+    {
+      "variant": "random_row",
+      "model": "if",
+      "device": 1,
+      "seed": 17,
+      "batch_rows": 50000,
+      "max_error": 0.0
+    }
+  ]
+}

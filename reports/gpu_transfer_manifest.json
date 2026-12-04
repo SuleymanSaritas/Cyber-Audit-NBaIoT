@@ -1,0 +1,8 @@
+{
+  "file": "artifacts\\gpu_transfer\\public_data.tar",
+  "bytes": 2830049280,
+  "sha256": "c54b7c623e15ea9b0eb8311d894abc584d926b42cd25fb8e2b962502d24fe492",
+  "public_data_only": true,
+  "oauth_credentials_included": false,
+  "files": 163
+}

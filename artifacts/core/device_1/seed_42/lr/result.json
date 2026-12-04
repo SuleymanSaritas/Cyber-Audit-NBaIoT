@@ -1,0 +1,159 @@
+{
+  "n": 1018298,
+  "benign": 49548,
+  "attack": 968750,
+  "tn": 49349,
+  "fp": 199,
+  "fn": 594,
+  "tp": 968156,
+  "ap": 0.999954320551508,
+  "roc_auc": 0.9996608347669383,
+  "pr_auc": 0.9999543174297675,
+  "recall": 0.9993868387096774,
+  "precision": 0.9997944968529103,
+  "f1": 0.9995906262179902,
+  "fpr": 0.004016307419068378,
+  "fp_per_10000": 40.16307419068378,
+  "attack_prevalence": 0.9513423379010859,
+  "threshold": 0.02895895199121786,
+  "undefined_reason": null,
+  "run_id": "device_1_seed_42_lr",
+  "status": "complete",
+  "device_id": 1,
+  "device_name": "Danmini_Doorbell",
+  "calibration_device": 2,
+  "fitting_devices": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "model": "lr",
+  "seed": 42,
+  "parameter": 1.0,
+  "fitting_rows": 25000,
+  "quotas": [
+    {
+      "device": 3,
+      "label": 0,
+      "eligible": 39100,
+      "sampled": 1786
+    },
+    {
+      "device": 3,
+      "label": 1,
+      "eligible": 6721,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 175240,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 1,
+      "eligible": 5062,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 0,
+      "eligible": 62154,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 1,
+      "eligible": 448402,
+      "sampled": 1786
+    },
+    {
+      "device": 6,
+      "label": 0,
+      "eligible": 98514,
+      "sampled": 1786
+    },
+    {
+      "device": 6,
+      "label": 1,
+      "eligible": 429639,
+      "sampled": 1786
+    },
+    {
+      "device": 7,
+      "label": 0,
+      "eligible": 52150,
+      "sampled": 1786
+    },
+    {
+      "device": 7,
+      "label": 1,
+      "eligible": 6125,
+      "sampled": 1786
+    },
+    {
+      "device": 8,
+      "label": 0,
+      "eligible": 46585,
+      "sampled": 1785
+    },
+    {
+      "device": 8,
+      "label": 1,
+      "eligible": 17086,
+      "sampled": 1785
+    },
+    {
+      "device": 9,
+      "label": 0,
+      "eligible": 19528,
+      "sampled": 1785
+    },
+    {
+      "device": 9,
+      "label": 1,
+      "eligible": 34132,
+      "sampled": 1785
+    }
+  ],
+  "calibration_rows": 13113,
+  "calibration_fpr": 0.009990086174025775,
+  "calibration_excluded_overlap": 0,
+  "fit_seconds": 0.8699372999999468,
+  "score_seconds": 3.5556581000000733,
+  "total_seconds": 4.428235200000017,
+  "rss_bytes": 1980174336,
+  "config_sha256": "bfe1c219acfeb9cf19c37bd7aafeb79991edfab516c0ebceee7473246bbe095e",
+  "model_sha256": "0ac08e5c8011565377393be6a048fedecdcbcd767730aa0c8e2664d712ab9cc2",
+  "inventory_sha256": "8bd03a879cc2ee9ca442732c5b76d8db8acdc5fd42d59d4652a2484231107b67",
+  "completed_utc": "2026-10-28T13:31:01.371746+00:00",
+  "subtype_recall": {
+    "gafgyt.combo": 0.9999330185203791,
+    "gafgyt.junk": 0.9996559790835283,
+    "gafgyt.scan": 0.9827129887098395,
+    "gafgyt.tcp": 0.9996201473828155,
+    "gafgyt.udp": 0.9997260895026163,
+    "mirai.ack": 1.0,
+    "mirai.scan": 1.0,
+    "mirai.syn": 1.0,
+    "mirai.udp": 1.0,
+    "mirai.udpplain": 1.0
+  },
+  "threshold_sensitivity": {
+    "0.001": {
+      "threshold": 0.7464206254424994,
+      "fpr": 0.0007063857269718253,
+      "recall": 0.9863927741935484
+    },
+    "0.05": {
+      "threshold": 0.014949230527557518,
+      "fpr": 0.00506579478485509,
+      "recall": 0.9996634838709677
+    }
+  }
+}

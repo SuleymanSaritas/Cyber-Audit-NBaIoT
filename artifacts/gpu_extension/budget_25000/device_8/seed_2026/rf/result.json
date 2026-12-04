@@ -1,0 +1,130 @@
+{
+  "n": 863056,
+  "tn": 43565,
+  "fp": 3020,
+  "fn": 33,
+  "tp": 816438,
+  "ap": 0.9999958511070854,
+  "pr_auc": 0.9999963047415598,
+  "roc_auc": 0.9999375813151419,
+  "recall": 0.9999595821529484,
+  "fpr": 0.06482773424922185,
+  "precision": 0.9963146372358315,
+  "threshold": 0.027857141569256783,
+  "budget": 25000,
+  "device_id": 8,
+  "device_name": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+  "calibration_device": 9,
+  "fitting_devices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "seed": 2026,
+  "model": "rf",
+  "parameter": 12,
+  "fit_rows": 25000,
+  "quotas": [
+    {
+      "device": 1,
+      "label": 0,
+      "eligible": 49548,
+      "sampled": 1786
+    },
+    {
+      "device": 1,
+      "label": 1,
+      "eligible": 656189,
+      "sampled": 1786
+    },
+    {
+      "device": 2,
+      "label": 0,
+      "eligible": 13113,
+      "sampled": 1786
+    },
+    {
+      "device": 2,
+      "label": 1,
+      "eligible": 13581,
+      "sampled": 1786
+    },
+    {
+      "device": 3,
+      "label": 0,
+      "eligible": 39100,
+      "sampled": 1786
+    },
+    {
+      "device": 3,
+      "label": 1,
+      "eligible": 8111,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 175240,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 1,
+      "eligible": 611262,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 0,
+      "eligible": 62154,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 1,
+      "eligible": 447628,
+      "sampled": 1786
+    },
+    {
+      "device": 6,
+      "label": 0,
+      "eligible": 98514,
+      "sampled": 1785
+    },
+    {
+      "device": 6,
+      "label": 1,
+      "eligible": 430218,
+      "sampled": 1785
+    },
+    {
+      "device": 7,
+      "label": 0,
+      "eligible": 52150,
+      "sampled": 1785
+    },
+    {
+      "device": 7,
+      "label": 1,
+      "eligible": 10981,
+      "sampled": 1785
+    }
+  ],
+  "calibration_rows": 19528,
+  "calibration_fpr": 0.009883244571896764,
+  "fit_seconds": 1.967830319000086,
+  "calibration_seconds": 0.0026819400000022142,
+  "test_seconds": 0.059657809000100315,
+  "gpu_metric_seconds": 0.010347971999863148,
+  "gpu_class": "cuml.ensemble.randomforestclassifier",
+  "prediction_array": "cupy.ndarray",
+  "feature_dtype": "float32",
+  "cpu_fallback": false,
+  "profile_sha256": "fe995527875f10e4f391b7a66316774d201f11cfd120917c2c1dd0cb726a3093",
+  "source_profile_sha256": "bf777b37f37d4ac9f77328e4e3ba2fb804f03798ea834ecd3bc75b011189296d",
+  "reused_unchanged_from": "results/budget_25000/device_8/seed_2026/rf"
+}

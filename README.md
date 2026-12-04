@@ -1,6 +1,6 @@
 # Auditable intrusion detection on unseen IoT devices
 
-S�leyman Sar�ta� � Bah�e�ehir University � Big Data Analytics and Management
+Süleyman Sarıtaş · Bahçeşehir University · Big Data Analytics and Management
 
 This repository contains the implemented research project and retained evidence summaries. It is no longer the original proposal-only scaffold. The study compares Logistic Regression, Random Forest and benign-only Isolation Forest using nine N-BaIoT devices, separate fitting/calibration/test roles and source-calibrated thresholds.
 
@@ -8,7 +8,7 @@ This repository contains the implemented research project and retained evidence 
 
 | Experiment | Retained scope |
 |---|---|
-| Primary CPU evaluation | 81 conditions: 9 devices � 3 seeds � 3 models |
+| Primary CPU evaluation | 81 conditions: 9 devices × 3 seeds × 3 models |
 | GPU budget comparison | 162 conditions, 25k and 100k training budgets |
 | Robustness | 468 evaluation records |
 | Explanations | 81 retained explanation records |
@@ -62,4 +62,3 @@ The 4 December integrity check verified 81 model hashes, source labels for saved
 Only public laboratory data are used. Device/path/row identifiers never become predictors. Mechanical overlap hygiene accesses test-feature hashes and is disclosed. AP differs from trapezoidal PR-AUC. Devices, rather than millions of correlated rows, define the transfer environments. External labels are partial, external tests use one source fold, and later adaptations are exploratory. No bank deployment, zero-day, causal explanation or certification claim is made.
 
 Third-party sources retain their original licences and attribution. This private repository does not grant additional redistribution rights.
-

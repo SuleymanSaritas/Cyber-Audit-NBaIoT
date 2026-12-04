@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "capture": "kitsune_os_scan",
+      "rows": 1697851,
+      "known_rows": 1697851,
+      "unknown_rows": 0
+    },
+    {
+      "capture": "kitsune_fuzzing",
+      "rows": 2244139,
+      "known_rows": 2244139,
+      "unknown_rows": 0
+    },
+    {
+      "capture": "iot23_CTU-Honeypot-Capture-4-1",
+      "rows": 21664,
+      "known_rows": 16747,
+      "unknown_rows": 4917,
+      "matched_unique_flows": 450,
+      "flows_matching_exact_packet_count": 317,
+      "flows_with_missing_packets": 133,
+      "packet_count_excess": 0
+    },
+    {
+      "capture": "iot23_CTU-Honeypot-Capture-5-1",
+      "rows": 398312,
+      "known_rows": 396638,
+      "unknown_rows": 1674,
+      "matched_unique_flows": 1363,
+      "flows_matching_exact_packet_count": 1083,
+      "flows_with_missing_packets": 280,
+      "packet_count_excess": 0
+    },
+    {
+      "capture": "iot23_CTU-IoT-Malware-Capture-8-1",
+      "rows": 23623,
+      "known_rows": 16677,
+      "unknown_rows": 6946,
+      "matched_unique_flows": 10403,
+      "flows_matching_exact_packet_count": 10403,
+      "flows_with_missing_packets": 0,
+      "packet_count_excess": 0
+    },
+    {
+      "capture": "iot23_CTU-IoT-Malware-Capture-20-1",
+      "rows": 50156,
+      "known_rows": 23016,
+      "unknown_rows": 27140,
+      "matched_unique_flows": 3207,
+      "flows_matching_exact_packet_count": 3207,
+      "flows_with_missing_packets": 0,
+      "packet_count_excess": 0
+    },
+    {
+      "capture": "iot23_CTU-IoT-Malware-Capture-34-1",
+      "rows": 233865,
+      "known_rows": 160824,
+      "unknown_rows": 73041,
+      "matched_unique_flows": 8880,
+      "flows_matching_exact_packet_count": 8875,
+      "flows_with_missing_packets": 5,
+      "packet_count_excess": 0
+    }
+  ],
+  "source_labels_equal_for_unique_matches": true,
+  "no_flow_exceeds_annotated_packet_support": true
+}

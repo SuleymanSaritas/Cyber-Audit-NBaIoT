@@ -1,0 +1,7 @@
+{
+  "logical_rows": 7062606,
+  "unique_vectors": 2482676,
+  "redundant_rows": 4579930,
+  "binary_label_conflicting_vectors": 0,
+  "source_inventory_sha256": "8bd03a879cc2ee9ca442732c5b76d8db8acdc5fd42d59d4652a2484231107b67"
+}

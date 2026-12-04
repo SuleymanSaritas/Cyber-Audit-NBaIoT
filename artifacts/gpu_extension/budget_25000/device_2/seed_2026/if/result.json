@@ -1,0 +1,88 @@
+{
+  "n": 835876,
+  "tn": 9139,
+  "fp": 3974,
+  "fn": 288787,
+  "tp": 533976,
+  "ap": 0.995378620698959,
+  "pr_auc": 0.9950282108126554,
+  "roc_auc": 0.7716942131493374,
+  "recall": 0.649003418967552,
+  "fpr": 0.3030580340120491,
+  "precision": 0.9926126963472441,
+  "threshold": 0.5621116161346436,
+  "budget": 25000,
+  "device_id": 2,
+  "device_name": "Ecobee_Thermostat",
+  "calibration_device": 3,
+  "fitting_devices": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "seed": 2026,
+  "model": "if",
+  "parameter": null,
+  "fit_rows": 25000,
+  "quotas": [
+    {
+      "device": 1,
+      "label": 0,
+      "eligible": 49548,
+      "sampled": 3572
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 175240,
+      "sampled": 3572
+    },
+    {
+      "device": 5,
+      "label": 0,
+      "eligible": 62154,
+      "sampled": 3572
+    },
+    {
+      "device": 6,
+      "label": 0,
+      "eligible": 98511,
+      "sampled": 3571
+    },
+    {
+      "device": 7,
+      "label": 0,
+      "eligible": 52150,
+      "sampled": 3571
+    },
+    {
+      "device": 8,
+      "label": 0,
+      "eligible": 46585,
+      "sampled": 3571
+    },
+    {
+      "device": 9,
+      "label": 0,
+      "eligible": 19528,
+      "sampled": 3571
+    }
+  ],
+  "calibration_rows": 39100,
+  "calibration_fpr": 0.00989769820971867,
+  "fit_seconds": 0.020221329000150945,
+  "calibration_seconds": 0.006182490000128382,
+  "test_seconds": 0.11991186799991738,
+  "gpu_metric_seconds": 0.01349922899999001,
+  "gpu_class": "cuml.ensemble.isolation_forest",
+  "prediction_array": "cupy.ndarray",
+  "feature_dtype": "float32",
+  "cpu_fallback": false,
+  "profile_sha256": "fe995527875f10e4f391b7a66316774d201f11cfd120917c2c1dd0cb726a3093",
+  "source_profile_sha256": "bf777b37f37d4ac9f77328e4e3ba2fb804f03798ea834ecd3bc75b011189296d",
+  "reused_unchanged_from": "results/budget_25000/device_2/seed_2026/if"
+}

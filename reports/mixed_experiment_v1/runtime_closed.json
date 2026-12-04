@@ -1,0 +1,8 @@
+{
+  "checked_utc": "2026-10-28T22:02:19.502604+00:00",
+  "session": "cyber-audit-mixed-v1",
+  "stopped": true,
+  "active_assignments": 0,
+  "usage_units_per_hour": 0,
+  "evidence": "CLI stop Session terminated; sessions No active sessions found on server; usage0.00/hr, active assignments0"
+}

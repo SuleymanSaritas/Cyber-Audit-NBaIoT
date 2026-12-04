@@ -1,0 +1,130 @@
+{
+  "n": 375222,
+  "tn": 52148,
+  "fp": 2,
+  "fn": 322,
+  "tp": 322750,
+  "ap": 0.9999801873086898,
+  "pr_auc": 0.9999803619927907,
+  "roc_auc": 0.9998697468646631,
+  "recall": 0.9990033181458003,
+  "fpr": 3.835091083413231e-05,
+  "precision": 0.9999938032916914,
+  "threshold": 0.6064484119415283,
+  "budget": 100000,
+  "device_id": 7,
+  "device_name": "Samsung_SNH_1011_N_Webcam",
+  "calibration_device": 8,
+  "fitting_devices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9
+  ],
+  "seed": 17,
+  "model": "rf",
+  "parameter": 24,
+  "fit_rows": 100000,
+  "quotas": [
+    {
+      "device": 1,
+      "label": 0,
+      "eligible": 49548,
+      "sampled": 7341
+    },
+    {
+      "device": 1,
+      "label": 1,
+      "eligible": 658755,
+      "sampled": 7341
+    },
+    {
+      "device": 2,
+      "label": 0,
+      "eligible": 13113,
+      "sampled": 7340
+    },
+    {
+      "device": 2,
+      "label": 1,
+      "eligible": 18357,
+      "sampled": 7340
+    },
+    {
+      "device": 3,
+      "label": 0,
+      "eligible": 39100,
+      "sampled": 7340
+    },
+    {
+      "device": 3,
+      "label": 1,
+      "eligible": 4578,
+      "sampled": 4578
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 175240,
+      "sampled": 7340
+    },
+    {
+      "device": 4,
+      "label": 1,
+      "eligible": 617222,
+      "sampled": 7340
+    },
+    {
+      "device": 5,
+      "label": 0,
+      "eligible": 62154,
+      "sampled": 7340
+    },
+    {
+      "device": 5,
+      "label": 1,
+      "eligible": 447719,
+      "sampled": 7340
+    },
+    {
+      "device": 6,
+      "label": 0,
+      "eligible": 98514,
+      "sampled": 7340
+    },
+    {
+      "device": 6,
+      "label": 1,
+      "eligible": 430562,
+      "sampled": 7340
+    },
+    {
+      "device": 9,
+      "label": 0,
+      "eligible": 19528,
+      "sampled": 7340
+    },
+    {
+      "device": 9,
+      "label": 1,
+      "eligible": 32818,
+      "sampled": 7340
+    }
+  ],
+  "calibration_rows": 46585,
+  "calibration_fpr": 0.008221530535580123,
+  "fit_seconds": 3.4303051610002058,
+  "calibration_seconds": 0.0037877110000863468,
+  "test_seconds": 0.027796420999948168,
+  "gpu_metric_seconds": 0.008191830999976446,
+  "gpu_class": "cuml.ensemble.randomforestclassifier",
+  "prediction_array": "cupy.ndarray",
+  "feature_dtype": "float32",
+  "cpu_fallback": false,
+  "profile_sha256": "fe995527875f10e4f391b7a66316774d201f11cfd120917c2c1dd0cb726a3093",
+  "source_profile_sha256": "bf777b37f37d4ac9f77328e4e3ba2fb804f03798ea834ecd3bc75b011189296d",
+  "reused_unchanged_from": "results/budget_100000/device_7/seed_17/rf"
+}

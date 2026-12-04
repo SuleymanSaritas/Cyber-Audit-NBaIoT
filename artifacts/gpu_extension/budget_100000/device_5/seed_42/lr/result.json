@@ -1,0 +1,129 @@
+{
+  "n": 828260,
+  "tn": 61840,
+  "fp": 314,
+  "fn": 273,
+  "tp": 765833,
+  "ap": 0.9999865229115052,
+  "pr_auc": 0.9999862400601562,
+  "roc_auc": 0.9998336941543747,
+  "recall": 0.9996436524449619,
+  "fpr": 0.005051967693149274,
+  "precision": 0.9995901569803184,
+  "threshold": 0.000892108468078629,
+  "budget": 100000,
+  "device_id": 5,
+  "device_name": "Provision_PT_737E_Security_Camera",
+  "calibration_device": 6,
+  "fitting_devices": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9
+  ],
+  "seed": 42,
+  "model": "lr",
+  "parameter": 1.0,
+  "fit_rows": 100000,
+  "quotas": [
+    {
+      "device": 1,
+      "label": 0,
+      "eligible": 49548,
+      "sampled": 7704
+    },
+    {
+      "device": 1,
+      "label": 1,
+      "eligible": 656154,
+      "sampled": 7703
+    },
+    {
+      "device": 2,
+      "label": 0,
+      "eligible": 13113,
+      "sampled": 7703
+    },
+    {
+      "device": 2,
+      "label": 1,
+      "eligible": 516786,
+      "sampled": 7703
+    },
+    {
+      "device": 3,
+      "label": 0,
+      "eligible": 39097,
+      "sampled": 7703
+    },
+    {
+      "device": 3,
+      "label": 1,
+      "eligible": 1044,
+      "sampled": 1044
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 175240,
+      "sampled": 7703
+    },
+    {
+      "device": 4,
+      "label": 1,
+      "eligible": 612046,
+      "sampled": 7703
+    },
+    {
+      "device": 7,
+      "label": 0,
+      "eligible": 52150,
+      "sampled": 7703
+    },
+    {
+      "device": 7,
+      "label": 1,
+      "eligible": 6519,
+      "sampled": 6519
+    },
+    {
+      "device": 8,
+      "label": 0,
+      "eligible": 46585,
+      "sampled": 7703
+    },
+    {
+      "device": 8,
+      "label": 1,
+      "eligible": 516525,
+      "sampled": 7703
+    },
+    {
+      "device": 9,
+      "label": 0,
+      "eligible": 19528,
+      "sampled": 7703
+    },
+    {
+      "device": 9,
+      "label": 1,
+      "eligible": 519205,
+      "sampled": 7703
+    }
+  ],
+  "calibration_rows": 98514,
+  "calibration_fpr": 0.009978277199179812,
+  "fit_seconds": 0.3963189460000649,
+  "calibration_seconds": 0.03388574900009189,
+  "test_seconds": 0.27253453200000877,
+  "gpu_metric_seconds": 0.017405241000005844,
+  "gpu_class": "cuml.linear_model.logistic_regression",
+  "prediction_array": "cupy.ndarray",
+  "feature_dtype": "float32",
+  "cpu_fallback": false,
+  "profile_sha256": "fe995527875f10e4f391b7a66316774d201f11cfd120917c2c1dd0cb726a3093",
+  "compute_dtype": "float64"
+}

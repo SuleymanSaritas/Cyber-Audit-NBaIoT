@@ -1,0 +1,11 @@
+{
+  "scenario": "A",
+  "seed": 2026,
+  "model": "rf",
+  "fit_rows": 25000,
+  "fit_seconds": 2.296413064000035,
+  "parameter": 24,
+  "gpu_class": "cuml.ensemble.randomforestclassifier",
+  "compute_dtype": "float32",
+  "profile_sha256": "687c9707e32e1d1023f70e4196aeecd26ee850d07d26046f51f966e871f60f1b"
+}

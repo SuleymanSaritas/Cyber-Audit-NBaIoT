@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "verified_runs": 162,
+  "matched_local_baseline_samples": 81,
+  "metrics_tolerance": 1e-12,
+  "all_test_rows_preserved": true,
+  "gpu_peak_util_percent": 99,
+  "gpu_peak_memory_mib": 2899,
+  "cpu_fallback": false,
+  "profile_sha256": "fe995527875f10e4f391b7a66316774d201f11cfd120917c2c1dd0cb726a3093"
+}

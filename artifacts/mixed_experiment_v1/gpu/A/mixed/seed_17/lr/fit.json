@@ -1,0 +1,11 @@
+{
+  "scenario": "A",
+  "seed": 17,
+  "model": "lr",
+  "fit_rows": 25000,
+  "fit_seconds": 2.1203072739999698,
+  "parameter": 0.1,
+  "gpu_class": "cuml.linear_model.logistic_regression",
+  "compute_dtype": "float64",
+  "profile_sha256": "687c9707e32e1d1023f70e4196aeecd26ee850d07d26046f51f966e871f60f1b"
+}

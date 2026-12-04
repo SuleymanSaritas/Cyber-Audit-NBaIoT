@@ -1,0 +1,159 @@
+{
+  "n": 836891,
+  "benign": 98514,
+  "attack": 738377,
+  "tn": 91423,
+  "fp": 7091,
+  "fn": 116,
+  "tp": 738261,
+  "ap": 0.9999950477446828,
+  "roc_auc": 0.9999630090933668,
+  "pr_auc": 0.999995251450256,
+  "recall": 0.9998428986818387,
+  "precision": 0.9904863742231859,
+  "f1": 0.995142643973394,
+  "fpr": 0.07197961711025844,
+  "fp_per_10000": 719.7961711025844,
+  "attack_prevalence": 0.8822857456944811,
+  "threshold": 0.02373809523809524,
+  "undefined_reason": null,
+  "run_id": "device_6_seed_2026_rf",
+  "status": "complete",
+  "device_id": 6,
+  "device_name": "Provision_PT_838_Security_Camera",
+  "calibration_device": 7,
+  "fitting_devices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9
+  ],
+  "model": "rf",
+  "seed": 2026,
+  "parameter": 12,
+  "fitting_rows": 25000,
+  "quotas": [
+    {
+      "device": 1,
+      "label": 0,
+      "eligible": 49548,
+      "sampled": 1786
+    },
+    {
+      "device": 1,
+      "label": 1,
+      "eligible": 658438,
+      "sampled": 1786
+    },
+    {
+      "device": 2,
+      "label": 0,
+      "eligible": 13113,
+      "sampled": 1786
+    },
+    {
+      "device": 2,
+      "label": 1,
+      "eligible": 515147,
+      "sampled": 1786
+    },
+    {
+      "device": 3,
+      "label": 0,
+      "eligible": 39097,
+      "sampled": 1786
+    },
+    {
+      "device": 3,
+      "label": 1,
+      "eligible": 4818,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 175240,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 1,
+      "eligible": 616328,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 0,
+      "eligible": 62154,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 1,
+      "eligible": 25612,
+      "sampled": 1786
+    },
+    {
+      "device": 8,
+      "label": 0,
+      "eligible": 46585,
+      "sampled": 1785
+    },
+    {
+      "device": 8,
+      "label": 1,
+      "eligible": 513876,
+      "sampled": 1785
+    },
+    {
+      "device": 9,
+      "label": 0,
+      "eligible": 19528,
+      "sampled": 1785
+    },
+    {
+      "device": 9,
+      "label": 1,
+      "eligible": 526375,
+      "sampled": 1785
+    }
+  ],
+  "calibration_rows": 52150,
+  "calibration_fpr": 0.00962607861936721,
+  "calibration_excluded_overlap": 0,
+  "fit_seconds": 2.1900205000001733,
+  "score_seconds": 3.912892600000305,
+  "total_seconds": 6.145227599999998,
+  "rss_bytes": 5784309760,
+  "config_sha256": "bfe1c219acfeb9cf19c37bd7aafeb79991edfab516c0ebceee7473246bbe095e",
+  "model_sha256": "2cdd0ee6b60a2609cadbb800da47993803ac39482911d3726f144b03cd550615",
+  "inventory_sha256": "8bd03a879cc2ee9ca442732c5b76d8db8acdc5fd42d59d4652a2484231107b67",
+  "completed_utc": "2026-10-28T13:40:20.943500+00:00",
+  "subtype_recall": {
+    "gafgyt.combo": 1.0,
+    "gafgyt.junk": 1.0,
+    "gafgyt.scan": 1.0,
+    "gafgyt.tcp": 0.9994294472350566,
+    "gafgyt.udp": 0.9993789294654971,
+    "mirai.ack": 1.0,
+    "mirai.scan": 1.0,
+    "mirai.syn": 1.0,
+    "mirai.udp": 1.0,
+    "mirai.udpplain": 1.0
+  },
+  "threshold_sensitivity": {
+    "0.001": {
+      "threshold": 0.20217699178709092,
+      "fpr": 0.0019591124104188238,
+      "recall": 0.9997629937010497
+    },
+    "0.05": {
+      "threshold": 0.014125,
+      "fpr": 0.13322979474998478,
+      "recall": 0.9998645678291713
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "slides": 16,
+  "charts": 10,
+  "tables": 3,
+  "notes_language": "English",
+  "chart_numeric_caches_unchanged": true,
+  "media_unchanged": true,
+  "source_sha256": "3b5d2f3e350ee0995947cc94456e5d0881d15994edb60d2fc18904e7e0fd1087",
+  "output_sha256": "4a53057d090a4eae06bb509b9ee3a144d7df37e38ead5c1393bccb1a02b44724"
+}

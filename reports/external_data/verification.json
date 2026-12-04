@@ -1,0 +1,85 @@
+{
+  "status": "passed_acquisition_and_native_staging_only",
+  "verified_scenarios": [
+    {
+      "dataset": "iot23_v2",
+      "capture": "CTU-Honeypot-Capture-4-1",
+      "rows": 452,
+      "features": 14,
+      "labels": {
+        "0": 452
+      }
+    },
+    {
+      "dataset": "iot23_v2",
+      "capture": "CTU-Honeypot-Capture-5-1",
+      "rows": 1374,
+      "features": 14,
+      "labels": {
+        "0": 1374
+      }
+    },
+    {
+      "dataset": "iot23_v2",
+      "capture": "CTU-IoT-Malware-Capture-8-1",
+      "rows": 10403,
+      "features": 14,
+      "labels": {
+        "1": 8222,
+        "0": 2181
+      }
+    },
+    {
+      "dataset": "iot23_v2",
+      "capture": "CTU-IoT-Malware-Capture-20-1",
+      "rows": 3209,
+      "features": 14,
+      "labels": {
+        "0": 3193,
+        "1": 16
+      }
+    },
+    {
+      "dataset": "iot23_v2",
+      "capture": "CTU-IoT-Malware-Capture-34-1",
+      "rows": 23145,
+      "features": 14,
+      "labels": {
+        "1": 21222,
+        "0": 1923
+      }
+    },
+    {
+      "dataset": "kitsune",
+      "capture": "os_scan",
+      "rows": 1697851,
+      "features": 115,
+      "labels": {
+        "0": 1632151,
+        "1": 65700
+      }
+    },
+    {
+      "dataset": "kitsune",
+      "capture": "fuzzing",
+      "rows": 2244139,
+      "features": 115,
+      "labels": {
+        "0": 1811356,
+        "1": 432783
+      }
+    }
+  ],
+  "semantic_nbaiot_mapping_verified": false,
+  "external_model_evaluation_performed": false,
+  "new_estimator_fits": 0,
+  "checks": [
+    "raw SHA256 and size",
+    "Kitsune ZIP CRC at download",
+    "IoT PCAP framing at staging",
+    "native Parquet row reconciliation",
+    "separate metadata and labels",
+    "source row identity uniqueness",
+    "unknown labels preserved"
+  ]
+}

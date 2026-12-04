@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "catalog": "data/audit.duckdb",
+  "files": 89,
+  "rows": 7062606,
+  "query_seconds": 0.27385729999969044,
+  "csv_bytes": 8140823834,
+  "parquet_bytes": 2758541097,
+  "scope": "single reconciliatory query; not the full RQ5 engineering benchmark",
+  "created_utc": "2026-10-28T13:38:47.402484+00:00"
+}

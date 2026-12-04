@@ -1,0 +1,451 @@
+{
+  "status": "passed",
+  "records": 63,
+  "gpu": "Tesla T4, 15360 MiB",
+  "cuml": "26.10.00",
+  "cupy": "14.2.0",
+  "cudf": "26.10.00",
+  "checks": [
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-4-1",
+      "seed": 17,
+      "model": "lr",
+      "rows": 21664,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-4-1",
+      "seed": 17,
+      "model": "rf",
+      "rows": 21664,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-4-1",
+      "seed": 17,
+      "model": "if",
+      "rows": 21664,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-4-1",
+      "seed": 42,
+      "model": "lr",
+      "rows": 21664,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-4-1",
+      "seed": 42,
+      "model": "rf",
+      "rows": 21664,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-4-1",
+      "seed": 42,
+      "model": "if",
+      "rows": 21664,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-4-1",
+      "seed": 2026,
+      "model": "lr",
+      "rows": 21664,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-4-1",
+      "seed": 2026,
+      "model": "rf",
+      "rows": 21664,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-4-1",
+      "seed": 2026,
+      "model": "if",
+      "rows": 21664,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-5-1",
+      "seed": 17,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-5-1",
+      "seed": 17,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-5-1",
+      "seed": 17,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-5-1",
+      "seed": 42,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-5-1",
+      "seed": 42,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-5-1",
+      "seed": 42,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-5-1",
+      "seed": 2026,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-5-1",
+      "seed": 2026,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-Honeypot-Capture-5-1",
+      "seed": 2026,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-20-1",
+      "seed": 17,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-20-1",
+      "seed": 17,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-20-1",
+      "seed": 17,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-20-1",
+      "seed": 42,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-20-1",
+      "seed": 42,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-20-1",
+      "seed": 42,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-20-1",
+      "seed": 2026,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-20-1",
+      "seed": 2026,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-20-1",
+      "seed": 2026,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-34-1",
+      "seed": 17,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-34-1",
+      "seed": 17,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-34-1",
+      "seed": 17,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-34-1",
+      "seed": 42,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-34-1",
+      "seed": 42,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-34-1",
+      "seed": 42,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-34-1",
+      "seed": 2026,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-34-1",
+      "seed": 2026,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-34-1",
+      "seed": 2026,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-8-1",
+      "seed": 17,
+      "model": "lr",
+      "rows": 23623,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-8-1",
+      "seed": 17,
+      "model": "rf",
+      "rows": 23623,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-8-1",
+      "seed": 17,
+      "model": "if",
+      "rows": 23623,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-8-1",
+      "seed": 42,
+      "model": "lr",
+      "rows": 23623,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-8-1",
+      "seed": 42,
+      "model": "rf",
+      "rows": 23623,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-8-1",
+      "seed": 42,
+      "model": "if",
+      "rows": 23623,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-8-1",
+      "seed": 2026,
+      "model": "lr",
+      "rows": 23623,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-8-1",
+      "seed": 2026,
+      "model": "rf",
+      "rows": 23623,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "iot23_CTU-IoT-Malware-Capture-8-1",
+      "seed": 2026,
+      "model": "if",
+      "rows": 23623,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_fuzzing",
+      "seed": 17,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_fuzzing",
+      "seed": 17,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_fuzzing",
+      "seed": 17,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_fuzzing",
+      "seed": 42,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_fuzzing",
+      "seed": 42,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_fuzzing",
+      "seed": 42,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_fuzzing",
+      "seed": 2026,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_fuzzing",
+      "seed": 2026,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_fuzzing",
+      "seed": 2026,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_os_scan",
+      "seed": 17,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_os_scan",
+      "seed": 17,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_os_scan",
+      "seed": 17,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_os_scan",
+      "seed": 42,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_os_scan",
+      "seed": 42,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_os_scan",
+      "seed": 42,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_os_scan",
+      "seed": 2026,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_os_scan",
+      "seed": 2026,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "capture_id": "kitsune_os_scan",
+      "seed": 2026,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    }
+  ]
+}

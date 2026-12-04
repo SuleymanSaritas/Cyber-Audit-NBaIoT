@@ -1,0 +1,738 @@
+{
+  "status": "passed",
+  "unique_metric_records": 81,
+  "explanation_records": 81,
+  "explanations": [
+    {
+      "device_id": 1,
+      "seed": 17,
+      "model": "lr",
+      "reconstruction_max_error": 5.329070518200751e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 1,
+      "seed": 17,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 1,
+      "seed": 17,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 1,
+      "seed": 42,
+      "model": "lr",
+      "reconstruction_max_error": 8.881784197001252e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 1,
+      "seed": 42,
+      "model": "rf",
+      "reconstruction_max_error": 6.661338147750939e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 1,
+      "seed": 42,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 1,
+      "seed": 2026,
+      "model": "lr",
+      "reconstruction_max_error": 3.552713678800501e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 1,
+      "seed": 2026,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 1,
+      "seed": 2026,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 2,
+      "seed": 17,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 2,
+      "seed": 17,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 2,
+      "seed": 17,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 2,
+      "seed": 42,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 2,
+      "seed": 42,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 2,
+      "seed": 42,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 2,
+      "seed": 2026,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 2,
+      "seed": 2026,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 2,
+      "seed": 2026,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 3,
+      "seed": 17,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 3,
+      "seed": 17,
+      "model": "rf",
+      "reconstruction_max_error": 5.551115123125783e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 3,
+      "seed": 17,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 3,
+      "seed": 42,
+      "model": "lr",
+      "reconstruction_max_error": 1.4210854715202004e-14,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 3,
+      "seed": 42,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 3,
+      "seed": 42,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 3,
+      "seed": 2026,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 3,
+      "seed": 2026,
+      "model": "rf",
+      "reconstruction_max_error": 3.3306690738754696e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 3,
+      "seed": 2026,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 4,
+      "seed": 17,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 4,
+      "seed": 17,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 4,
+      "seed": 17,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 4,
+      "seed": 42,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 4,
+      "seed": 42,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 4,
+      "seed": 42,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 4,
+      "seed": 2026,
+      "model": "lr",
+      "reconstruction_max_error": 1.0658141036401503e-14,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 4,
+      "seed": 2026,
+      "model": "rf",
+      "reconstruction_max_error": 5.551115123125783e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 4,
+      "seed": 2026,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 5,
+      "seed": 17,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 5,
+      "seed": 17,
+      "model": "rf",
+      "reconstruction_max_error": 3.3306690738754696e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 5,
+      "seed": 17,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 5,
+      "seed": 42,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 5,
+      "seed": 42,
+      "model": "rf",
+      "reconstruction_max_error": 2.220446049250313e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 5,
+      "seed": 42,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 5,
+      "seed": 2026,
+      "model": "lr",
+      "reconstruction_max_error": 3.552713678800501e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 5,
+      "seed": 2026,
+      "model": "rf",
+      "reconstruction_max_error": 5.551115123125783e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 5,
+      "seed": 2026,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 6,
+      "seed": 17,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 6,
+      "seed": 17,
+      "model": "rf",
+      "reconstruction_max_error": 5.551115123125783e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 6,
+      "seed": 17,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 6,
+      "seed": 42,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 6,
+      "seed": 42,
+      "model": "rf",
+      "reconstruction_max_error": 6.661338147750939e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 6,
+      "seed": 42,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 6,
+      "seed": 2026,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 6,
+      "seed": 2026,
+      "model": "rf",
+      "reconstruction_max_error": 3.3306690738754696e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 6,
+      "seed": 2026,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 7,
+      "seed": 17,
+      "model": "lr",
+      "reconstruction_max_error": 5.329070518200751e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 7,
+      "seed": 17,
+      "model": "rf",
+      "reconstruction_max_error": 6.661338147750939e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 7,
+      "seed": 17,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 7,
+      "seed": 42,
+      "model": "lr",
+      "reconstruction_max_error": 1.0658141036401503e-14,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 7,
+      "seed": 42,
+      "model": "rf",
+      "reconstruction_max_error": 5.551115123125783e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 7,
+      "seed": 42,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 7,
+      "seed": 2026,
+      "model": "lr",
+      "reconstruction_max_error": 1.0658141036401503e-14,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 7,
+      "seed": 2026,
+      "model": "rf",
+      "reconstruction_max_error": 3.3306690738754696e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 7,
+      "seed": 2026,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 8,
+      "seed": 17,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 8,
+      "seed": 17,
+      "model": "rf",
+      "reconstruction_max_error": 5.551115123125783e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 8,
+      "seed": 17,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 8,
+      "seed": 42,
+      "model": "lr",
+      "reconstruction_max_error": 1.0658141036401503e-14,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 8,
+      "seed": 42,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 8,
+      "seed": 42,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 8,
+      "seed": 2026,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 8,
+      "seed": 2026,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 8,
+      "seed": 2026,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 9,
+      "seed": 17,
+      "model": "lr",
+      "reconstruction_max_error": 5.329070518200751e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 9,
+      "seed": 17,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 9,
+      "seed": 17,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 9,
+      "seed": 42,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 9,
+      "seed": 42,
+      "model": "rf",
+      "reconstruction_max_error": 4.440892098500626e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 9,
+      "seed": 42,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    },
+    {
+      "device_id": 9,
+      "seed": 2026,
+      "model": "lr",
+      "reconstruction_max_error": 7.105427357601002e-15,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "standardized feature contribution to attack logit"
+    },
+    {
+      "device_id": 9,
+      "seed": 2026,
+      "model": "rf",
+      "reconstruction_max_error": 2.220446049250313e-16,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "path-dependent TreeSHAP attack probability; background implicit training leaf counts"
+    },
+    {
+      "device_id": 9,
+      "seed": 2026,
+      "model": "if",
+      "reconstruction_max_error": null,
+      "test_rows": 128,
+      "background_rows": 64,
+      "method": "signed-log benign-reference robust deviation; not SHAP or model attribution"
+    }
+  ],
+  "new_estimator_fits": 0,
+  "shap_version": "0.51.0"
+}

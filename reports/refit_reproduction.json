@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "device": 1,
+      "seed": 17,
+      "model": "lr",
+      "maximum_score_difference": 0.0,
+      "seconds": 4.565713400000277
+    },
+    {
+      "device": 1,
+      "seed": 17,
+      "model": "rf",
+      "maximum_score_difference": 3.3306690738754696e-16,
+      "seconds": 9.134917399999722
+    },
+    {
+      "device": 1,
+      "seed": 17,
+      "model": "if",
+      "maximum_score_difference": 1.6653345369377348e-16,
+      "seconds": 10.685679000000164
+    },
+    {
+      "device": 1,
+      "seed": 42,
+      "model": "lr",
+      "maximum_score_difference": 0.0,
+      "seconds": 3.5663266000001386
+    },
+    {
+      "device": 1,
+      "seed": 42,
+      "model": "rf",
+      "maximum_score_difference": 2.220446049250313e-16,
+      "seconds": 9.785259700000097
+    },
+    {
+      "device": 1,
+      "seed": 42,
+      "model": "if",
+      "maximum_score_difference": 2.220446049250313e-16,
+      "seconds": 9.168021299999964
+    },
+    {
+      "device": 1,
+      "seed": 2026,
+      "model": "lr",
+      "maximum_score_difference": 0.0,
+      "seconds": 3.985019199999442
+    },
+    {
+      "device": 1,
+      "seed": 2026,
+      "model": "rf",
+      "maximum_score_difference": 3.3306690738754696e-16,
+      "seconds": 8.405944700000873
+    },
+    {
+      "device": 1,
+      "seed": 2026,
+      "model": "if",
+      "maximum_score_difference": 1.6653345369377348e-16,
+      "seconds": 10.166413900000407
+    }
+  ],
+  "clean_environment": false,
+  "scope": "nine final models of one device; saved samples and selected settings",
+  "not_repeated": "inner hyperparameter search and remaining eight devices",
+  "created_utc": "2026-10-28T13:35:46.339353+00:00"
+}

@@ -1,0 +1,3 @@
+label,logical_rows,unique_vectors,within_device_redundant_rows,additional_cross_device_redundant_rows,unique_vectors_present_on_multiple_devices
+benign,555932,513497,42432,3,3
+attack,6506674,1969179,115347,4422148,1871050

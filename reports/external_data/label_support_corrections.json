@@ -1,0 +1,36 @@
+{
+  "corrections": [
+    {
+      "capture": "CTU-Honeypot-Capture-4-1",
+      "oversubscribed_flows": 2,
+      "quarantined_packets": 32,
+      "reason": "all packets in oversubscribed flow intervals removed from metric labels, feature history preserved; not prediction-driven"
+    },
+    {
+      "capture": "CTU-Honeypot-Capture-5-1",
+      "oversubscribed_flows": 0,
+      "quarantined_packets": 0,
+      "reason": "all packets in oversubscribed flow intervals removed from metric labels, feature history preserved; not prediction-driven"
+    },
+    {
+      "capture": "CTU-IoT-Malware-Capture-8-1",
+      "oversubscribed_flows": 0,
+      "quarantined_packets": 0,
+      "reason": "all packets in oversubscribed flow intervals removed from metric labels, feature history preserved; not prediction-driven"
+    },
+    {
+      "capture": "CTU-IoT-Malware-Capture-20-1",
+      "oversubscribed_flows": 2,
+      "quarantined_packets": 18190,
+      "reason": "all packets in oversubscribed flow intervals removed from metric labels, feature history preserved; not prediction-driven"
+    },
+    {
+      "capture": "CTU-IoT-Malware-Capture-34-1",
+      "oversubscribed_flows": 14265,
+      "quarantined_packets": 15131,
+      "reason": "all packets in oversubscribed flow intervals removed from metric labels, feature history preserved; not prediction-driven"
+    }
+  ],
+  "feature_files_unchanged": true,
+  "predictions_not_used_for_correction": true
+}

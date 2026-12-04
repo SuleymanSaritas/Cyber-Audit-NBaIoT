@@ -1,0 +1,88 @@
+{
+  "n": 828260,
+  "tn": 61991,
+  "fp": 163,
+  "fn": 765746,
+  "tp": 360,
+  "ap": 0.9500819077309353,
+  "pr_auc": 0.9490864870747777,
+  "roc_auc": 0.7946509188240489,
+  "recall": 0.0004699088637864734,
+  "fpr": 0.0026225182610934133,
+  "precision": 0.6883365200764818,
+  "threshold": 0.6956534385681152,
+  "budget": 100000,
+  "device_id": 5,
+  "device_name": "Provision_PT_737E_Security_Camera",
+  "calibration_device": 6,
+  "fitting_devices": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9
+  ],
+  "seed": 42,
+  "model": "if",
+  "parameter": null,
+  "fit_rows": 100000,
+  "quotas": [
+    {
+      "device": 1,
+      "label": 0,
+      "eligible": 49548,
+      "sampled": 14482
+    },
+    {
+      "device": 2,
+      "label": 0,
+      "eligible": 13113,
+      "sampled": 13113
+    },
+    {
+      "device": 3,
+      "label": 0,
+      "eligible": 39097,
+      "sampled": 14481
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 175240,
+      "sampled": 14481
+    },
+    {
+      "device": 7,
+      "label": 0,
+      "eligible": 52150,
+      "sampled": 14481
+    },
+    {
+      "device": 8,
+      "label": 0,
+      "eligible": 46585,
+      "sampled": 14481
+    },
+    {
+      "device": 9,
+      "label": 0,
+      "eligible": 19528,
+      "sampled": 14481
+    }
+  ],
+  "calibration_rows": 98514,
+  "calibration_fpr": 0.009988428040684573,
+  "fit_seconds": 0.023438726999984283,
+  "calibration_seconds": 0.014104603000077987,
+  "test_seconds": 0.11947475600004509,
+  "gpu_metric_seconds": 0.011931539999977758,
+  "gpu_class": "cuml.ensemble.isolation_forest",
+  "prediction_array": "cupy.ndarray",
+  "feature_dtype": "float32",
+  "cpu_fallback": false,
+  "profile_sha256": "fe995527875f10e4f391b7a66316774d201f11cfd120917c2c1dd0cb726a3093",
+  "source_profile_sha256": "bf777b37f37d4ac9f77328e4e3ba2fb804f03798ea834ecd3bc75b011189296d",
+  "reused_unchanged_from": "results/budget_100000/device_5/seed_42/if"
+}

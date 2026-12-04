@@ -1,0 +1,129 @@
+{
+  "n": 355500,
+  "tn": 38467,
+  "fp": 633,
+  "fn": 337,
+  "tp": 316063,
+  "ap": 0.9995351965467394,
+  "pr_auc": 0.9993932466890073,
+  "roc_auc": 0.9969857193781706,
+  "recall": 0.9989348925410872,
+  "fpr": 0.01618925831202046,
+  "precision": 0.9980012377800793,
+  "threshold": 0.008642553106646474,
+  "budget": 100000,
+  "device_id": 3,
+  "device_name": "Ennio_Doorbell",
+  "calibration_device": 4,
+  "fitting_devices": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "seed": 17,
+  "model": "lr",
+  "parameter": 1.0,
+  "fit_rows": 100000,
+  "quotas": [
+    {
+      "device": 1,
+      "label": 0,
+      "eligible": 49548,
+      "sampled": 7143
+    },
+    {
+      "device": 1,
+      "label": 1,
+      "eligible": 49781,
+      "sampled": 7143
+    },
+    {
+      "device": 2,
+      "label": 0,
+      "eligible": 13113,
+      "sampled": 7143
+    },
+    {
+      "device": 2,
+      "label": 1,
+      "eligible": 517424,
+      "sampled": 7143
+    },
+    {
+      "device": 5,
+      "label": 0,
+      "eligible": 62154,
+      "sampled": 7143
+    },
+    {
+      "device": 5,
+      "label": 1,
+      "eligible": 444287,
+      "sampled": 7143
+    },
+    {
+      "device": 6,
+      "label": 0,
+      "eligible": 98511,
+      "sampled": 7143
+    },
+    {
+      "device": 6,
+      "label": 1,
+      "eligible": 429847,
+      "sampled": 7143
+    },
+    {
+      "device": 7,
+      "label": 0,
+      "eligible": 52150,
+      "sampled": 7143
+    },
+    {
+      "device": 7,
+      "label": 1,
+      "eligible": 8631,
+      "sampled": 7143
+    },
+    {
+      "device": 8,
+      "label": 0,
+      "eligible": 46585,
+      "sampled": 7143
+    },
+    {
+      "device": 8,
+      "label": 1,
+      "eligible": 516591,
+      "sampled": 7143
+    },
+    {
+      "device": 9,
+      "label": 0,
+      "eligible": 19528,
+      "sampled": 7142
+    },
+    {
+      "device": 9,
+      "label": 1,
+      "eligible": 521615,
+      "sampled": 7142
+    }
+  ],
+  "calibration_rows": 175240,
+  "calibration_fpr": 0.009997717416115041,
+  "fit_seconds": 0.23749111100005393,
+  "calibration_seconds": 0.05931231699992168,
+  "test_seconds": 0.11597638800003551,
+  "gpu_metric_seconds": 0.0078407309999875,
+  "gpu_class": "cuml.linear_model.logistic_regression",
+  "prediction_array": "cupy.ndarray",
+  "feature_dtype": "float32",
+  "cpu_fallback": false,
+  "profile_sha256": "fe995527875f10e4f391b7a66316774d201f11cfd120917c2c1dd0cb726a3093",
+  "compute_dtype": "float64"
+}

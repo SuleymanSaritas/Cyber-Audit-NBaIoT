@@ -1,0 +1,48 @@
+{
+  "measures": [
+    {
+      "budget": 25000,
+      "model": "lr",
+      "rows": 25000,
+      "fit_seconds": 0.424681800000144,
+      "rss_bytes": 353165312
+    },
+    {
+      "budget": 25000,
+      "model": "rf",
+      "rows": 25000,
+      "fit_seconds": 1.9781945999993695,
+      "rss_bytes": 358588416
+    },
+    {
+      "budget": 25000,
+      "model": "if",
+      "rows": 12500,
+      "fit_seconds": 0.3713577999997142,
+      "rss_bytes": 377720832
+    },
+    {
+      "budget": 100000,
+      "model": "lr",
+      "rows": 100000,
+      "fit_seconds": 1.5999923999997918,
+      "rss_bytes": 679370752
+    },
+    {
+      "budget": 100000,
+      "model": "rf",
+      "rows": 100000,
+      "fit_seconds": 10.687067799999568,
+      "rss_bytes": 692318208
+    },
+    {
+      "budget": 100000,
+      "model": "if",
+      "rows": 52241,
+      "fit_seconds": 0.4761459000001196,
+      "rss_bytes": 730226688
+    }
+  ],
+  "created_utc": "2026-10-28T13:30:05.623011+00:00",
+  "test_performance_accessed": false
+}

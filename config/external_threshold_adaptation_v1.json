@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "experiment": "exploratory_external_benign_threshold_adaptation",
+  "registered_before_adapted_results": true,
+  "previous_external_results_already_observed": true,
+  "source_fold": 1,
+  "seeds": [17, 42, 2026],
+  "models": ["lr", "rf", "if"],
+  "backends": ["cpu", "gpu"],
+  "calibration_captures": ["iot23_CTU-Honeypot-Capture-4-1", "iot23_CTU-Honeypot-Capture-5-1"],
+  "calibration_policy": "Two separate scenarios, Hue-only and Echo-only; use all support-checked known benign labels from that capture; unknown excluded; never pool or select the better scenario",
+  "evaluation_policy": "All other six complete external captures per scenario; calibration capture never evaluated in its own scenario; compare original vs adapted threshold on identical known-label rows",
+  "quantile": 0.99,
+  "quantile_method": "higher",
+  "decision": "score strictly greater than threshold",
+  "new_estimator_fits": 0,
+  "new_model_inference": 0,
+  "execution": "Reuse verified frozen sklearn and cuML scores; CPU computes thresholds and metrics only; no estimator fallback and no Colab allocation",
+  "expected_thresholds": 36,
+  "expected_paired_conditions": 216,
+  "aggregation": "Seed mean within evaluated capture; then equal-capture descriptive macro, recall only where attacks exist; report every capture and calibration separately",
+  "limits": "Cross-capture/device adaptation, not same-device deployment calibration; captures and seeds correlated, already observed external outcomes, partial label coverage, no blind external validation or causal claim"
+}

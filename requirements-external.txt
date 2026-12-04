@@ -1,0 +1,2 @@
+# Additional packet parsing dependency; project dependencies remain in pyproject.toml.
+dpkt==1.9.8

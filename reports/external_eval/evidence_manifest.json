@@ -1,0 +1,1573 @@
+{
+  "status": "passed",
+  "created_utc": "2026-10-28T21:24:22.335923+00:00",
+  "records": 126,
+  "files": [
+    {
+      "path": "config\\external_eval_v1.json",
+      "bytes": 1223,
+      "sha256": "f91db38fc88b83b17587fdce2b5da2f901131313fee5baa2f56d05afc39753b6"
+    },
+    {
+      "path": "config\\external_eval_v2.json",
+      "bytes": 1569,
+      "sha256": "b9a4ff38bd489c812a37604dc2a74f2c44a5f7b59e04bc746ed175e14ad19f0b"
+    },
+    {
+      "path": "tools\\check_external_feature_fixture.py",
+      "bytes": 4240,
+      "sha256": "2b733e7eb84675c347b3cc98f585f6f2afec362d31a52015b38c5dfef8e0aa58"
+    },
+    {
+      "path": "sources\\extractor_history\\AfterImage.py",
+      "bytes": 16442,
+      "sha256": "baff6a4e490ced5c56eafdba49421b46040f9fb1b3bf268a5030aeb5cefc3836"
+    },
+    {
+      "path": "data\\external_aligned\\iot23_CTU-Honeypot-Capture-4-1\\features.parquet",
+      "bytes": 14168796,
+      "sha256": "025bc059ed398be0b4af7c00f6e679544f1abe377d01be6d9544943c27569a77"
+    },
+    {
+      "path": "data\\external_aligned\\iot23_CTU-Honeypot-Capture-4-1\\metadata.parquet",
+      "bytes": 324104,
+      "sha256": "f18825884fd082178cac83ff309c51ff96e0665ea3742b6095648257806e22d4"
+    },
+    {
+      "path": "artifacts\\external_transfer\\iot23_CTU-Honeypot-Capture-4-1.parquet",
+      "bytes": 7310240,
+      "sha256": "0d1713e89a66d3bdba0c8f5470e41f850617ac692cd1850f38b70115748e78a5"
+    },
+    {
+      "path": "data\\external_aligned\\iot23_CTU-Honeypot-Capture-5-1\\features.parquet",
+      "bytes": 342151146,
+      "sha256": "39e41d1c8659637b02ed1f759137b1a6e143fc04e9fc87742a25591de7567d20"
+    },
+    {
+      "path": "data\\external_aligned\\iot23_CTU-Honeypot-Capture-5-1\\metadata.parquet",
+      "bytes": 4072847,
+      "sha256": "a05001138861b8a8635dfa72f8d3085db5f685a327f1be99b7df39ae279d8e19"
+    },
+    {
+      "path": "artifacts\\external_transfer\\iot23_CTU-Honeypot-Capture-5-1.parquet",
+      "bytes": 173318863,
+      "sha256": "7402742bf91cdc94287e325d80ec1be2be57acba8e903eca5a9283a67611a83f"
+    },
+    {
+      "path": "data\\external_aligned\\iot23_CTU-IoT-Malware-Capture-20-1\\features.parquet",
+      "bytes": 34238473,
+      "sha256": "15fbc677ad40a7d8ab7ee9b548393dbfd8f8e82e26a594706025173594080d37"
+    },
+    {
+      "path": "data\\external_aligned\\iot23_CTU-IoT-Malware-Capture-20-1\\metadata.parquet",
+      "bytes": 783585,
+      "sha256": "f0a9fd64bf20641487a41f0b653e646543d0695b7b4da70d7df072f486a76a51"
+    },
+    {
+      "path": "artifacts\\external_transfer\\iot23_CTU-IoT-Malware-Capture-20-1.parquet",
+      "bytes": 17905092,
+      "sha256": "0bf358b0f898b13e1d51d66e7d6a96d995c459655baab61c3482e62c5911a317"
+    },
+    {
+      "path": "data\\external_aligned\\iot23_CTU-IoT-Malware-Capture-34-1\\features.parquet",
+      "bytes": 143289918,
+      "sha256": "38496ed14e4edcf12c319e5d1620c6c431023d0660408f7a5eb7d63fdf6289b5"
+    },
+    {
+      "path": "data\\external_aligned\\iot23_CTU-IoT-Malware-Capture-34-1\\metadata.parquet",
+      "bytes": 2932830,
+      "sha256": "5ef8c036bad5d4d26b6f66dd32ba7d6fb3b08e4f9763c28f940a601148e87a2e"
+    },
+    {
+      "path": "artifacts\\external_transfer\\iot23_CTU-IoT-Malware-Capture-34-1.parquet",
+      "bytes": 77030310,
+      "sha256": "44a9a2efb04d375dfce262018d89ab08880d9bdbb10206ebe2311b058e52b3d4"
+    },
+    {
+      "path": "data\\external_aligned\\iot23_CTU-IoT-Malware-Capture-8-1\\features.parquet",
+      "bytes": 9681924,
+      "sha256": "999be3a2d792eea7989b170a1ca79f8db38f1d33e236d94e154299958822b927"
+    },
+    {
+      "path": "data\\external_aligned\\iot23_CTU-IoT-Malware-Capture-8-1\\metadata.parquet",
+      "bytes": 497474,
+      "sha256": "e48826ef2dc972419df5c88fc867bc6c48886c66c917d82c83b621ead44d210a"
+    },
+    {
+      "path": "artifacts\\external_transfer\\iot23_CTU-IoT-Malware-Capture-8-1.parquet",
+      "bytes": 5064650,
+      "sha256": "9424c7674eccfe66ef38bd75a53b5a5f5327758ffcf25b9e90d1dae21469a0d0"
+    },
+    {
+      "path": "data\\external_aligned\\kitsune_fuzzing\\features.parquet",
+      "bytes": 2173087638,
+      "sha256": "2e9b1df77b06966ef25baf0c70713f4a6873787f58e5a06b6aab42fc07fc8cc3"
+    },
+    {
+      "path": "data\\external_aligned\\kitsune_fuzzing\\metadata.parquet",
+      "bytes": 19681363,
+      "sha256": "d5faf0984aa73deba52f759a66af1de5db081bc38d80a2b68ce0b87cc2be7635"
+    },
+    {
+      "path": "artifacts\\external_transfer\\kitsune_fuzzing.parquet",
+      "bytes": 885725916,
+      "sha256": "d69ebee528fc37491c2c2aaec61a66684535fc3db5c7cfbbb4db1658040ab6e1"
+    },
+    {
+      "path": "data\\external_aligned\\kitsune_os_scan\\features.parquet",
+      "bytes": 1466418081,
+      "sha256": "89b8cc4d7a7fb198af95c9e0dbbadec95f3f133b7257553c0449b3951245f1ca"
+    },
+    {
+      "path": "data\\external_aligned\\kitsune_os_scan\\metadata.parquet",
+      "bytes": 14719563,
+      "sha256": "57b9d55b1d72cb0d259f727ba92769368a64e1e6065c1622a349d407504fc194"
+    },
+    {
+      "path": "artifacts\\external_transfer\\kitsune_os_scan.parquet",
+      "bytes": 641553034,
+      "sha256": "31bcd6f4529bd47a01514fb3dce3a91955e47544bd85431c310147e1c6157ec1"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_17\\lr\\model.joblib",
+      "bytes": 4355,
+      "sha256": "6c83c95b684d157ccfe0bccbf325312a65e023ac1e06364a57b8802b28e2d11c"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_17\\lr\\result.json",
+      "bytes": 3503,
+      "sha256": "b66f668566422eb8ba2a48d978bdb8060def14f3a8ed4cc5c39fb739a560d495"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_17\\rf\\model.joblib",
+      "bytes": 192212,
+      "sha256": "70c6d3867ec88349e75f9d4723ca1b7ae1b6d8391931d6085e2f50b7dd6dc32f"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_17\\rf\\result.json",
+      "bytes": 3457,
+      "sha256": "fe2951c02dd61da89a4461485a74f7bc86e3cd1e3cc333e8d4bc364d0b87b75d"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_17\\if\\model.joblib",
+      "bytes": 595730,
+      "sha256": "03ce1ed274ab0e06433f780f5ac77f2c576d93b89db34e0e310067a7be4fab7d"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_17\\if\\result.json",
+      "bytes": 2853,
+      "sha256": "61944512f9c3cd60a870ff83f04a0afe16224304c65e921b5ccac1566d444886"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_42\\lr\\model.joblib",
+      "bytes": 4455,
+      "sha256": "0ac08e5c8011565377393be6a048fedecdcbcd767730aa0c8e2664d712ab9cc2"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_42\\lr\\result.json",
+      "bytes": 3503,
+      "sha256": "9944d986eff1d55265e6759ca2d1ff7a15d82929c363ff2fa6317277a430a13c"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_42\\rf\\model.joblib",
+      "bytes": 218313,
+      "sha256": "4ba93e435121974ee594465c7d7e49576cb912a948caffde4db5f0ac7a06488d"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_42\\rf\\result.json",
+      "bytes": 3442,
+      "sha256": "4b228725703b697f4d6d63fd777325754fb194a7fcf4c6bf53f4955db784a0a0"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_42\\if\\model.joblib",
+      "bytes": 596235,
+      "sha256": "ed973a96ec9dbaadd73eb62313f428d414b0ec69e36776884794b5c37f6e98d4"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_42\\if\\result.json",
+      "bytes": 2829,
+      "sha256": "5a9d2cc62631813764133453ce182332ab5ecc78036fadd4658388cd7016327f"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_2026\\lr\\model.joblib",
+      "bytes": 4423,
+      "sha256": "54995088d74429d7628fec583e3a892b119b35fd1d6ebfc7afdd948906778d3b"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_2026\\lr\\result.json",
+      "bytes": 3509,
+      "sha256": "27010309f85c7e7f8af00b5beac97d7619c2895aa52e9315d89295c9b155abf2"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_2026\\rf\\model.joblib",
+      "bytes": 195146,
+      "sha256": "57beedf9d23b4322d845c328f2e4fc5a2dfc2cf57b9a1c7e2197af12368a9da4"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_2026\\rf\\result.json",
+      "bytes": 3463,
+      "sha256": "537d10888a5f23d9b53c4240a48fea6051e9aaafb7102ef0b42b8a1f84ae5f10"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_2026\\if\\model.joblib",
+      "bytes": 589530,
+      "sha256": "463967d1e7b52f1a7e026b9313ec2c843c0ca78bfa563e62d1a96877714c499b"
+    },
+    {
+      "path": "artifacts\\core\\device_1\\seed_2026\\if\\result.json",
+      "bytes": 2865,
+      "sha256": "515fced902eb3a5f364165422e1d631a9c770b8bf4d11a83861fd4fff18c1717"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\if\\result.json",
+      "bytes": 975,
+      "sha256": "22322033fed640d032ebcdadba0a529bad6e0ca4c92db1b8e671d4ea08eb2f25"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\if\\predictions.npz",
+      "bytes": 127797,
+      "sha256": "6c6d069cd50926ea4b9ad1db082b6561bc7b722264c5903e5c835a7ca9d1d242"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\lr\\result.json",
+      "bytes": 976,
+      "sha256": "5e311d45a48d775bb6b5ff60a1056ec72bc7a11a6d11ad7c7bf900d2a7a94d05"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\lr\\predictions.npz",
+      "bytes": 167555,
+      "sha256": "4480b3b359c852f98477e1d8cc79d037ec630ed50aef5a03a4e51ddbe4625bc3"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\rf\\result.json",
+      "bytes": 974,
+      "sha256": "ccaaf5a3fc5a222e58d1f0f247acd6f853d33f9566ce74531ae1385a0f9ebc3c"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\rf\\predictions.npz",
+      "bytes": 18713,
+      "sha256": "2b0f67fcb3b3fa55055cb1cbd7972e581691a6a41b28b9071ff11789fbc27e5b"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\if\\result.json",
+      "bytes": 977,
+      "sha256": "80f4b4da8c0c69e0ef0998dfb86bd78fcf747f7df75c436ad4377cd00583fef4"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\if\\predictions.npz",
+      "bytes": 126593,
+      "sha256": "9314c758b6442cfa1a4ad7ac9e4b1a15baad8975caea6a23f630ed3e74845cf4"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\lr\\result.json",
+      "bytes": 978,
+      "sha256": "b24e00fbbe5728c3037561b213410f954d22aa27b7c51d3af32e05a8f707cd80"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\lr\\predictions.npz",
+      "bytes": 167826,
+      "sha256": "666351f3a612802b1927a95e528795ab6e0ac3f7b7885ec09a59cfc3b2a5ee16"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\rf\\result.json",
+      "bytes": 979,
+      "sha256": "f9085855ed0c5c3fbfe4e35df54e0a0102488deb379244d8837740c052d42316"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\rf\\predictions.npz",
+      "bytes": 17759,
+      "sha256": "8ca161d955477e13827afd447b0491ed7a712ee9033afa9c63592592094c81e8"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\if\\result.json",
+      "bytes": 975,
+      "sha256": "f7cd631e95abd0104cf3ebb8d2a85ae25f3753b03cd568d8a316bb804eefa21d"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\if\\predictions.npz",
+      "bytes": 122898,
+      "sha256": "46e67c2f4bf6981d87ac54d16031288f91325f1d28b6b2e04e5b92a39a404c03"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\lr\\result.json",
+      "bytes": 976,
+      "sha256": "a7eca272567df818ad2369720c2073f794b073473e104aa2a20904c7b51c7ac8"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\lr\\predictions.npz",
+      "bytes": 167661,
+      "sha256": "1f9e5cf403a0b81ca1d9e1511cee1c35d4468dd4a94948c3a7b31ea970400618"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\rf\\result.json",
+      "bytes": 974,
+      "sha256": "458c058678a9751613f920907a17b53e301d245edffbd59cf721532bcb70e46e"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\rf\\predictions.npz",
+      "bytes": 21339,
+      "sha256": "0ac972075944bd05904f8f0311ee2b2c2ad33d5423dc8abe52af9ac3a780a765"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\if\\result.json",
+      "bytes": 976,
+      "sha256": "5aa8780694191ae3f177a92b1f7fe80107688cbe4a1b2accda5f82451a5095ac"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\if\\predictions.npz",
+      "bytes": 321380,
+      "sha256": "bb028e8b0c2407187531d68a455106f66787c1d6e367b19359150814243820a7"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\lr\\result.json",
+      "bytes": 978,
+      "sha256": "79d146a2d4d590a7807894855b5a27ccbd33c813042a34040cb332e336385e15"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\lr\\predictions.npz",
+      "bytes": 2147956,
+      "sha256": "a64bdcb6a307bff3ac48acbead1a3014cbdcf4501b59405008d5077358517314"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\rf\\result.json",
+      "bytes": 978,
+      "sha256": "d32c377e362ff7ec25336b2843ef1186508fbd3c4af4b018e29d1ebaecda7ae7"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\rf\\predictions.npz",
+      "bytes": 177817,
+      "sha256": "937a35e3619477d13a2b5207480e20ceea9e5aaa4cd53a0904235e71b8dcc6e8"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\if\\result.json",
+      "bytes": 978,
+      "sha256": "43423e158cfe951d342d5c6edac5e730857ab6d20bace558eb571b9c137b03cc"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\if\\predictions.npz",
+      "bytes": 321792,
+      "sha256": "50c6dd7a5426c57c6c99706d90a79e2643bb06ba5230b5cf82a4630aacf121fe"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\lr\\result.json",
+      "bytes": 979,
+      "sha256": "55b83221158050ef2c956f69fbd94fc01da6493c9fa8c40c8cf2a29e6cff2b4b"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\lr\\predictions.npz",
+      "bytes": 2090768,
+      "sha256": "96d211fc0ce7443b47f2b9a1f73b2d9377baf13bc0f2a3a820f0f4d3f728e62a"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\rf\\result.json",
+      "bytes": 981,
+      "sha256": "f61893470fde24037417f6bc6fc8edb90c7dac65a10f009c7a85916ef281a0e4"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\rf\\predictions.npz",
+      "bytes": 187318,
+      "sha256": "fa3c3d2597915c6b530575bc15d768378a713e5740329f4fd12f7f02b9de7126"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\if\\result.json",
+      "bytes": 977,
+      "sha256": "b06e7b8bec8f2b42ef64399d1bfaba23bb3b2cf316184006ab1d3cd5f0f25d98"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\if\\predictions.npz",
+      "bytes": 326267,
+      "sha256": "973b27743070387d3b8af4c313910f99292d56568a7526ab95ab1c167cb9507a"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\lr\\result.json",
+      "bytes": 978,
+      "sha256": "a03220117419e30a4ceb5cc051c29992fe98f4bfd32a9ba330881d76dbffb21d"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\lr\\predictions.npz",
+      "bytes": 1777529,
+      "sha256": "58d13b9bfd423c310dd20224a6f3b4dc5d5aeb22630304e7e145bd2e815e0536"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\rf\\result.json",
+      "bytes": 978,
+      "sha256": "9f696d19e3b0da55acf8781ed42fb8619e68c9e1fed4a7096c7f460383528f3e"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\rf\\predictions.npz",
+      "bytes": 180473,
+      "sha256": "2bb48ffe9d3f2b2842b30756e5a921491cc42a508c26e77598c7e667fdce29d8"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\if\\result.json",
+      "bytes": 1030,
+      "sha256": "66065f2309704634a2ad953ba3152af2d245f835e2d82101a00c85f369e4582d"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\if\\predictions.npz",
+      "bytes": 283654,
+      "sha256": "6f5c528ed4757a3cc967f0d08c16412c6c6495f1894c745c634d73213307742b"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\lr\\result.json",
+      "bytes": 1079,
+      "sha256": "0ee4a22a19d5ad07e00c2be8fdc883ac98c5923caf2a9c5f1d760eb67aeb6fd5"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\lr\\predictions.npz",
+      "bytes": 385523,
+      "sha256": "a881287969f3013e95665253528d2fe18ac978f96c5280b6f9b56ee533cd8d37"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\rf\\result.json",
+      "bytes": 1073,
+      "sha256": "3a3027a2d997df723d15de4615e092c98e3787cc018f4de4a1b8424f045f905c"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\rf\\predictions.npz",
+      "bytes": 81501,
+      "sha256": "b37064142129e38c6d72253d619bafc58e4f559a296b930253399f65b6a3adff"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\if\\result.json",
+      "bytes": 1031,
+      "sha256": "2a418890be5c6a936e76df27d5de730b72fd63c2f841ffa9a6553c2eac11405d"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\if\\predictions.npz",
+      "bytes": 259419,
+      "sha256": "9098139744a50e42c39f317a326b7669d1beffdea5391dc5e5a3a1d2859024b6"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\lr\\result.json",
+      "bytes": 1081,
+      "sha256": "886db2b70571dab465830a66fb8d4c9fa58e8f37c070aa0868a5fea7b5644247"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\lr\\predictions.npz",
+      "bytes": 385205,
+      "sha256": "767eaa4eb178250da12a604070a35275fa8ba733adcb40a198e1cea1ab00ed6c"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\rf\\result.json",
+      "bytes": 1074,
+      "sha256": "32efc687ef181b9d036bd3451bb7235e9f9a6051bd7deb422641d710ff06380b"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\rf\\predictions.npz",
+      "bytes": 77933,
+      "sha256": "caca14b3503cd0f4dc76e85cd906c7edefdf4325ffc0aa8d581544cddc75926e"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\if\\result.json",
+      "bytes": 1028,
+      "sha256": "067f8baf1e69dfc5ab4f640c9aca17656f02b0006ae64cd98518b12aa5b02996"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\if\\predictions.npz",
+      "bytes": 267921,
+      "sha256": "4a8a28248f1ac2fe8301dc03203069bc812e028ae07241848afecf534c5df4f4"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\lr\\result.json",
+      "bytes": 1080,
+      "sha256": "1f88e5d01aa4c82a341c1928e6c516c7d0f96f05dddafe4e049dc269e061a670"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\lr\\predictions.npz",
+      "bytes": 387896,
+      "sha256": "df98bbbd32ffe4748435289b5a363a126e9d8780ee94ded8f0264412dacb005a"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\rf\\result.json",
+      "bytes": 1073,
+      "sha256": "ba984cde4fac980e8d70c4f4afae128750d49f8e9a0cb1debdf8a649f723e7e9"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\rf\\predictions.npz",
+      "bytes": 83336,
+      "sha256": "f7a732925888c8077fb3b3497743e85918d0f0239cbc2615c226dbedd767dd3b"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\if\\result.json",
+      "bytes": 1078,
+      "sha256": "cb6ec7b7041b0c821325ef711a1759cf34ad9c6f3ba0616c08c3c31c5f4be6aa"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\if\\predictions.npz",
+      "bytes": 436356,
+      "sha256": "248cfeb9ab838c6ef7da5ea99398835ebf49da0c9942bc1cf6be6b4e66e6c6ed"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\lr\\result.json",
+      "bytes": 1079,
+      "sha256": "8790e093ec35236b57c891c5ed46ff728be9e7d061496871e5be3d86d911e80f"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\lr\\predictions.npz",
+      "bytes": 1337418,
+      "sha256": "d523c347176c1aac55d3e5bcbb6ed7dc5eee92a90e3fa006cf7147de4401e9cc"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\rf\\result.json",
+      "bytes": 1078,
+      "sha256": "cafe2934c735813f5e583a678efdcfcab7b5eb7b6f25eb7536e734f67e6a8448"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\rf\\predictions.npz",
+      "bytes": 141763,
+      "sha256": "36ac4156c376fc6b639515da9449ba5a5c3c6a45ce49b57cb098705ff72d074f"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\if\\result.json",
+      "bytes": 1080,
+      "sha256": "1791d3f602f5eb3f44f6eae3dbb2201baeffb5895030864466d6890ed4f05580"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\if\\predictions.npz",
+      "bytes": 380189,
+      "sha256": "8d9bc1451517a4d783dd8f1107fefc5ac7577a6208db1c334d2d848d5c8b0752"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\lr\\result.json",
+      "bytes": 1080,
+      "sha256": "490d1c024700e4846b5ac1048cab83f238d714bdf2732bcf6b0a40ddfc2cdf79"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\lr\\predictions.npz",
+      "bytes": 1335414,
+      "sha256": "ac3c7d5a4769be424e4247df99e6c58f1b6c490e8901b7f0527914806a766ed2"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\rf\\result.json",
+      "bytes": 1080,
+      "sha256": "096a16504f4e2e6a8e164ccd42ef1599e30418e52e248ec1e864e8aa8fb8422c"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\rf\\predictions.npz",
+      "bytes": 137598,
+      "sha256": "900c8b7148ed75691ebe6b6cef4696751f890916f7e6914ba3bf91abb71c099c"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\if\\result.json",
+      "bytes": 1077,
+      "sha256": "d609385636ed0a1fa1bd4fe2e8240aad9178b4058249bf0a4baeb523da6919ff"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\if\\predictions.npz",
+      "bytes": 410434,
+      "sha256": "fd09c36d3066d3d2e5c112d0812b2113c4d92790016f69c09688fbf1b80a527c"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\lr\\result.json",
+      "bytes": 1079,
+      "sha256": "9ed9731b8ec30794c8053f79aa6248ec1196dbeae68729160baffbd302a1462f"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\lr\\predictions.npz",
+      "bytes": 1468058,
+      "sha256": "74e7f40cd64c49e4f07844bd86b233b0967f326cd2e2d9bffe1470ae4fe560ff"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\rf\\result.json",
+      "bytes": 1078,
+      "sha256": "2007da18b1b146e239b4fccbb1716488de11c96c4badbcaa3f500036b69d0280"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\rf\\predictions.npz",
+      "bytes": 160469,
+      "sha256": "bec6ed6977d10cd0e0b44f0209c4aa7a03f39c86ddb89604507d8c56b344bdbe"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\if\\result.json",
+      "bytes": 991,
+      "sha256": "9b498d15be2bb116eb51dbc1c3c74d2de5f5ee64d47a75bffde320d1e9b52030"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\if\\predictions.npz",
+      "bytes": 146828,
+      "sha256": "a28d9974ed24f13db57c969b53aaf916e3bb2b9fa71da1251c6aa7791574802c"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\lr\\result.json",
+      "bytes": 1061,
+      "sha256": "ab2b6a4e687d3f12169abc2ef45c5be00e5f978a472b4e5daa269142b7b178e9"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\lr\\predictions.npz",
+      "bytes": 182105,
+      "sha256": "0de1710a5b6e912a447880bff5634e5832e5811c3b96c44eead3e27a600e4f25"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\rf\\result.json",
+      "bytes": 1071,
+      "sha256": "6319720af48e72a6e078f7699fcdcb3a75b61aa7bfab736889ea27b3e5de680d"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\rf\\predictions.npz",
+      "bytes": 90251,
+      "sha256": "2afe61b7242cff10a8ebeb47476fa0ed25afccd127daeabe249816ab23a7b22f"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\if\\result.json",
+      "bytes": 992,
+      "sha256": "b6be3c7232573548511322787f42c42b14ee369ac9649eabda950f06954f431a"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\if\\predictions.npz",
+      "bytes": 133559,
+      "sha256": "a0fb742aebcc887d0c0dde958e5152e5dd3a9fb0006bd3d3da59624dd78fb5da"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\lr\\result.json",
+      "bytes": 1079,
+      "sha256": "1db6de68524ddb3b5ef90abfe7637f336c3ba3e4a2ed839fa4e5b5b622f2d24b"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\lr\\predictions.npz",
+      "bytes": 182052,
+      "sha256": "df394d4321a6381de024ff1e3d4945d9905972366f78a83ec45993653f776913"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\rf\\result.json",
+      "bytes": 1074,
+      "sha256": "e28b07f1bb63853555b7735ce992b60a05cb1c9d29b9f8947906db0707a08c30"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\rf\\predictions.npz",
+      "bytes": 95057,
+      "sha256": "6421f879427092c020759cea26e0620391ceb1e99c70676864acd009b677b22b"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\if\\result.json",
+      "bytes": 991,
+      "sha256": "6694d715f8d938c05657560eb0942dd84ecc96d412bc55b3b81cebc3b600ab05"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\if\\predictions.npz",
+      "bytes": 130641,
+      "sha256": "78be5a4de2bbb2a46e3e09b5de219702b9243c548683c55fbca975b213871a71"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\lr\\result.json",
+      "bytes": 1075,
+      "sha256": "cd181f501e218c119cc991ddd57ffb939fc54763eafec24e0ca887c77919ff55"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\lr\\predictions.npz",
+      "bytes": 184567,
+      "sha256": "e9faf7ddd1153c37bb225e6110d9643f6a5eafff800f4a0879a89d4d0de1b64d"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\rf\\result.json",
+      "bytes": 1070,
+      "sha256": "4cdeee14c90baa54183519dc4b45df2a0826d08a86fa21594b73c70c7f1b944f"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\rf\\predictions.npz",
+      "bytes": 72527,
+      "sha256": "92e01e41bffc7887c25b1ddb77de6282f06cf391c2bb22dadfa583607851e0e3"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_17\\if\\result.json",
+      "bytes": 1064,
+      "sha256": "06b162dd8d0fe51bd72193ba178b0932d1666096c22abff15e022055061afecf"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_17\\if\\predictions.npz",
+      "bytes": 1479976,
+      "sha256": "f3c0f4a93e4e896852d365a22d4e88f60805b8123c3f4f66667bfafa8844d577"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_17\\lr\\result.json",
+      "bytes": 1068,
+      "sha256": "7cf2324cf3f945b540ea826302e28d604ccf58b0947661e5a1ef660f1e7bd6fa"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_17\\lr\\predictions.npz",
+      "bytes": 16845492,
+      "sha256": "9771d57b0d19db5c7ee27f0b1bc22eedd640d04bb72e2b700686e8756cb0db3f"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_17\\rf\\result.json",
+      "bytes": 1034,
+      "sha256": "91e46afa35f550a1fde550c16d95727fdabac5761f74402eadb7d0729a34dde3"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_17\\rf\\predictions.npz",
+      "bytes": 836278,
+      "sha256": "57ed3d1725423325259f073ac9acea1378775f404ae8b92ea3f60106a94ee0e1"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_2026\\if\\result.json",
+      "bytes": 1067,
+      "sha256": "f5698eea01d88b1965069cb254d605a048576cbe86126621c9388f82a2bc1a73"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_2026\\if\\predictions.npz",
+      "bytes": 1679373,
+      "sha256": "751ddb1a958a09ddd1bc844ebc672babe2056fd7e3b515509c7c949e9be91ea4"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_2026\\lr\\result.json",
+      "bytes": 1070,
+      "sha256": "bfc3175c9849c5dc0b2ae09e29ff1e1eba549d52183213385575167919278700"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_2026\\lr\\predictions.npz",
+      "bytes": 16816636,
+      "sha256": "e49d1420d241c743fa8023961d8d5a2ce1f20137039199704d4c43b278c0e52f"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_2026\\rf\\result.json",
+      "bytes": 1048,
+      "sha256": "4353f5daad9989e589e3b2cb682258dc1dbc631d12354fc2f9e8db39dc67861b"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_2026\\rf\\predictions.npz",
+      "bytes": 649186,
+      "sha256": "48e893d1c91ec4f436df1301a3d4aee4a6b9c7588008f47152c5c72ac7634b72"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_42\\if\\result.json",
+      "bytes": 1064,
+      "sha256": "32f17fc5ee5d11d2f4c450337908e8d06f599c455b1f4f063fdb5b711a8f6971"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_42\\if\\predictions.npz",
+      "bytes": 1790364,
+      "sha256": "db3c6560fd3d3932c1fe045625715a103810ee64edf8e69c2aa0f6a846e7f474"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_42\\lr\\result.json",
+      "bytes": 1067,
+      "sha256": "abbfbb1640940d6f46d9dc332f18ba5bb1f2cc310251023c5f64b72c605aea4d"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_42\\lr\\predictions.npz",
+      "bytes": 16922878,
+      "sha256": "94c298ae63592cf938b917b69e1d748120dcc95b7496a7ff52fb3efa5d7650e1"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_42\\rf\\result.json",
+      "bytes": 1061,
+      "sha256": "cd2f81c937ed6265547fb307817e7b55cf4913fabd0eb2f05d7753a3931dded9"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_fuzzing\\seed_42\\rf\\predictions.npz",
+      "bytes": 766881,
+      "sha256": "37db8eb0bf026e91d85fc294d84b496166c15b867a650986676ad87cdd8db0dd"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_17\\if\\result.json",
+      "bytes": 1071,
+      "sha256": "a7560288846bed07dbcd58e691e826b1a3cf173b288deb6c1ed9448630e7c7f1"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_17\\if\\predictions.npz",
+      "bytes": 1127239,
+      "sha256": "911b784c4a99dd09cfe92a0e7600c46d11edaea7e31276b34ebaa364947f0094"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_17\\lr\\result.json",
+      "bytes": 1064,
+      "sha256": "01c224787b8ccd6437b591273da59faf3faaed79634c249a04d03395a9072470"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_17\\lr\\predictions.npz",
+      "bytes": 12241893,
+      "sha256": "447353c44467a549e543ff747c807f2346add0cc4674409b9ac9c5248ad7ccc7"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_17\\rf\\result.json",
+      "bytes": 1034,
+      "sha256": "cd9978b8121dc09b2435bf58830251937513da9c1df69fddb3d967361715045f"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_17\\rf\\predictions.npz",
+      "bytes": 731994,
+      "sha256": "48addef7cdd56f2a403ffbeb282da69bf58cda6754ee9aef4c9189eaed96382a"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_2026\\if\\result.json",
+      "bytes": 1070,
+      "sha256": "43e51b20b9ade0385bdda273a0395be42ed67b8eabc9181aef40dca5f536373e"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_2026\\if\\predictions.npz",
+      "bytes": 1131177,
+      "sha256": "cf13043ce20bb92edfa577b440ae6e5655c44c9c88c0164152d5972aeb16949a"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_2026\\lr\\result.json",
+      "bytes": 1065,
+      "sha256": "35119569e7461108d11fa07087eb279ac3c22e66e7afe465f678af6905fd8cd7"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_2026\\lr\\predictions.npz",
+      "bytes": 12325722,
+      "sha256": "24a4ae5fe5c72d6e2ab7b82969f9dc589f1d00e1cd43b083c5b05165a5ff76f2"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_2026\\rf\\result.json",
+      "bytes": 1060,
+      "sha256": "300a5a9e124d84fee15914d6623feafd78cede894c243883211fe6385ce40b37"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_2026\\rf\\predictions.npz",
+      "bytes": 628897,
+      "sha256": "3030c2e5a01514b65d374eaeab2d4f304c4c77ac830ed792abf4c1895c26ce64"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_42\\if\\result.json",
+      "bytes": 1066,
+      "sha256": "2f83bb17172eb17605bdcdc7c9986b68ce831ea80eee727f669b87aa5e7b6453"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_42\\if\\predictions.npz",
+      "bytes": 1352127,
+      "sha256": "24f358eec7e5ac27d1219807a2d6d76a9cba84cff95d57b46975fc5ee09bf963"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_42\\lr\\result.json",
+      "bytes": 1063,
+      "sha256": "f29733e31a0c97786e9a2749223a1f54bb4073a2a005db1928f599d7134e0ebc"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_42\\lr\\predictions.npz",
+      "bytes": 12076717,
+      "sha256": "f7131da64c8a13d461f17d4b6d628a6b8b607e64f9729a2dcfa45a9be95ca162"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_42\\rf\\result.json",
+      "bytes": 1060,
+      "sha256": "2e63fa7d8b41e5fc07ea1a94a225a25cc73bdd579d5c142964ec96ad0239628c"
+    },
+    {
+      "path": "artifacts\\external_cpu_v2\\kitsune_os_scan\\seed_42\\rf\\predictions.npz",
+      "bytes": 802907,
+      "sha256": "6bc7e56ffaad1e56a32b4db233314cbad91315071ce01e0a130405d196b744cf"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_17\\lr\\gpu_model.pkl",
+      "bytes": 3635,
+      "sha256": "7e6cf3b176cbf1d1d377ae78d71fe8978a76b2f6d6f041ab70833bd9a0aa4212"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_17\\lr\\result.json",
+      "bytes": 2436,
+      "sha256": "fccee189b3723e625051c037258a706a04872527ef81d295f3acdb8e90e35b65"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_17\\rf\\gpu_model.pkl",
+      "bytes": 924038,
+      "sha256": "5cc4a4a35068b0826e7cc2020517f641952386ff517a430491521b8d8d160f57"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_17\\rf\\result.json",
+      "bytes": 2565,
+      "sha256": "3d32f0b2769117f60239fb7f828131b0abea862f5e3a9413f3ac323255c776d3"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_17\\if\\gpu_model.pkl",
+      "bytes": 1622110,
+      "sha256": "a3752b10b025e0f43390238cb208e129efb81905395ed4fe868aa91a1bc32b5d"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_17\\if\\result.json",
+      "bytes": 1890,
+      "sha256": "229bfb2186b8f2e6b7c1aac356080c827bf0ebca71cd85324c0bbf525d063bf6"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_42\\lr\\gpu_model.pkl",
+      "bytes": 3635,
+      "sha256": "6a11032ab952c2b73db8bb01c08cc34a80ee11919942c4f9ef8e04d379a62d45"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_42\\lr\\result.json",
+      "bytes": 2437,
+      "sha256": "f01d6cda2d5be7bb1c06a3a9a78b39fff0afcf4f6a1f1eec0c3e73a10676ff55"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_42\\rf\\gpu_model.pkl",
+      "bytes": 947912,
+      "sha256": "a6627cd963b7cbbb48c89e5c036b7eb22ab889ad8d98fe78fd25f571f7313a8a"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_42\\rf\\result.json",
+      "bytes": 2568,
+      "sha256": "a2ad9d234abbd9425df2ffb6df5db32f7ccea880d6ac64373d2706bf90866a4c"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_42\\if\\gpu_model.pkl",
+      "bytes": 1614960,
+      "sha256": "ed729108c2e0732d4a459e70c421ae0b903d8351b51859d24d0fb8349a566999"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_42\\if\\result.json",
+      "bytes": 1891,
+      "sha256": "b188ade34cb47b4af29ef19a5b8ed27140d56965a4f417d5478b76bedfd55ff4"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_2026\\lr\\gpu_model.pkl",
+      "bytes": 3635,
+      "sha256": "b3a18338e3cdcda84207aec989a9dec4c1c4caaac0c63ea1027926cc2a203c81"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_2026\\lr\\result.json",
+      "bytes": 2438,
+      "sha256": "aa4a485d7642a89ad82ab86dcc0391350cc5e8969ad1296fd8b27fd9d40dc084"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_2026\\rf\\gpu_model.pkl",
+      "bytes": 913965,
+      "sha256": "7c529f811e60b67984aec5d6cfefef719de52cedb15c5ea3a54496e158950f74"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_2026\\rf\\result.json",
+      "bytes": 2575,
+      "sha256": "b0846e5a3cfbab340ab5ce7961ab926df19849b772c6002953745f1bf2f7e83c"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_2026\\if\\gpu_model.pkl",
+      "bytes": 1651101,
+      "sha256": "6b775156c0ce1e6688b6f83580800050b17d16aad9b2526cf365421946fbb268"
+    },
+    {
+      "path": "artifacts\\gpu_extension\\budget_25000\\device_1\\seed_2026\\if\\result.json",
+      "bytes": 1896,
+      "sha256": "d0dcb7fd7f0559fa663279714a51e2a7ec31810d68ae3b5c5dceeef559219491"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\if\\result.json",
+      "bytes": 593,
+      "sha256": "29406c9bedbd4b3fb34e2f6a585cbb2c2bf6a073e559a4392d3148005cb01a53"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\if\\predictions.npz",
+      "bytes": 71457,
+      "sha256": "9faa012bb6a7661d0e748604cfe32d5f9028ccaf275f896568ee16d7811382d9"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\lr\\result.json",
+      "bytes": 601,
+      "sha256": "d9c3acdc39daa60ab8562bbd280c52649d8f8c8bb78f1a1eb31eb1130e0450f8"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\lr\\predictions.npz",
+      "bytes": 167570,
+      "sha256": "108297ab328a987bc609409dc9da8a12845f73d0b076a4efda75f1bf8be3479f"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\rf\\result.json",
+      "bytes": 600,
+      "sha256": "504379fe3ce25456e6c6666393b7aa1c858dac6d5e24c3a2a3ecb5b8fc26e7db"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_17\\rf\\predictions.npz",
+      "bytes": 15586,
+      "sha256": "7f5c76da83ef252ac8353c927668a18c8790bfa52b7cbc53acf02c4f50f306f0"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\if\\result.json",
+      "bytes": 597,
+      "sha256": "bacffd35e2564c3a23fb8aeb1b6cea05be912f8d03a73c1afb30e73bf6e943f1"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\if\\predictions.npz",
+      "bytes": 71389,
+      "sha256": "133f9eea3208b9c8d944a9cd2086290401ded518f1ab4c9f53a4ead651fad737"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\lr\\result.json",
+      "bytes": 606,
+      "sha256": "b87fa35f64b6887a1b56ef9d1d6bc57b0e60e8fb6dda857cd54814939ae7ecd9"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\lr\\predictions.npz",
+      "bytes": 167828,
+      "sha256": "970f8c4478b3ab48e43fa4b349e20c355ba653c0cc6be7d66dd3b724ce67f79f"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\rf\\result.json",
+      "bytes": 605,
+      "sha256": "fb5fb830f34e55c5bb112f409fd68c015ef521d2fb62f9842fb6211aa29e5ad7"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_2026\\rf\\predictions.npz",
+      "bytes": 20363,
+      "sha256": "f6facf33615b0a5dde7d27e4e78d72dc08a8c63d9ab4d656665582925404cdc9"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\if\\result.json",
+      "bytes": 595,
+      "sha256": "bc5ef6d50537da137b247b6e89d17d528d66091d0476cceb9159bc5ae4e27c05"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\if\\predictions.npz",
+      "bytes": 72518,
+      "sha256": "434355e55d8a978dd59e0eecebcab6e9afb8f8b876a08a4f1a0bc95dc78e2909"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\lr\\result.json",
+      "bytes": 603,
+      "sha256": "442e5ca1e0ffffc733cb9ce7e5e510f804744aaec53d251d1a483bab8a364f53"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\lr\\predictions.npz",
+      "bytes": 167714,
+      "sha256": "5f9e0ce716a4e57768cc92f2a77ddb13f899a57b2ad9a5f5ea2f3a1526f7c680"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\rf\\result.json",
+      "bytes": 601,
+      "sha256": "5b28a7a58f24854b4c28ead551e85d68d75e191b26bc1486aecc7fa787289c72"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-4-1\\seed_42\\rf\\predictions.npz",
+      "bytes": 15072,
+      "sha256": "0d8cc84296d8171775864871516777eed7391b697870851e6e4dafaf17b7585b"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\if\\result.json",
+      "bytes": 596,
+      "sha256": "703f9d8c739f0fe9bf761280f604fd1d744fae7ff7a6464e3ab67874a52e2095"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\if\\predictions.npz",
+      "bytes": 225701,
+      "sha256": "aa0c430ebf819b9c0dd1f48637f6e00110295a5dea0c462065a4347bae77f6d1"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\lr\\result.json",
+      "bytes": 605,
+      "sha256": "c42b9ec1bc74480b42039d580cdbb8e05f884d6ac067d3aae1a64383d4d0faf7"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\lr\\predictions.npz",
+      "bytes": 2147199,
+      "sha256": "c2326abb31cc2177fde58788bffceab3674d2adc7ab5c49e5adc67b33df02f20"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\rf\\result.json",
+      "bytes": 606,
+      "sha256": "77b6fc37e3643b7eeb5aef977966e1177dc87bf1e15d3b193c2a48348aa888ad"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_17\\rf\\predictions.npz",
+      "bytes": 137873,
+      "sha256": "5f226b0532a1677bf765628144d37f7d9f212de23cb33fcb5dfc43e172ab266c"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\if\\result.json",
+      "bytes": 599,
+      "sha256": "dc1e3a55ade688927a0d41276ea184a950db0e2597e41a6e4e8417cf849069b3"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\if\\predictions.npz",
+      "bytes": 246307,
+      "sha256": "6413a3464fec5721bbaafb26c5c83b1ddcaad1f376bc77ca0ea2b6596b2c83c0"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\lr\\result.json",
+      "bytes": 608,
+      "sha256": "99ebd46f7f2430a5050a2e21a9d657ca6b3f7f0619018d425d06d5649fcff5d6"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\lr\\predictions.npz",
+      "bytes": 2092355,
+      "sha256": "59d5e91942c7bf313c011f777cacfbbcba49ab960df343b2a3dae8bf3e91c47e"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\rf\\result.json",
+      "bytes": 608,
+      "sha256": "afe8a73a86bff5421faf09515a1f57c9a3968cb1fd13b1a666c45f31e7241392"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_2026\\rf\\predictions.npz",
+      "bytes": 139436,
+      "sha256": "e06bacd2f3439fc9596e612a505e76b8af6da1127ef7ad96de4b566280695a36"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\if\\result.json",
+      "bytes": 594,
+      "sha256": "9fafa631769295d5a12659ad5bb48667a6e01a4884e6d13f32d215db8a68a22e"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\if\\predictions.npz",
+      "bytes": 226153,
+      "sha256": "745b4701b5b949f17ebbce3c00267b1eb11971771962544c487c80588728c9f5"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\lr\\result.json",
+      "bytes": 606,
+      "sha256": "86c7cc0b0e1fffec5d9d0cb9005dca97d42d7b1cc2c39b1b19f355f3612ffa9a"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\lr\\predictions.npz",
+      "bytes": 1779523,
+      "sha256": "478f8354d7b81addfd2988d8ea19950597f89fb1079ee0a7ea02515bf180b13a"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\rf\\result.json",
+      "bytes": 604,
+      "sha256": "533ef97c5df3e772fd923d3bdb1380485928d43b3d660518a3f94cff218cf8ae"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-Honeypot-Capture-5-1\\seed_42\\rf\\predictions.npz",
+      "bytes": 141233,
+      "sha256": "0caa52866e257a6d1eba5593e0d80375684c759d34c8bf8fd81e754d9c90e4f4"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\if\\result.json",
+      "bytes": 644,
+      "sha256": "f524459d4cfd6eb67482314a1f9e791d8129594f32810622fc0e8bffa43562dd"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\if\\predictions.npz",
+      "bytes": 173254,
+      "sha256": "d4fe4d8b083fe25784f422e6172d4e70c9d5a61c6a466c8e783618db1934337a"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\lr\\result.json",
+      "bytes": 686,
+      "sha256": "92eab5f661352ced25b26488407bb26e14b6f18c713655678b9f6387ec93e23f"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\lr\\predictions.npz",
+      "bytes": 385523,
+      "sha256": "22ccb8818cd1ade1c3e56e68ad006c57fe269b7c5ba6a49f2b1db92fdd74de81"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\rf\\result.json",
+      "bytes": 684,
+      "sha256": "41aaee7b11cc612d7e28f66f1b5a3dc24831481ed98dc5841e6dc9e9df21386c"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_17\\rf\\predictions.npz",
+      "bytes": 66822,
+      "sha256": "bd114172705d7f6bdacc600d448783dc755014a1ef64845eb5e9d3c94a8550e7"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\if\\result.json",
+      "bytes": 645,
+      "sha256": "0d0236277bab7de6ec65e906b112dfc2aa7c58a17f72765461e195272ed3f9a2"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\if\\predictions.npz",
+      "bytes": 171688,
+      "sha256": "ccf99ef5602cb2af25e32e9017d13d0726739166baf6499068dbe75492690a42"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\lr\\result.json",
+      "bytes": 689,
+      "sha256": "5f369a155c2137ca8ca357a48478d28ea5a3b7b633439d97ab69e06f4102ba47"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\lr\\predictions.npz",
+      "bytes": 385161,
+      "sha256": "9835dcb1597159b00cbeb05eeb2f8d214acb4980968a6460919cca71cc5700f7"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\rf\\result.json",
+      "bytes": 686,
+      "sha256": "a2507d2775f96be478f1300496c19f1681830447a0fdb35eb27fb3b0f1043108"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_2026\\rf\\predictions.npz",
+      "bytes": 87072,
+      "sha256": "a09a5577ff5eadb7a244dc50e159f9c18fe4e00bf0bbeb3984f8e58a2f05a087"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\if\\result.json",
+      "bytes": 644,
+      "sha256": "2cca9a518806e83a958dd998948417f52fccfb84976cf0239fcfec7aed5af599"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\if\\predictions.npz",
+      "bytes": 172241,
+      "sha256": "f3ee7ca7f81d9052c02bd301bd22d30007bd1e2e47b31c5758ba784ec9ccfb26"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\lr\\result.json",
+      "bytes": 686,
+      "sha256": "3429404eca57c50d9c048ef022011bd4f7b7d42d1e767ca8fb2455deaa365c25"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\lr\\predictions.npz",
+      "bytes": 387918,
+      "sha256": "ac309b1485828291dfb11d0eb7c5a5c72c2741956609ebd40574967baf52519f"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\rf\\result.json",
+      "bytes": 681,
+      "sha256": "41bb555e26804833ddef647c93a6bade54e37e83229a60011ff4ebc91dd10c94"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-20-1\\seed_42\\rf\\predictions.npz",
+      "bytes": 61576,
+      "sha256": "d39159226b2f756e0899a5e82c4c255932d0d95054f783c62a827db050fdbb09"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\if\\result.json",
+      "bytes": 681,
+      "sha256": "18da2aed4b08f192fbecef12faaedd8bf4151695f0fba9c0c8412b7417640383"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\if\\predictions.npz",
+      "bytes": 247447,
+      "sha256": "1384f552332b1546784bbbedf387f175ca02e344c20329c2e0bece572d877c8e"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\lr\\result.json",
+      "bytes": 687,
+      "sha256": "0c4b74edf09a108f8756d220212bcbae46580dfda2d5c34447a639ff723ba595"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\lr\\predictions.npz",
+      "bytes": 1336330,
+      "sha256": "585ce9ac10ceb00e5125fd097433e193a47d0f132207c5cc155223337aed73b7"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\rf\\result.json",
+      "bytes": 687,
+      "sha256": "79c5f7709be338e19e4b00286a2d2db6f10d5ed8905d54282d88cc91e665bc20"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_17\\rf\\predictions.npz",
+      "bytes": 105877,
+      "sha256": "dc04b91431680b7e00fbe2aee0f61d95feba5ca80c9c9b68245c2f3fe268c3e5"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\if\\result.json",
+      "bytes": 681,
+      "sha256": "e34de4251b27e142b855b9f8779fc34f7ba1ed98c69a32ef5238fb2af39dc2e1"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\if\\predictions.npz",
+      "bytes": 247276,
+      "sha256": "12577e503e66adb50749b7dbfd77c6a21cd45f1f0f04935d1e0c6734f9a4277d"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\lr\\result.json",
+      "bytes": 690,
+      "sha256": "12b395ac3798794ab05f7d8c61c362b554efd818b88a373f72dc4a3d9c015f95"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\lr\\predictions.npz",
+      "bytes": 1336148,
+      "sha256": "ec78f84c903981109c3c43e7f7098a6a54ea65ac7370777c04d922c0860cd914"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\rf\\result.json",
+      "bytes": 690,
+      "sha256": "511d28f78d68b8483b989898a7c7b40d9ae62842610e7c935d974e015f5bc423"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_2026\\rf\\predictions.npz",
+      "bytes": 112277,
+      "sha256": "06e0da2830ff9c834b73512dcf2763a22aaba4f6fce64dd06322178498092661"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\if\\result.json",
+      "bytes": 678,
+      "sha256": "791c776c5985dd8348a997eb4b1879fc36d6a9e5a565d83bb082c23406d3fdf1"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\if\\predictions.npz",
+      "bytes": 252668,
+      "sha256": "341530a400b3c46ed8b1137d7bc8eab9898178d65056013066f2ccc491ed205c"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\lr\\result.json",
+      "bytes": 687,
+      "sha256": "cffeabe581c2727ed4c44b022c733a9ef5ee9d3a9c0d81e3cf16884201c0ce7a"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\lr\\predictions.npz",
+      "bytes": 1466647,
+      "sha256": "cc4152b38ee9261eeb6174020b3ab4873da8d982f5936b48a0876850a8660317"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\rf\\result.json",
+      "bytes": 687,
+      "sha256": "94610b623edef818cd246057397dbc0c2945ec1073c93803658a21eff777f295"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-34-1\\seed_42\\rf\\predictions.npz",
+      "bytes": 114221,
+      "sha256": "6f57ebe8841da3989f977cee1c7f0a1033a375471daca6e50ea9fa7db649a13f"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\if\\result.json",
+      "bytes": 625,
+      "sha256": "b6f46d73606d382c814d72bb487a44b7f6a4b30af72f446970ca4a3941907480"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\if\\predictions.npz",
+      "bytes": 81748,
+      "sha256": "6a71c2e25a2770f7b468ef115e4c30f7b8ae453f5746900ae6671212c524c93e"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\lr\\result.json",
+      "bytes": 668,
+      "sha256": "80077a613ad7d30b0eab64a8e07c4596aa07d07670a1cfe51ddf3f217cf63ded"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\lr\\predictions.npz",
+      "bytes": 182149,
+      "sha256": "397f3ecc0dacecdd95803c73dbb51cd695e797f8e00e90d05402d3b6b8c78e4f"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\rf\\result.json",
+      "bytes": 682,
+      "sha256": "a51315533e2526c043ccf9cf748e13d856d64bc14213438547458e1baa1dbf88"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_17\\rf\\predictions.npz",
+      "bytes": 52897,
+      "sha256": "860d7c84781462f9ab4d24a6bc4ccad7dbffdc3c04cce4ebc0cd0fa7af0f14f4"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\if\\result.json",
+      "bytes": 626,
+      "sha256": "a499af09d799b0435c0a68d1d86d06f8601dcaeee0c15f6a791040c67b028fe0"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\if\\predictions.npz",
+      "bytes": 82386,
+      "sha256": "924fb757d1f15cf6e361e98916dd80a9e7815f83c2af1695d78ffd7ab15b7c30"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\lr\\result.json",
+      "bytes": 686,
+      "sha256": "509a6e76c0458d6fced8701fe672948cedba69ac48518ee577e899a6899e3a8b"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\lr\\predictions.npz",
+      "bytes": 182063,
+      "sha256": "0cfe660b2f76fb3035d4c107eb062bac0c38e54d1812068628f0c2eca1c959ac"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\rf\\result.json",
+      "bytes": 682,
+      "sha256": "e8ffb44a6340098fcf01ecfaadfd15d5630055c01b1078c099dcafe18d10abb9"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_2026\\rf\\predictions.npz",
+      "bytes": 60041,
+      "sha256": "3aea6c1e7264669b6178c0bd48d14bc2f54ce63547ee037092a33ecf6cb2423a"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\if\\result.json",
+      "bytes": 624,
+      "sha256": "1c59b55e1d367bb6188a69a57c8f3092927b2abc8a86ae33b3ea7db958341310"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\if\\predictions.npz",
+      "bytes": 81710,
+      "sha256": "b93831f4daa484b4108c15ec1f337dc6eb554518f2a68751adead2ad9e244f51"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\lr\\result.json",
+      "bytes": 683,
+      "sha256": "2924af854fc916ad7328adedc8707ef8a9a3dcde352f069560baecf10f75d106"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\lr\\predictions.npz",
+      "bytes": 184588,
+      "sha256": "3e937739378445add5eec6e7da375f87fe93923c62214bd218ea74693cdd4208"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\rf\\result.json",
+      "bytes": 679,
+      "sha256": "006ca7f8c513764d0f5b5d63f2c9be1e9dab3682cdc9bfc0e56829de3c909ea1"
+    },
+    {
+      "path": "artifacts\\external_gpu\\iot23_CTU-IoT-Malware-Capture-8-1\\seed_42\\rf\\predictions.npz",
+      "bytes": 44230,
+      "sha256": "c6e6b80ffb4d1da39b779ff29d929a6d0239c01f261d7cf24475307dfcaccead"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_17\\if\\result.json",
+      "bytes": 662,
+      "sha256": "cd737aa666f44304842e999657a1e362b88027e0213ea6060ddd41666ae71cd1"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_17\\if\\predictions.npz",
+      "bytes": 1215109,
+      "sha256": "9bada7f8c380293565601758c7d77c02d0bf29917c5da8bc050752493da386e5"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_17\\lr\\result.json",
+      "bytes": 673,
+      "sha256": "5a1c24df3a090a999dab2f682c0457ad3a49ff8bfa2be6d6640587958ddd809a"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_17\\lr\\predictions.npz",
+      "bytes": 16851106,
+      "sha256": "d0f256038e9910fa2d59b6c2f2b2a19244eadfd0d5a7453360014c1790baa0e1"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_17\\rf\\result.json",
+      "bytes": 634,
+      "sha256": "20b6d7b7eafa8d5006d1735efcb72b70cde95e01c465c73c520244a5ab49d820"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_17\\rf\\predictions.npz",
+      "bytes": 719593,
+      "sha256": "e24821df0d3b920e8a593cec66ca899a303fe69f2a3abceb4790c55517623376"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_2026\\if\\result.json",
+      "bytes": 663,
+      "sha256": "b666e74ac77abc042ca366f869caad50bc0fb5122917e342a3e64bb7c2e0d643"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_2026\\if\\predictions.npz",
+      "bytes": 1612499,
+      "sha256": "2b8058c248c387d4533f0fdea280bc50e8596512ae5677b2a0fddf0576610b5a"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_2026\\lr\\result.json",
+      "bytes": 674,
+      "sha256": "56deefa3736c96941e2e2a3cd5366ef9b4e89fefda52ae8f4090ce2210ede3df"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_2026\\lr\\predictions.npz",
+      "bytes": 16828860,
+      "sha256": "499edf5a1499abe4f2844ec9f820ac5e93c8cc6da8218ac14f7e3b092a325dfb"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_2026\\rf\\result.json",
+      "bytes": 651,
+      "sha256": "e9fd879b7b0355a99737119b3403cb64ee2b5912d1d86b35adc14ad629c11d6e"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_2026\\rf\\predictions.npz",
+      "bytes": 836620,
+      "sha256": "7a115b9404a96bf6bd9b2b9aed940081e1662affc07acc200c55c0ce53893839"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_42\\if\\result.json",
+      "bytes": 661,
+      "sha256": "9cc3ea8b5a725c8d7c3b7fd7b2c251f923c939a70a96a04a9db3a6af88f7ca92"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_42\\if\\predictions.npz",
+      "bytes": 1334949,
+      "sha256": "af3a2b2ba2e406d8a591f1c3adc24cf5892229083ad3ffbd0f15df28c97fb273"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_42\\lr\\result.json",
+      "bytes": 676,
+      "sha256": "23170005255589a82d666352e41097d5a1d316e6e9cac9e8b2f8e29e5bc0cfc6"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_42\\lr\\predictions.npz",
+      "bytes": 16934253,
+      "sha256": "982724bf089e50c49178cf6ba712e8e9a4b83b82be214c490462feb903f929f3"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_42\\rf\\result.json",
+      "bytes": 647,
+      "sha256": "a6d668b2a2dbe8bb464add2269301c1a4f74f71a14b7538eeadd6e5fdee3c8a7"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_fuzzing\\seed_42\\rf\\predictions.npz",
+      "bytes": 953916,
+      "sha256": "d39009e6e4ce1656cc22e60f811b99b24f5fbe379544336d1472f0442163d2fd"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_17\\if\\result.json",
+      "bytes": 671,
+      "sha256": "b219f503b00c6ff9527688c17b49de8c970a14e01f54e08d649bb74b54c1bd8f"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_17\\if\\predictions.npz",
+      "bytes": 1402436,
+      "sha256": "7953ecd95eb9d4ccb63a0b99f74c29ad55da5923c68a249c2c39b1691b6ed5c4"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_17\\lr\\result.json",
+      "bytes": 669,
+      "sha256": "3534e315643eb35d8f88ac225fb270e37afd59356f319b4cf3035f203d2f1ab0"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_17\\lr\\predictions.npz",
+      "bytes": 12240243,
+      "sha256": "e984879f1dd4258e9b704ef954d4919695ce2a094a5395cecba218710f3180f6"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_17\\rf\\result.json",
+      "bytes": 649,
+      "sha256": "59a1b7bccd7a3b54289a4609816fe677cce3487fa6f254a0142b00f4244c1983"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_17\\rf\\predictions.npz",
+      "bytes": 917354,
+      "sha256": "91e9031f32c6a8942ed5504d7db30c19d4c540ffa8ee2048b953ef15e12d33cf"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_2026\\if\\result.json",
+      "bytes": 668,
+      "sha256": "6ee4d2fe41f1bf77cec6e5e548c71bbc4236d3b1cd8868b7aae1bea1e9fb8730"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_2026\\if\\predictions.npz",
+      "bytes": 1452537,
+      "sha256": "49026cd54b4c43670a4038a79dbd1846fd94a1d87883a3ba3dc78897cbf587d7"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_2026\\lr\\result.json",
+      "bytes": 669,
+      "sha256": "71b4195e45f1ce3b15dc0578e88e2550e165cb95aa5e45e577bcb1b22a0838d5"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_2026\\lr\\predictions.npz",
+      "bytes": 12330953,
+      "sha256": "e7d5e8221e4324802450d3f9c02a44bcdb4f5987d951aa3dcfd408929282ce46"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_2026\\rf\\result.json",
+      "bytes": 649,
+      "sha256": "2a95fd1eb2e079dfeeaeb9ed2f41e1a0aadcf8f4d25d6b0f99c3f95a29a05bdf"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_2026\\rf\\predictions.npz",
+      "bytes": 820939,
+      "sha256": "9cbd2350918b6a87e8a39c5ac3a073fc89b0761c5acc38d72aad44d7d403f8bf"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_42\\if\\result.json",
+      "bytes": 667,
+      "sha256": "91a028584f1d7592d310008b73be930884898be2d1e08f79952e542d3e389ec3"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_42\\if\\predictions.npz",
+      "bytes": 1449511,
+      "sha256": "43486ca46e46fdfd7250c1da4b9e9107e9da9c3c05cfe10a40e52675b2da857d"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_42\\lr\\result.json",
+      "bytes": 669,
+      "sha256": "a9c3b23d7aadce4cc5ade05090157608263961f093d306c3ac0ac2841aac5ceb"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_42\\lr\\predictions.npz",
+      "bytes": 12085193,
+      "sha256": "71d677c34e4566f51a5463091a271936fddd6b8bf843053eb4fcb271a67a5807"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_42\\rf\\result.json",
+      "bytes": 665,
+      "sha256": "0230c1b1593e549c328d2966ba5bd0addb0d3da371f3f7c09578e3814c83b561"
+    },
+    {
+      "path": "artifacts\\external_gpu\\kitsune_os_scan\\seed_42\\rf\\predictions.npz",
+      "bytes": 990525,
+      "sha256": "a0b5febc4a866ab1ee75500cfb588f7b49bdbef0c06c4c824b0cfd7b739c90b0"
+    }
+  ],
+  "new_estimator_fits": 0
+}

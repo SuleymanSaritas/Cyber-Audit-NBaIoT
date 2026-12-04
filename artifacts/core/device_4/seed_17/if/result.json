@@ -1,0 +1,117 @@
+{
+  "n": 1098677,
+  "benign": 175240,
+  "attack": 923437,
+  "tn": 171607,
+  "fp": 3633,
+  "fn": 802904,
+  "tp": 120533,
+  "ap": 0.9652173833452056,
+  "roc_auc": 0.8937639189414346,
+  "pr_auc": 0.9639707597417174,
+  "recall": 0.13052650045428113,
+  "precision": 0.9707407825008456,
+  "f1": 0.23011197944259418,
+  "fpr": 0.020731568135128966,
+  "fp_per_10000": 207.31568135128967,
+  "attack_prevalence": 0.8404990729759519,
+  "threshold": 0.6492816398831285,
+  "undefined_reason": null,
+  "run_id": "device_4_seed_17_if",
+  "status": "complete",
+  "device_id": 4,
+  "device_name": "Philips_B120N10_Baby_Monitor",
+  "calibration_device": 5,
+  "fitting_devices": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9
+  ],
+  "model": "if",
+  "seed": 17,
+  "parameter": null,
+  "fitting_rows": 25000,
+  "quotas": [
+    {
+      "device": 1,
+      "label": 0,
+      "eligible": 49548,
+      "sampled": 3572
+    },
+    {
+      "device": 2,
+      "label": 0,
+      "eligible": 13113,
+      "sampled": 3572
+    },
+    {
+      "device": 3,
+      "label": 0,
+      "eligible": 39100,
+      "sampled": 3572
+    },
+    {
+      "device": 6,
+      "label": 0,
+      "eligible": 98514,
+      "sampled": 3571
+    },
+    {
+      "device": 7,
+      "label": 0,
+      "eligible": 52150,
+      "sampled": 3571
+    },
+    {
+      "device": 8,
+      "label": 0,
+      "eligible": 46585,
+      "sampled": 3571
+    },
+    {
+      "device": 9,
+      "label": 0,
+      "eligible": 19528,
+      "sampled": 3571
+    }
+  ],
+  "calibration_rows": 62154,
+  "calibration_fpr": 0.00999131190269331,
+  "calibration_excluded_overlap": 0,
+  "fit_seconds": 0.6009570000005624,
+  "score_seconds": 8.82294230000025,
+  "total_seconds": 9.508125199999995,
+  "rss_bytes": 4697608192,
+  "config_sha256": "bfe1c219acfeb9cf19c37bd7aafeb79991edfab516c0ebceee7473246bbe095e",
+  "model_sha256": "93d9a4c6711d68917a9b134899ce5ad00879936fbc3568d528e7c77b89f51829",
+  "inventory_sha256": "8bd03a879cc2ee9ca442732c5b76d8db8acdc5fd42d59d4652a2484231107b67",
+  "completed_utc": "2026-10-28T13:35:53.026886+00:00",
+  "subtype_recall": {
+    "gafgyt.combo": 0.03726441051038657,
+    "gafgyt.junk": 0.15637235881336203,
+    "gafgyt.scan": 0.0011486413726264403,
+    "gafgyt.tcp": 0.0,
+    "gafgyt.udp": 0.0,
+    "mirai.ack": 0.4559880600945974,
+    "mirai.scan": 0.0,
+    "mirai.syn": 1.693078694297711e-05,
+    "mirai.udp": 0.12492512693863635,
+    "mirai.udpplain": 0.5597836847836848
+  },
+  "threshold_sensitivity": {
+    "0.001": {
+      "threshold": 0.6654768886796002,
+      "fpr": 0.015675644829947502,
+      "recall": 0.04898439200508535
+    },
+    "0.05": {
+      "threshold": 0.6132896425497943,
+      "fpr": 0.025673362246062544,
+      "recall": 0.4434422705609587
+    }
+  }
+}

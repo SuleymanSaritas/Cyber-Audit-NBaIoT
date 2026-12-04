@@ -1,0 +1,159 @@
+{
+  "n": 835876,
+  "benign": 13113,
+  "attack": 822763,
+  "tn": 13100,
+  "fp": 13,
+  "fn": 337,
+  "tp": 822426,
+  "ap": 0.9999984517913773,
+  "roc_auc": 0.9999128417387003,
+  "pr_auc": 0.9999984517867514,
+  "recall": 0.9995904045271846,
+  "precision": 0.9999841933565894,
+  "f1": 0.9997872601662289,
+  "fpr": 0.0009913825974224052,
+  "fp_per_10000": 9.913825974224052,
+  "attack_prevalence": 0.9843122664127215,
+  "threshold": 0.12247060415500051,
+  "undefined_reason": null,
+  "run_id": "device_2_seed_42_lr",
+  "status": "complete",
+  "device_id": 2,
+  "device_name": "Ecobee_Thermostat",
+  "calibration_device": 3,
+  "fitting_devices": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "model": "lr",
+  "seed": 42,
+  "parameter": 1.0,
+  "fitting_rows": 25000,
+  "quotas": [
+    {
+      "device": 1,
+      "label": 0,
+      "eligible": 49548,
+      "sampled": 1786
+    },
+    {
+      "device": 1,
+      "label": 1,
+      "eligible": 662132,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 175240,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 1,
+      "eligible": 617107,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 0,
+      "eligible": 62154,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 1,
+      "eligible": 447718,
+      "sampled": 1786
+    },
+    {
+      "device": 6,
+      "label": 0,
+      "eligible": 98511,
+      "sampled": 1786
+    },
+    {
+      "device": 6,
+      "label": 1,
+      "eligible": 433466,
+      "sampled": 1786
+    },
+    {
+      "device": 7,
+      "label": 0,
+      "eligible": 52150,
+      "sampled": 1786
+    },
+    {
+      "device": 7,
+      "label": 1,
+      "eligible": 6675,
+      "sampled": 1786
+    },
+    {
+      "device": 8,
+      "label": 0,
+      "eligible": 46585,
+      "sampled": 1785
+    },
+    {
+      "device": 8,
+      "label": 1,
+      "eligible": 18184,
+      "sampled": 1785
+    },
+    {
+      "device": 9,
+      "label": 0,
+      "eligible": 19528,
+      "sampled": 1785
+    },
+    {
+      "device": 9,
+      "label": 1,
+      "eligible": 39917,
+      "sampled": 1785
+    }
+  ],
+  "calibration_rows": 39100,
+  "calibration_fpr": 0.009974424552429667,
+  "calibration_excluded_overlap": 0,
+  "fit_seconds": 0.7915791999994326,
+  "score_seconds": 3.1439917999996396,
+  "total_seconds": 3.9375707999997758,
+  "rss_bytes": 3118833664,
+  "config_sha256": "bfe1c219acfeb9cf19c37bd7aafeb79991edfab516c0ebceee7473246bbe095e",
+  "model_sha256": "419586c4dddbbbfdbd4d095a611769dd9cc90d93d6d4cbf76b99abf2007e624c",
+  "inventory_sha256": "8bd03a879cc2ee9ca442732c5b76d8db8acdc5fd42d59d4652a2484231107b67",
+  "completed_utc": "2026-10-28T13:32:41.067862+00:00",
+  "subtype_recall": {
+    "gafgyt.combo": 0.9999434090394628,
+    "gafgyt.junk": 0.9997690683557667,
+    "gafgyt.scan": 0.9936349749036153,
+    "gafgyt.tcp": 0.9990528409509477,
+    "gafgyt.udp": 0.9995133169833287,
+    "mirai.ack": 1.0,
+    "mirai.scan": 0.9999768475643638,
+    "mirai.syn": 1.0,
+    "mirai.udp": 0.9999735940480985,
+    "mirai.udpplain": 0.9999313249702408
+  },
+  "threshold_sensitivity": {
+    "0.001": {
+      "threshold": 0.9741970396918793,
+      "fpr": 0.0006100815984137879,
+      "recall": 0.9822293904806123
+    },
+    "0.05": {
+      "threshold": 0.005721578739345176,
+      "fpr": 0.05505986425684435,
+      "recall": 0.9997496241323444
+    }
+  }
+}

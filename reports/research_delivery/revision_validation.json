@@ -1,0 +1,77 @@
+{
+  "status": "passed",
+  "date": "2026-10-29",
+  "source_sha256": "3a062906beb0cb8e70ee606381a3000c7fd2d832548a551a788b39656cf58d27",
+  "source_unchanged": true,
+  "proposal": {
+    "file": "PROPOSAL_ORIGINAL_FORMAT_REVISED.docx",
+    "pages": 32,
+    "sections": 4,
+    "tables": 4,
+    "figures": 2,
+    "author_year_references": 15,
+    "unchanged_template_package_parts": [
+      "_rels/.rels",
+      "docProps/app.xml",
+      "docProps/core.xml",
+      "word/header1.xml",
+      "word/footer3.xml",
+      "word/styles.xml",
+      "word/endnotes.xml",
+      "word/header3.xml",
+      "word/numbering.xml",
+      "word/header4.xml",
+      "customXml/item1.xml",
+      "customXml/_rels/item1.xml.rels",
+      "customXml/itemProps1.xml",
+      "word/footnotes.xml",
+      "word/footer2.xml",
+      "word/theme/theme1.xml",
+      "word/webSettings.xml",
+      "word/header2.xml",
+      "word/fontTable.xml",
+      "word/settings.xml",
+      "word/footer1.xml",
+      "word/footer4.xml"
+    ],
+    "cover_xml_identical": true,
+    "cover_pixel_identical": true,
+    "section_xml_identical": true,
+    "all_six_findings_headings_visible": true,
+    "field_caches": {
+      "status": "passed",
+      "field_caches_refreshed": 45,
+      "NUMPAGES": "32",
+      "method": "Only original package document.xml field-result text patched from Word refreshed copy; all opaque parts untouched."
+    }
+  },
+  "presentation": {
+    "file": "PROJE_SUNUMU_YENI_TASARIM.pptx",
+    "slides": 16,
+    "native_editable_charts": 10,
+    "native_tables": 3,
+    "embedded_workbooks": 10,
+    "speaker_notes": 16,
+    "finalizer_sha_matches": true,
+    "native_powerpoint_render": "passed"
+  },
+  "visual_review": {
+    "proposal_pages": 32,
+    "presentation_slides": 16,
+    "method": "Actual Microsoft Word and PowerPoint renders inspected at full size. Whole-document contact sheets checked after pagination repair.",
+    "remaining_layout_issues": []
+  },
+  "preservation": "No model/data/threshold/inference changes; original proposal and previous deliveries retained.",
+  "files": [
+    {
+      "name": "PROPOSAL_ORIGINAL_FORMAT_REVISED.docx",
+      "bytes": 130699,
+      "sha256": "307c49fa452ecb76e9ba55bb3f20b689ad833bf0df529a8c4fc12c12615bf8c1"
+    },
+    {
+      "name": "PROJE_SUNUMU_YENI_TASARIM.pptx",
+      "bytes": 1740350,
+      "sha256": "3b5d2f3e350ee0995947cc94456e5d0881d15994edb60d2fc18904e7e0fd1087"
+    }
+  ]
+}

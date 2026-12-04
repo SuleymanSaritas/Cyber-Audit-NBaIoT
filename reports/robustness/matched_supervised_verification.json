@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "verified_lr_rf_pairs": 156,
+  "checks": [
+    "matched fitting row identities",
+    "matched test rows and labels",
+    "matched calibration rows"
+  ]
+}

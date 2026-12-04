@@ -1,0 +1,49 @@
+{
+  "scope": "original float64 identity diagnostic, not near-duplicate analysis",
+  "test_rows_removed": 0,
+  "source_models_retrained": false,
+  "rows": [
+    {
+      "capture": "iot23_CTU-Honeypot-Capture-4-1",
+      "rows": 21664,
+      "matching_any_original_source_rows": 0,
+      "matching_frozen_cpu_fitting_sample_union": 0
+    },
+    {
+      "capture": "iot23_CTU-Honeypot-Capture-5-1",
+      "rows": 398312,
+      "matching_any_original_source_rows": 0,
+      "matching_frozen_cpu_fitting_sample_union": 0
+    },
+    {
+      "capture": "iot23_CTU-IoT-Malware-Capture-20-1",
+      "rows": 50156,
+      "matching_any_original_source_rows": 0,
+      "matching_frozen_cpu_fitting_sample_union": 0
+    },
+    {
+      "capture": "iot23_CTU-IoT-Malware-Capture-34-1",
+      "rows": 233865,
+      "matching_any_original_source_rows": 0,
+      "matching_frozen_cpu_fitting_sample_union": 0
+    },
+    {
+      "capture": "iot23_CTU-IoT-Malware-Capture-8-1",
+      "rows": 23623,
+      "matching_any_original_source_rows": 0,
+      "matching_frozen_cpu_fitting_sample_union": 0
+    },
+    {
+      "capture": "kitsune_fuzzing",
+      "rows": 2244139,
+      "matching_any_original_source_rows": 0,
+      "matching_frozen_cpu_fitting_sample_union": 0
+    },
+    {
+      "capture": "kitsune_os_scan",
+      "rows": 1697851,
+      "matching_any_original_source_rows": 0,
+      "matching_frozen_cpu_fitting_sample_union": 0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "successful_runs": 81,
+  "expected_runs": 81,
+  "test_rows_scored": 63563454,
+  "config_sha256": "bfe1c219acfeb9cf19c37bd7aafeb79991edfab516c0ebceee7473246bbe095e",
+  "h1_mean_ap_difference": 5.345082325778103e-05,
+  "created_utc": "2026-10-28T16:51:05.596908+00:00"
+}

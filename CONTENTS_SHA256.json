@@ -1,0 +1,62 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 48,
+    "sha256": "200d495417d222b11f99581a1359486d0fefb5add0faa53f1e44544032619b1a"
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 3648,
+    "sha256": "baa4ea40af22cc2315cb6684a37500c3eeaa0312a3643d3d99a27582888ad194"
+  },
+  {
+    "path": "CODEX_START_PROMPT.md",
+    "bytes": 2043,
+    "sha256": "72d9a0ea7cbaa0b08f67f541325b8b33f6e54953aa5cb2dd3e621fcb554b6276"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2528,
+    "sha256": "a55f8ec5b91322afcd7b49f4b92642e692bf3b7a0a6533b02e39fd7c4bddffde"
+  },
+  {
+    "path": "config/protocol_draft.json",
+    "bytes": 2136,
+    "sha256": "08ba8962b5dfdb7b0c93002df88072206bfcc0b3e7e631caab26780583f9e229"
+  },
+  {
+    "path": "docs/BAU_English_Project_Proposal-2.docx",
+    "bytes": 58828,
+    "sha256": "3a062906beb0cb8e70ee606381a3000c7fd2d832548a551a788b39656cf58d27"
+  },
+  {
+    "path": "docs/Claude_Project_Handoff_EN.md",
+    "bytes": 34226,
+    "sha256": "6baefad023ea47f0da733312ce992eee93ce5b1e772598fad15b840b56c15b51"
+  },
+  {
+    "path": "docs/DECISION_LOG.md",
+    "bytes": 1774,
+    "sha256": "edc19214648e08625053e009f7600a14247ba5b9156f906554d295fb6b8be463"
+  },
+  {
+    "path": "docs/Proposal_Extracted_Text.txt",
+    "bytes": 49883,
+    "sha256": "fdb062c27a5cc3535b5cc9ebe1fabd4a5734539ac80d9d90c324a2bd427fbe0f"
+  },
+  {
+    "path": "docs/STATUS_AND_BACKLOG.md",
+    "bytes": 2880,
+    "sha256": "54eb47e2107d32cff34482da52f99a8c83180d987f5e8aef70dfd78b3f906a55"
+  },
+  {
+    "path": "sources/Proposal_References_Extract.txt",
+    "bytes": 6610,
+    "sha256": "43dcfca41dab7c7231b049f974d896cbf4fa649d21f4c9e987813399aff828cc"
+  },
+  {
+    "path": "sources/SOURCES.md",
+    "bytes": 2121,
+    "sha256": "bb12becb3ac6375aafd6859cb045898eeaef184e6fd0aa56dea1c3650cf225f8"
+  }
+]

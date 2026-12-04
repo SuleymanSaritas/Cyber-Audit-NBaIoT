@@ -1,0 +1,14 @@
+{
+  "url": "https://www.kaggle.com/api/v1/datasets/download/ymirsky/network-attack-dataset-kitsune/OS%20Scan%2FOS_Scan_pcap.pcapng",
+  "path": "kitsune/raw/os_scan/OS_Scan_pcap.pcapng.zip",
+  "bytes": 211906152,
+  "sha256": "baea59b1191e84c5533e89d1ddc9b33c0ab1cf2f913d46b3a8a458f472473ae5",
+  "zip_members": [
+    {
+      "name": "OS_Scan_pcap.pcapng",
+      "bytes": 333076516,
+      "crc32": "cb0284b7"
+    }
+  ],
+  "retrieved_utc": "2026-10-28T20:48:43Z"
+}

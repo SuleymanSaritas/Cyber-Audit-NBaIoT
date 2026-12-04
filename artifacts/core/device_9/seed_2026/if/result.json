@@ -1,0 +1,117 @@
+{
+  "n": 850826,
+  "benign": 19528,
+  "attack": 831298,
+  "tn": 17739,
+  "fp": 1789,
+  "fn": 5,
+  "tp": 831293,
+  "ap": 0.9993177933061305,
+  "roc_auc": 0.9763684542503916,
+  "pr_auc": 0.999270691777409,
+  "recall": 0.9999939853097205,
+  "precision": 0.9978525523297826,
+  "f1": 0.9989221211502181,
+  "fpr": 0.09161204424416222,
+  "fp_per_10000": 916.1204424416222,
+  "attack_prevalence": 0.9770481861156101,
+  "threshold": 0.46096079415492,
+  "undefined_reason": null,
+  "run_id": "device_9_seed_2026_if",
+  "status": "complete",
+  "device_id": 9,
+  "device_name": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+  "calibration_device": 1,
+  "fitting_devices": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "model": "if",
+  "seed": 2026,
+  "parameter": null,
+  "fitting_rows": 25000,
+  "quotas": [
+    {
+      "device": 2,
+      "label": 0,
+      "eligible": 13113,
+      "sampled": 3572
+    },
+    {
+      "device": 3,
+      "label": 0,
+      "eligible": 39100,
+      "sampled": 3572
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 175240,
+      "sampled": 3572
+    },
+    {
+      "device": 5,
+      "label": 0,
+      "eligible": 62154,
+      "sampled": 3571
+    },
+    {
+      "device": 6,
+      "label": 0,
+      "eligible": 98514,
+      "sampled": 3571
+    },
+    {
+      "device": 7,
+      "label": 0,
+      "eligible": 52150,
+      "sampled": 3571
+    },
+    {
+      "device": 8,
+      "label": 0,
+      "eligible": 46585,
+      "sampled": 3571
+    }
+  ],
+  "calibration_rows": 49548,
+  "calibration_fpr": 0.009990312424315815,
+  "calibration_excluded_overlap": 0,
+  "fit_seconds": 0.44754229999944073,
+  "score_seconds": 6.021108300000378,
+  "total_seconds": 6.538265999999567,
+  "rss_bytes": 6881345536,
+  "config_sha256": "bfe1c219acfeb9cf19c37bd7aafeb79991edfab516c0ebceee7473246bbe095e",
+  "model_sha256": "32b0ac3e7caae896f90b4f44605aacf51da9c389254ab59852acedf9f5e50d24",
+  "inventory_sha256": "8bd03a879cc2ee9ca442732c5b76d8db8acdc5fd42d59d4652a2484231107b67",
+  "completed_utc": "2026-10-28T13:44:42.022687+00:00",
+  "subtype_recall": {
+    "gafgyt.combo": 1.0,
+    "gafgyt.junk": 1.0,
+    "gafgyt.scan": 0.99982500349993,
+    "gafgyt.tcp": 1.0,
+    "gafgyt.udp": 1.0,
+    "mirai.ack": 1.0,
+    "mirai.scan": 1.0,
+    "mirai.syn": 1.0,
+    "mirai.udp": 1.0,
+    "mirai.udpplain": 1.0
+  },
+  "threshold_sensitivity": {
+    "0.001": {
+      "threshold": 0.5647598763118832,
+      "fpr": 0.03231257681278165,
+      "recall": 0.6329499168769803
+    },
+    "0.05": {
+      "threshold": 0.4262749437764618,
+      "fpr": 0.41693977877918886,
+      "recall": 1.0
+    }
+  }
+}

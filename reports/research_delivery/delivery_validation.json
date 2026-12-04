@@ -1,0 +1,160 @@
+{
+  "status": "passed",
+  "date": "2026-10-29",
+  "original_proposal_sha256": "3a062906beb0cb8e70ee606381a3000c7fd2d832548a551a788b39656cf58d27",
+  "original_proposal_unchanged": true,
+  "documents": {
+    "GENEL_RAPOR_DENEYLER_VE_SONUCLAR": {
+      "pages": 11,
+      "figures": 3,
+      "bibliography_entries": 15,
+      "status": "passed"
+    },
+    "PROPOSAL_UPDATED_EXPERIMENTS_AND_RESULTS": {
+      "pages": 16,
+      "figures": 1,
+      "bibliography_entries": 15,
+      "status": "passed"
+    }
+  },
+  "presentation": {
+    "slides": 14,
+    "native_editable_charts": 9,
+    "native_editable_tables": 4,
+    "speaker_notes": 14,
+    "embedded_literal_workbooks": 9,
+    "powerpoint_native_render": "passed"
+  },
+  "visual_review": {
+    "method": "All Word-rendered pages and all native PowerPoint-rendered slides inspected; full-size and contact-sheet review. Final cover/English figure/evidence paths rechecked.",
+    "docx_pages": 27,
+    "pptx_slides": 14,
+    "issues_remaining": [],
+    "canonical_docx_renderer": "LibreOffice unavailable; installed Microsoft Word read-only COM export used, then pypdfium2 PNG rendering."
+  },
+  "research_claim_boundary": "Targeted literature review, not systematic. No new fit or inference. Institutional approval, full RQ5 scaling and fresh unused-domain validation remain open.",
+  "files": [
+    {
+      "path": "GENEL_RAPOR_DENEYLER_VE_SONUCLAR.docx",
+      "bytes": 132221,
+      "sha256": "8ae3637b9cb845a71564b79f5cff1dae731ba0866d95814014f5fe8fd6057456"
+    },
+    {
+      "path": "PROJE_SUNUMU_DENEYLER_VE_SONUCLAR.pptx",
+      "bytes": 93337,
+      "sha256": "f90db41239bde2d708b805f835f5acab462d1ec2f2acc82922c1beb5970e9081"
+    },
+    {
+      "path": "PROPOSAL_UPDATED_EXPERIMENTS_AND_RESULTS.docx",
+      "bytes": 86147,
+      "sha256": "012ad6f4c47bf1dafc2741e25562d869fd730c8e8efad9182827265cfe22c386"
+    }
+  ],
+  "source_manifest": [
+    {
+      "path": "reports/core_summary.csv",
+      "bytes": 750,
+      "sha256": "bfc267bc873f7967086050c6c3f47a7886ffb5547ff72c07dec10b00958e2f81"
+    },
+    {
+      "path": "reports/colab_gpu/gpu_summary.csv",
+      "bytes": 701,
+      "sha256": "3cb1bb922c90faae05d004786f30f673d6da33c0e4948c0893dd0b6bdae26cc8"
+    },
+    {
+      "path": "reports/robustness/comparison.csv",
+      "bytes": 2919,
+      "sha256": "146d3a4c6423d92b8215349e5d1c250c60067fd41ff00d0212075e57f64e5a78"
+    },
+    {
+      "path": "reports/external_eval/capture_means.csv",
+      "bytes": 6752,
+      "sha256": "36317511fa72fb0dc44c7b44643fb267decb0d1cac3eb75f091fa8ad334aef8f"
+    },
+    {
+      "path": "reports/threshold_adaptation/descriptive_macro.csv",
+      "bytes": 2226,
+      "sha256": "05f3d4e4a0b242936e84357b22c2c64b7ce5f7ff20a23b3e3fad14d620184645"
+    },
+    {
+      "path": "reports/mixed_experiment_v1/external_macro.csv",
+      "bytes": 2301,
+      "sha256": "cb5cbce13e1a3b5b945286cc8346025eda6453114e7f31fee7cae50b233b52bd"
+    },
+    {
+      "path": "reports/mixed_experiment_v1/capture_means.csv",
+      "bytes": 9829,
+      "sha256": "03b7d2d589d2590bec6d4db58362c5d95b768473d0e537e6fa59b3573ceb74be"
+    },
+    {
+      "path": "reports/robustness/feature_family_contributions.csv",
+      "bytes": 21693,
+      "sha256": "05980ed721f7f384ccbd46afef057750191598e1620639cfba5c6c85e02bd718"
+    },
+    {
+      "path": "reports/robustness/explanation_stability.csv",
+      "bytes": 145,
+      "sha256": "5671a99076bcf88a3e6521473c97f7afda906124a3e41854957ddc1ab1a0a6e8"
+    },
+    {
+      "path": "reports/robustness/unique_vector_metrics.csv",
+      "bytes": 19468,
+      "sha256": "326ff89013f371ae273d0f10136a043ab44eb43197a94982621c45d7213183f3"
+    },
+    {
+      "path": "reports/data_inventory.json",
+      "bytes": 37531,
+      "sha256": "8bd03a879cc2ee9ca442732c5b76d8db8acdc5fd42d59d4652a2484231107b67"
+    },
+    {
+      "path": "reports/external_data/feature_fixture_probe.json",
+      "bytes": 921,
+      "sha256": "26764bc492a97f3850e8ce5d5cbc3318eca98f7e659dac005bebc0535a2a5327"
+    },
+    {
+      "path": "reports/external_data/inventory.csv",
+      "bytes": 316,
+      "sha256": "c1f9e1f9c748df43fd1c13ddf29330cfd4e4913374e566a7d55862d8fef4c913"
+    },
+    {
+      "path": "reports/external_data/alignment_independent_checks.json",
+      "bytes": 1958,
+      "sha256": "4752e7f42f53c730624604190ce93d4b79658c426f2d2015f3b3d0c4d4b37b6b"
+    },
+    {
+      "path": "reports/verification.json",
+      "bytes": 579,
+      "sha256": "76c8a545805d0c08ba119771fd6091f49b978cf87008860136b5d62c5d3f46a3"
+    },
+    {
+      "path": "reports/colab_gpu/verification.json",
+      "bytes": 338,
+      "sha256": "a12f5333d3fcb4b71b36302efce8ed8190ddb1a623033177d239338216d6a48e"
+    },
+    {
+      "path": "reports/robustness/gpu_verification.json",
+      "bytes": 614,
+      "sha256": "3fd1d193a627af676529d413e54ae7069acd62bbf419213e74ea60e1b080f2ea"
+    },
+    {
+      "path": "reports/external_eval/verification.json",
+      "bytes": 585,
+      "sha256": "6b8f5984650e9abf4def274c396f451882cfb5d9840507b302f610768ec4eef5"
+    },
+    {
+      "path": "reports/threshold_adaptation/verification.json",
+      "bytes": 426,
+      "sha256": "7061359f442f6c51bc347050a2acc0515a3fdd179ecc010b0702bb2f53581b12"
+    },
+    {
+      "path": "reports/mixed_experiment_v1/verification.json",
+      "bytes": 5204,
+      "sha256": "bbcdfa3a5d5b4c1c8862d1ff025a72453dffe6423b5784364396f55c8491483b"
+    },
+    {
+      "path": "reports/mixed_experiment_v1/preservation_verification.json",
+      "bytes": 158,
+      "sha256": "d719bce7fc4856e71cdf6623d42411d32c43b4008d1502cd3618e65be52dc54f"
+    }
+  ]
+}

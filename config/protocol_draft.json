@@ -1,0 +1,78 @@
+{
+  "status": "migration_draft_not_frozen_not_executable",
+  "prepared_on": "2026-10-28",
+  "dataset": "N-BaIoT",
+  "outer_folds": 9,
+  "fit_devices_per_fold": 7,
+  "calibration_devices_per_fold": 1,
+  "test_devices_per_fold": 1,
+  "device_order": "original_directory_names_sorted",
+  "calibration_assignment": "cyclic_next_after_test",
+  "inner_group_folds": 3,
+  "group": "device_id",
+  "seeds": null,
+  "supervised_max_rows_per_fit": 100000,
+  "supervised_sampling": "matched LR/RF rows, balanced device/class quotas where possible, no replacement",
+  "iforest_max_benign_rows": 100000,
+  "models": {
+    "logistic_regression": {
+      "C": [
+        0.1,
+        1.0
+      ],
+      "transform": "signed_log_then_training_fitted_standardisation_exact_formula_pending"
+    },
+    "random_forest": {
+      "n_estimators": 200,
+      "min_samples_leaf": 5,
+      "max_depth": [
+        12,
+        24
+      ]
+    },
+    "isolation_forest": {
+      "n_estimators": 200,
+      "max_samples": 256,
+      "fit_labels": "benign_only",
+      "transform": "pending_documented_fixed_policy"
+    }
+  },
+  "threshold": {
+    "calibration_records": "benign_only",
+    "quantile": 0.99,
+    "quantile_method": null,
+    "flag_rule": "score > threshold",
+    "higher_score": "more_attack_suspicion"
+  },
+  "primary_metric": "average_precision",
+  "primary_aggregation": "equal_device_weight",
+  "sensitivity": {
+    "calibration_fpr_targets": [
+      0.001,
+      0.05
+    ],
+    "training_budgets": [
+      25000,
+      100000
+    ],
+    "alternative_cyclic_assignment": "pending",
+    "exclude_longest_decay_group": true,
+    "common_attack_subtypes": true,
+    "retain_exact_overlaps_reference": true
+  },
+  "excluded_predictors": [
+    "device_id",
+    "source_member",
+    "source_row",
+    "binary_target",
+    "attack_subtype",
+    "source_path",
+    "row_identifier"
+  ],
+  "notes": [
+    "No registered seed integers yet.",
+    "Not a complete executable configuration.",
+    "Exact overlaps removed from fitting/calibration using hashes; test records unchanged; disclose test hash access.",
+    "No final experiments have been run."
+  ]
+}

@@ -1,0 +1,1194 @@
+[
+  {
+    "path": "src/cyber_audit/academic_writeup.py",
+    "bytes": 16757
+  },
+  {
+    "path": "src/cyber_audit/catalog.py",
+    "bytes": 1680
+  },
+  {
+    "path": "src/cyber_audit/cli.py",
+    "bytes": 890
+  },
+  {
+    "path": "src/cyber_audit/common.py",
+    "bytes": 1120
+  },
+  {
+    "path": "src/cyber_audit/dashboard.py",
+    "bytes": 6978
+  },
+  {
+    "path": "src/cyber_audit/experiment.py",
+    "bytes": 15803
+  },
+  {
+    "path": "src/cyber_audit/gpu_writeup.py",
+    "bytes": 6557
+  },
+  {
+    "path": "src/cyber_audit/models.py",
+    "bytes": 2799
+  },
+  {
+    "path": "src/cyber_audit/prepare.py",
+    "bytes": 8323
+  },
+  {
+    "path": "src/cyber_audit/report.py",
+    "bytes": 19367
+  },
+  {
+    "path": "src/cyber_audit/reproduce.py",
+    "bytes": 2598
+  },
+  {
+    "path": "src/cyber_audit/threshold_writeup.py",
+    "bytes": 3027
+  },
+  {
+    "path": "src/cyber_audit/__init__.py",
+    "bytes": 50
+  },
+  {
+    "path": "tests/test_research_boundaries.py",
+    "bytes": 2340
+  },
+  {
+    "path": "tools/align_external_data.py",
+    "bytes": 5741
+  },
+  {
+    "path": "tools/analyze_existing.py",
+    "bytes": 6902
+  },
+  {
+    "path": "tools/audit_external_overlap.py",
+    "bytes": 1577
+  },
+  {
+    "path": "tools/audit_mixed_inputs.py",
+    "bytes": 2663
+  },
+  {
+    "path": "tools/bootstrap_external_extract.py",
+    "bytes": 747
+  },
+  {
+    "path": "tools/build_external_gpu_bundle.py",
+    "bytes": 1421
+  },
+  {
+    "path": "tools/build_mixed_notebook.py",
+    "bytes": 2948
+  },
+  {
+    "path": "tools/build_project_deck.mjs",
+    "bytes": 21975
+  },
+  {
+    "path": "tools/build_project_deck_v2.mjs",
+    "bytes": 22096
+  },
+  {
+    "path": "tools/build_research_delivery.py",
+    "bytes": 55848
+  },
+  {
+    "path": "tools/check_external_delivery.py",
+    "bytes": 1070
+  },
+  {
+    "path": "tools/check_external_feature_fixture.py",
+    "bytes": 4240
+  },
+  {
+    "path": "tools/check_robust_pairs.py",
+    "bytes": 716
+  },
+  {
+    "path": "tools/close_mixed_experiment.py",
+    "bytes": 10303
+  },
+  {
+    "path": "tools/download_external_pilots.py",
+    "bytes": 3944
+  },
+  {
+    "path": "tools/download_kitsune_author.py",
+    "bytes": 2404
+  },
+  {
+    "path": "tools/download_kitsune_pilot.py",
+    "bytes": 1163
+  },
+  {
+    "path": "tools/duplicate_class_audit.py",
+    "bytes": 975
+  },
+  {
+    "path": "tools/evaluate_external_cpu.py",
+    "bytes": 2138
+  },
+  {
+    "path": "tools/evaluate_threshold_adaptation.py",
+    "bytes": 3480
+  },
+  {
+    "path": "tools/export_project_deck.mjs",
+    "bytes": 2124
+  },
+  {
+    "path": "tools/export_project_deck_v2.mjs",
+    "bytes": 2336
+  },
+  {
+    "path": "tools/finalize_english_deck.mjs",
+    "bytes": 1661
+  },
+  {
+    "path": "tools/finalize_external_docs.py",
+    "bytes": 9992
+  },
+  {
+    "path": "tools/finalize_external_labels.py",
+    "bytes": 2924
+  },
+  {
+    "path": "tools/finalize_research_delivery.py",
+    "bytes": 14338
+  },
+  {
+    "path": "tools/finish_external_download.py",
+    "bytes": 758
+  },
+  {
+    "path": "tools/inspect_proposal_template.py",
+    "bytes": 1721
+  },
+  {
+    "path": "tools/patch_proposal_field_cache.py",
+    "bytes": 2060
+  },
+  {
+    "path": "tools/plot_external_eval.py",
+    "bytes": 2204
+  },
+  {
+    "path": "tools/plot_mixed_experiment.py",
+    "bytes": 2350
+  },
+  {
+    "path": "tools/plot_research_delivery.py",
+    "bytes": 2782
+  },
+  {
+    "path": "tools/plot_revision_device.py",
+    "bytes": 901
+  },
+  {
+    "path": "tools/prepare_mixed_experiment.py",
+    "bytes": 7642
+  },
+  {
+    "path": "tools/probe_extractor_history.py",
+    "bytes": 709
+  },
+  {
+    "path": "tools/probe_kitsune.py",
+    "bytes": 877
+  },
+  {
+    "path": "tools/reconstruct_external_cpu_v2.py",
+    "bytes": 1262
+  },
+  {
+    "path": "tools/refresh_proposal_fields.ps1",
+    "bytes": 742
+  },
+  {
+    "path": "tools/render_delivery_pages.py",
+    "bytes": 1007
+  },
+  {
+    "path": "tools/render_delivery_ppt.ps1",
+    "bytes": 697
+  },
+  {
+    "path": "tools/render_delivery_word.ps1",
+    "bytes": 1056
+  },
+  {
+    "path": "tools/render_revision.ps1",
+    "bytes": 1529
+  },
+  {
+    "path": "tools/render_revision_pages.py",
+    "bytes": 954
+  },
+  {
+    "path": "tools/report_local_diagnostics.py",
+    "bytes": 5377
+  },
+  {
+    "path": "tools/report_robustness.py",
+    "bytes": 12491
+  },
+  {
+    "path": "tools/revise_proposal_original_format.py",
+    "bytes": 48111
+  },
+  {
+    "path": "tools/seal_external_evidence.py",
+    "bytes": 2791
+  },
+  {
+    "path": "tools/stage_external_pilots.py",
+    "bytes": 6472
+  },
+  {
+    "path": "tools/translate_deck_english.py",
+    "bytes": 17718
+  },
+  {
+    "path": "tools/unpack_robustness.py",
+    "bytes": 703
+  },
+  {
+    "path": "tools/verify_external_alignment.py",
+    "bytes": 1908
+  },
+  {
+    "path": "tools/verify_external_staging.py",
+    "bytes": 2415
+  },
+  {
+    "path": "tools/verify_mixed_experiment.py",
+    "bytes": 10805
+  },
+  {
+    "path": "tools/verify_report_external_eval.py",
+    "bytes": 10451
+  },
+  {
+    "path": "tools/verify_report_threshold_adaptation.py",
+    "bytes": 9379
+  },
+  {
+    "path": "tools/verify_research_revision.py",
+    "bytes": 5901
+  },
+  {
+    "path": "tools/verify_robustness.py",
+    "bytes": 7290
+  },
+  {
+    "path": "tools/colab/build_compact_gpu_bundle.py",
+    "bytes": 2967
+  },
+  {
+    "path": "tools/colab/build_gpu_bundle.py",
+    "bytes": 1337
+  },
+  {
+    "path": "tools/colab/check_external_reload.py",
+    "bytes": 1746
+  },
+  {
+    "path": "tools/colab/check_gpu_serialization.py",
+    "bytes": 1286
+  },
+  {
+    "path": "tools/colab/check_local_credentials.py",
+    "bytes": 1651
+  },
+  {
+    "path": "tools/colab/check_robust_reload.py",
+    "bytes": 1125
+  },
+  {
+    "path": "tools/colab/chunk_upload.py",
+    "bytes": 1258
+  },
+  {
+    "path": "tools/colab/colab.ps1",
+    "bytes": 338
+  },
+  {
+    "path": "tools/colab/collect_gpu_results.py",
+    "bytes": 1214
+  },
+  {
+    "path": "tools/colab/download_external_logs.py",
+    "bytes": 1004
+  },
+  {
+    "path": "tools/colab/download_gpu_results.py",
+    "bytes": 1581
+  },
+  {
+    "path": "tools/colab/external_gpu_runner.py",
+    "bytes": 2614
+  },
+  {
+    "path": "tools/colab/external_status.py",
+    "bytes": 611
+  },
+  {
+    "path": "tools/colab/fetch_robust_status.py",
+    "bytes": 921
+  },
+  {
+    "path": "tools/colab/fetch_robust_summary.py",
+    "bytes": 542
+  },
+  {
+    "path": "tools/colab/finalize_gpu.py",
+    "bytes": 642
+  },
+  {
+    "path": "tools/colab/gpu_environment.py",
+    "bytes": 995
+  },
+  {
+    "path": "tools/colab/gpu_runner.py",
+    "bytes": 18489
+  },
+  {
+    "path": "tools/colab/gpu_runner_v1.py",
+    "bytes": 16475
+  },
+  {
+    "path": "tools/colab/gpu_selftest_remote.py",
+    "bytes": 379
+  },
+  {
+    "path": "tools/colab/gpu_status.py",
+    "bytes": 505
+  },
+  {
+    "path": "tools/colab/launch_package.py",
+    "bytes": 245
+  },
+  {
+    "path": "tools/colab/lr_precision_probe.py",
+    "bytes": 801
+  },
+  {
+    "path": "tools/colab/mixed_files.py",
+    "bytes": 1838
+  },
+  {
+    "path": "tools/colab/mixed_gpu_runner.py",
+    "bytes": 5468
+  },
+  {
+    "path": "tools/colab/package_robust.py",
+    "bytes": 1308
+  },
+  {
+    "path": "tools/colab/parallel_upload.py",
+    "bytes": 1682
+  },
+  {
+    "path": "tools/colab/prepare_gpu_download.py",
+    "bytes": 537
+  },
+  {
+    "path": "tools/colab/probe_robust_results.py",
+    "bytes": 888
+  },
+  {
+    "path": "tools/colab/remote_probe.py",
+    "bytes": 789
+  },
+  {
+    "path": "tools/colab/report_gpu_results.py",
+    "bytes": 6713
+  },
+  {
+    "path": "tools/colab/resume_robust.py",
+    "bytes": 521
+  },
+  {
+    "path": "tools/colab/robust_runner.py",
+    "bytes": 10237
+  },
+  {
+    "path": "tools/colab/robust_status.py",
+    "bytes": 330
+  },
+  {
+    "path": "tools/colab/setup_gpu.py",
+    "bytes": 1316
+  },
+  {
+    "path": "tools/colab/setup_wsl.sh",
+    "bytes": 423
+  },
+  {
+    "path": "tools/colab/start_external.py",
+    "bytes": 1219
+  },
+  {
+    "path": "tools/colab/start_gpu_job.py",
+    "bytes": 1582
+  },
+  {
+    "path": "tools/colab/start_mixed.py",
+    "bytes": 922
+  },
+  {
+    "path": "tools/colab/start_robust.py",
+    "bytes": 995
+  },
+  {
+    "path": "tools/colab/verify_gpu_results.py",
+    "bytes": 4183
+  },
+  {
+    "path": "tools/colab/wait_download_robust.py",
+    "bytes": 973
+  },
+  {
+    "path": "config/external_eval_v1.json",
+    "bytes": 1223
+  },
+  {
+    "path": "config/external_eval_v2.json",
+    "bytes": 1569
+  },
+  {
+    "path": "config/external_pilot_draft_v1.json",
+    "bytes": 1458
+  },
+  {
+    "path": "config/external_threshold_adaptation_v1.json",
+    "bytes": 1573
+  },
+  {
+    "path": "config/gpu_profile_v1.json",
+    "bytes": 1666
+  },
+  {
+    "path": "config/gpu_profile_v2.json",
+    "bytes": 2110
+  },
+  {
+    "path": "config/mixed_experiment_v1.json",
+    "bytes": 2513
+  },
+  {
+    "path": "config/protocol_draft.json",
+    "bytes": 2136
+  },
+  {
+    "path": "config/protocol_v1.json",
+    "bytes": 3809
+  },
+  {
+    "path": "config/robust_profile_v1.json",
+    "bytes": 1418
+  },
+  {
+    "path": "docs/ACADEMIC_SYNTHESIS_2026-10-29.md",
+    "bytes": 10606
+  },
+  {
+    "path": "docs/ADIM_ADIM.md",
+    "bytes": 3338
+  },
+  {
+    "path": "docs/BAU_English_Project_Proposal-2.docx",
+    "bytes": 58828
+  },
+  {
+    "path": "docs/Claude_Project_Handoff_EN.md",
+    "bytes": 34226
+  },
+  {
+    "path": "docs/COLAB_CONNECTION.md",
+    "bytes": 3319
+  },
+  {
+    "path": "docs/COLAB_GPU_RESULTS.md",
+    "bytes": 4083
+  },
+  {
+    "path": "docs/CREDENTIAL_HANDLING.md",
+    "bytes": 1628
+  },
+  {
+    "path": "docs/CRITICAL_RESULTS_REVIEW.md",
+    "bytes": 8909
+  },
+  {
+    "path": "docs/DECISION_LOG.md",
+    "bytes": 29431
+  },
+  {
+    "path": "docs/ENVIRONMENT.md",
+    "bytes": 946
+  },
+  {
+    "path": "docs/EXTERNAL_DATASET_PLAN.md",
+    "bytes": 8931
+  },
+  {
+    "path": "docs/EXTERNAL_EVALUATION_RESULTS.md",
+    "bytes": 10391
+  },
+  {
+    "path": "docs/INCELEME_NOTLARI.md",
+    "bytes": 9609
+  },
+  {
+    "path": "docs/LITERATURE_MATRIX.md",
+    "bytes": 9933
+  },
+  {
+    "path": "docs/LOCAL_DATA_DIAGNOSTICS.md",
+    "bytes": 4144
+  },
+  {
+    "path": "docs/MAIN_EXPERIMENT_RESULT.md",
+    "bytes": 2978
+  },
+  {
+    "path": "docs/MIXED_EXPERIMENT_V1_README.md",
+    "bytes": 2388
+  },
+  {
+    "path": "docs/MIXED_EXPERIMENT_V1_RESULTS.md",
+    "bytes": 9185
+  },
+  {
+    "path": "docs/MODEL_LIMITATIONS.md",
+    "bytes": 4481
+  },
+  {
+    "path": "docs/PROPOSAL_CONTINUATION.md",
+    "bytes": 27511
+  },
+  {
+    "path": "docs/Proposal_Extracted_Text.txt",
+    "bytes": 49883
+  },
+  {
+    "path": "docs/ROBUSTNESS_RESULTS.md",
+    "bytes": 8243
+  },
+  {
+    "path": "docs/STATUS_AND_BACKLOG.md",
+    "bytes": 4242
+  },
+  {
+    "path": "docs/THRESHOLD_ADAPTATION_RESULTS.md",
+    "bytes": 6792
+  },
+  {
+    "path": "queries/quality.sql",
+    "bytes": 272
+  },
+  {
+    "path": "notebooks/mixed_experiment_v1.ipynb",
+    "bytes": 32486
+  },
+  {
+    "path": "sources/Proposal_References_Extract.txt",
+    "bytes": 6610
+  },
+  {
+    "path": "sources/SOURCES.md",
+    "bytes": 3893
+  },
+  {
+    "path": "sources/extractor_history/AfterImage.py",
+    "bytes": 16442
+  },
+  {
+    "path": "sources/extractor_history/commits.json",
+    "bytes": 8688
+  },
+  {
+    "path": "sources/extractor_history/FeatureExtractor.py",
+    "bytes": 8441
+  },
+  {
+    "path": "sources/extractor_history/LICENSE",
+    "bytes": 1092
+  },
+  {
+    "path": "sources/extractor_history/netStat.py",
+    "bytes": 5834
+  },
+  {
+    "path": "sources/extractor_history/netStat_6c7d95601910b0ed0c1e977e493a86d45125f707.py",
+    "bytes": 5877
+  },
+  {
+    "path": "sources/extractor_history/netStat_f3cef35c8aff2ca1e6d96bc56fd3901576f73bb0.py",
+    "bytes": 5951
+  },
+  {
+    "path": "sources/extractor_history/pcap_download.json",
+    "bytes": 473
+  },
+  {
+    "path": "sources/extractor_history/pinned_commit.json",
+    "bytes": 51
+  },
+  {
+    "path": "sources/extractor_history/README.md",
+    "bytes": 1699
+  },
+  {
+    "path": "reports/baseline_reference.csv",
+    "bytes": 1004
+  },
+  {
+    "path": "reports/catalog_check.json",
+    "bytes": 335
+  },
+  {
+    "path": "reports/colab_connection.ipynb",
+    "bytes": 2414
+  },
+  {
+    "path": "reports/colab_connection.json",
+    "bytes": 393
+  },
+  {
+    "path": "reports/colab_gpu_execution.ipynb",
+    "bytes": 45693
+  },
+  {
+    "path": "reports/core_completion.json",
+    "bytes": 300
+  },
+  {
+    "path": "reports/core_device_means.csv",
+    "bytes": 6612
+  },
+  {
+    "path": "reports/core_runs.csv",
+    "bytes": 30936
+  },
+  {
+    "path": "reports/core_summary.csv",
+    "bytes": 750
+  },
+  {
+    "path": "reports/credential_check.json",
+    "bytes": 458
+  },
+  {
+    "path": "reports/dashboard.pid",
+    "bytes": 7
+  },
+  {
+    "path": "reports/dashboard_test.json",
+    "bytes": 132
+  },
+  {
+    "path": "reports/data_inventory.json",
+    "bytes": 37531
+  },
+  {
+    "path": "reports/final_validity_review.md",
+    "bytes": 3171
+  },
+  {
+    "path": "reports/gpu_compact_manifest.json",
+    "bytes": 346
+  },
+  {
+    "path": "reports/gpu_final_diagnostics.json",
+    "bytes": 109
+  },
+  {
+    "path": "reports/gpu_requirements.lock.txt",
+    "bytes": 1218
+  },
+  {
+    "path": "reports/gpu_transfer_manifest.json",
+    "bytes": 249
+  },
+  {
+    "path": "reports/gpu_transport_roundtrip.json",
+    "bytes": 167
+  },
+  {
+    "path": "reports/h1_paired_device_ap.csv",
+    "bytes": 1039
+  },
+  {
+    "path": "reports/implementation_manifest.json",
+    "bytes": 1413
+  },
+  {
+    "path": "reports/mixed_gpu_setup.log",
+    "bytes": 61
+  },
+  {
+    "path": "reports/mixed_prepare.log",
+    "bytes": 748
+  },
+  {
+    "path": "reports/partition_exclusions.csv",
+    "bytes": 646
+  },
+  {
+    "path": "reports/pilot_resources.json",
+    "bytes": 1052
+  },
+  {
+    "path": "reports/prevalence_scenarios.csv",
+    "bytes": 2415
+  },
+  {
+    "path": "reports/progress.json",
+    "bytes": 138
+  },
+  {
+    "path": "reports/refit_reproduction.json",
+    "bytes": 1782
+  },
+  {
+    "path": "reports/subtype_recall.csv",
+    "bytes": 43150
+  },
+  {
+    "path": "reports/threshold_sensitivity.csv",
+    "bytes": 11821
+  },
+  {
+    "path": "reports/verification.json",
+    "bytes": 579
+  },
+  {
+    "path": "reports/colab_gpu/completion.json",
+    "bytes": 190
+  },
+  {
+    "path": "reports/colab_gpu/cpu_gpu_comparison.json",
+    "bytes": 2341
+  },
+  {
+    "path": "reports/colab_gpu/data_check.json",
+    "bytes": 153
+  },
+  {
+    "path": "reports/colab_gpu/environment.json",
+    "bytes": 433
+  },
+  {
+    "path": "reports/colab_gpu/gpu_device_means.csv",
+    "bytes": 5965
+  },
+  {
+    "path": "reports/colab_gpu/gpu_runs.csv",
+    "bytes": 209803
+  },
+  {
+    "path": "reports/colab_gpu/gpu_summary.csv",
+    "bytes": 701
+  },
+  {
+    "path": "reports/colab_gpu/gpu_telemetry.csv",
+    "bytes": 18363
+  },
+  {
+    "path": "reports/colab_gpu/training_budget_changes.csv",
+    "bytes": 857
+  },
+  {
+    "path": "reports/colab_gpu/transport_check.json",
+    "bytes": 98
+  },
+  {
+    "path": "reports/colab_gpu/verification.json",
+    "bytes": 338
+  },
+  {
+    "path": "reports/colab_gpu/figures/cpu_gpu_fit.png",
+    "bytes": 44280
+  },
+  {
+    "path": "reports/colab_gpu/figures/gpu_activity.png",
+    "bytes": 143262
+  },
+  {
+    "path": "reports/external_data/alignment_independent_checks.json",
+    "bytes": 1958
+  },
+  {
+    "path": "reports/external_data/alignment_verification.json",
+    "bytes": 8404
+  },
+  {
+    "path": "reports/external_data/cpu_completion.json",
+    "bytes": 159
+  },
+  {
+    "path": "reports/external_data/cpu_v2_completion.json",
+    "bytes": 209
+  },
+  {
+    "path": "reports/external_data/exact_overlap.csv",
+    "bytes": 370
+  },
+  {
+    "path": "reports/external_data/feature_fixture_probe.json",
+    "bytes": 921
+  },
+  {
+    "path": "reports/external_data/inventory.csv",
+    "bytes": 316
+  },
+  {
+    "path": "reports/external_data/label_support_corrections.json",
+    "bytes": 1481
+  },
+  {
+    "path": "reports/external_data/overlap_policy.json",
+    "bytes": 1476
+  },
+  {
+    "path": "reports/external_data/verification.json",
+    "bytes": 1853
+  },
+  {
+    "path": "reports/external_eval/capture_means.csv",
+    "bytes": 6752
+  },
+  {
+    "path": "reports/external_eval/dataset_means.csv",
+    "bytes": 2045
+  },
+  {
+    "path": "reports/external_eval/delivery_checks.json",
+    "bytes": 127
+  },
+  {
+    "path": "reports/external_eval/evidence_manifest.json",
+    "bytes": 68913
+  },
+  {
+    "path": "reports/external_eval/external_gpu.log",
+    "bytes": 13970
+  },
+  {
+    "path": "reports/external_eval/external_operating_points.png",
+    "bytes": 153808
+  },
+  {
+    "path": "reports/external_eval/gpu_completion.json",
+    "bytes": 196
+  },
+  {
+    "path": "reports/external_eval/gpu_reload_verification.json",
+    "bytes": 9728
+  },
+  {
+    "path": "reports/external_eval/reload_cli_attempt.log",
+    "bytes": 1453
+  },
+  {
+    "path": "reports/external_eval/runs.csv",
+    "bytes": 58261
+  },
+  {
+    "path": "reports/external_eval/runtime_closed.json",
+    "bytes": 318
+  },
+  {
+    "path": "reports/external_eval/transfer_manifest.json",
+    "bytes": 201
+  },
+  {
+    "path": "reports/external_eval/verification.json",
+    "bytes": 585
+  },
+  {
+    "path": "reports/external_eval/verification_command.log",
+    "bytes": 11247
+  },
+  {
+    "path": "reports/figures/device_ap.png",
+    "bytes": 54545
+  },
+  {
+    "path": "reports/figures/device_fpr.png",
+    "bytes": 58267
+  },
+  {
+    "path": "reports/figures/device_recall.png",
+    "bytes": 54540
+  },
+  {
+    "path": "reports/figures/recall_fpr.png",
+    "bytes": 30917
+  },
+  {
+    "path": "reports/mixed_experiment_v1/capture_means.csv",
+    "bytes": 9829
+  },
+  {
+    "path": "reports/mixed_experiment_v1/external_macro.csv",
+    "bytes": 2301
+  },
+  {
+    "path": "reports/mixed_experiment_v1/first_attempt_gpu.log",
+    "bytes": 199
+  },
+  {
+    "path": "reports/mixed_experiment_v1/gpu.log",
+    "bytes": 17076
+  },
+  {
+    "path": "reports/mixed_experiment_v1/gpu_completion.json",
+    "bytes": 2489
+  },
+  {
+    "path": "reports/mixed_experiment_v1/input_independent_checks.json",
+    "bytes": 2021
+  },
+  {
+    "path": "reports/mixed_experiment_v1/mixed_rf_operating_points.png",
+    "bytes": 129381
+  },
+  {
+    "path": "reports/mixed_experiment_v1/preservation_verification.json",
+    "bytes": 158
+  },
+  {
+    "path": "reports/mixed_experiment_v1/protection_before.json",
+    "bytes": 699895
+  },
+  {
+    "path": "reports/mixed_experiment_v1/restart_command.log",
+    "bytes": 27
+  },
+  {
+    "path": "reports/mixed_experiment_v1/runs.csv",
+    "bytes": 79909
+  },
+  {
+    "path": "reports/mixed_experiment_v1/runtime_closed.json",
+    "bytes": 299
+  },
+  {
+    "path": "reports/mixed_experiment_v1/split_verification.json",
+    "bytes": 8851
+  },
+  {
+    "path": "reports/mixed_experiment_v1/start_command.log",
+    "bytes": 27
+  },
+  {
+    "path": "reports/mixed_experiment_v1/verification.json",
+    "bytes": 5204
+  },
+  {
+    "path": "reports/mixed_experiment_v1/verification_command.log",
+    "bytes": 2203
+  },
+  {
+    "path": "reports/research_delivery/adaptation_rf.png",
+    "bytes": 37416
+  },
+  {
+    "path": "reports/research_delivery/core_metrics.png",
+    "bytes": 34447
+  },
+  {
+    "path": "reports/research_delivery/core_metrics_en.png",
+    "bytes": 35023
+  },
+  {
+    "path": "reports/research_delivery/delivery_validation.json",
+    "bytes": 5753
+  },
+  {
+    "path": "reports/research_delivery/english_presentation_finalization.json",
+    "bytes": 12494
+  },
+  {
+    "path": "reports/research_delivery/english_translation_validation.json",
+    "bytes": 355
+  },
+  {
+    "path": "reports/research_delivery/external_rf_fpr.png",
+    "bytes": 26495
+  },
+  {
+    "path": "reports/research_delivery/presentation_v2_final_validation.json",
+    "bytes": 15780
+  },
+  {
+    "path": "reports/research_delivery/presentation_v2_validation.json",
+    "bytes": 15780
+  },
+  {
+    "path": "reports/research_delivery/presentation_validation.json",
+    "bytes": 15214
+  },
+  {
+    "path": "reports/research_delivery/revision_validation.json",
+    "bytes": 2491
+  },
+  {
+    "path": "reports/research_delivery/source_register.json",
+    "bytes": 7668
+  },
+  {
+    "path": "reports/robustness/baseline_gpu_threshold_summary.csv",
+    "bytes": 602
+  },
+  {
+    "path": "reports/robustness/common_subtype_metrics.csv",
+    "bytes": 19417
+  },
+  {
+    "path": "reports/robustness/common_subtype_summary.csv",
+    "bytes": 209
+  },
+  {
+    "path": "reports/robustness/comparison.csv",
+    "bytes": 2919
+  },
+  {
+    "path": "reports/robustness/cpu_unique_summary.csv",
+    "bytes": 209
+  },
+  {
+    "path": "reports/robustness/device_vector_overlap.csv",
+    "bytes": 3893
+  },
+  {
+    "path": "reports/robustness/duplicates_by_binary_label.csv",
+    "bytes": 225
+  },
+  {
+    "path": "reports/robustness/duplicates_by_subtype.csv",
+    "bytes": 2684
+  },
+  {
+    "path": "reports/robustness/duplicate_audit.json",
+    "bytes": 231
+  },
+  {
+    "path": "reports/robustness/explanation_stability.csv",
+    "bytes": 145
+  },
+  {
+    "path": "reports/robustness/family_matched_baseline.csv",
+    "bytes": 7684
+  },
+  {
+    "path": "reports/robustness/family_matched_baseline_summary.csv",
+    "bytes": 327
+  },
+  {
+    "path": "reports/robustness/feature_contributions.csv",
+    "bytes": 1116503
+  },
+  {
+    "path": "reports/robustness/feature_family_contributions.csv",
+    "bytes": 21693
+  },
+  {
+    "path": "reports/robustness/gpu_device_means.csv",
+    "bytes": 21152
+  },
+  {
+    "path": "reports/robustness/gpu_partial_verification.json",
+    "bytes": 92
+  },
+  {
+    "path": "reports/robustness/gpu_runs.csv",
+    "bytes": 177093
+  },
+  {
+    "path": "reports/robustness/gpu_subtype_recall.csv",
+    "bytes": 199226
+  },
+  {
+    "path": "reports/robustness/gpu_summary.csv",
+    "bytes": 2485
+  },
+  {
+    "path": "reports/robustness/gpu_thresholds.csv",
+    "bytes": 148286
+  },
+  {
+    "path": "reports/robustness/gpu_threshold_summary.csv",
+    "bytes": 3460
+  },
+  {
+    "path": "reports/robustness/gpu_unique_metrics.csv",
+    "bytes": 118957
+  },
+  {
+    "path": "reports/robustness/gpu_verification.json",
+    "bytes": 614
+  },
+  {
+    "path": "reports/robustness/local_verification.json",
+    "bytes": 22563
+  },
+  {
+    "path": "reports/robustness/matched_supervised_verification.json",
+    "bytes": 187
+  },
+  {
+    "path": "reports/robustness/reload_verification.json",
+    "bytes": 2844
+  },
+  {
+    "path": "reports/robustness/remote_runs_unverified.csv",
+    "bytes": 167762
+  },
+  {
+    "path": "reports/robustness/rf_comparison.png",
+    "bytes": 74174
+  },
+  {
+    "path": "reports/robustness/runtime_closed.json",
+    "bytes": 331
+  },
+  {
+    "path": "reports/robustness/transport_verification.json",
+    "bytes": 130
+  },
+  {
+    "path": "reports/robustness/unique_vector_metrics.csv",
+    "bytes": 19468
+  },
+  {
+    "path": "reports/threshold_adaptation/capture_means.csv",
+    "bytes": 12795
+  },
+  {
+    "path": "reports/threshold_adaptation/descriptive_macro.csv",
+    "bytes": 2226
+  },
+  {
+    "path": "reports/threshold_adaptation/paired_conditions.csv",
+    "bytes": 94068
+  },
+  {
+    "path": "reports/threshold_adaptation/thresholds.csv",
+    "bytes": 10376
+  },
+  {
+    "path": "reports/threshold_adaptation/verification.json",
+    "bytes": 426
+  },
+  {
+    "path": "reports/threshold_adaptation/verification_command.log",
+    "bytes": 2024
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "short": "Meidan et al. (2018)",
+    "reference": "Meidan, Y., Bohadana, M., Mathov, Y., Mirsky, Y., Breitenbacher, D., Shabtai, A., & Elovici, Y. (2018). N-BaIoT: Network-based detection of IoT botnet attacks using deep autoencoders. IEEE Pervasive Computing, 17(3), 12–22.",
+    "url": "https://doi.org/10.1109/MPRV.2018.03367731",
+    "access_url": "https://arxiv.org/pdf/1805.03409",
+    "access_scope": "Author PDF; device-specific method and evaluation inspected.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 2,
+    "short": "Mirsky et al. (2018)",
+    "reference": "Mirsky, Y., Doitshman, T., Elovici, Y., & Shabtai, A. (2018). Kitsune: An ensemble of autoencoders for online network intrusion detection. NDSS.",
+    "url": "https://doi.org/10.14722/ndss.2018.23204",
+    "access_url": "https://arxiv.org/abs/1802.09089",
+    "access_scope": "Author abstract/metadata; extractor lineage, not a reproduced detector.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 3,
+    "short": "Arp et al. (2022)",
+    "reference": "Arp, D., Quiring, E., Pendlebury, F., Warnecke, A., Pierazzi, F., Wressnegger, C., Cavallaro, L., & Rieck, K. (2022). Dos and don’ts of machine learning in computer security. USENIX Security 22, 3971–3988.",
+    "url": "https://www.usenix.org/conference/usenixsecurity22/presentation/arp",
+    "access_url": "https://www.usenix.org/system/files/sec22-arp.pdf",
+    "access_scope": "Publisher paper and evaluation-pitfall sections inspected.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 4,
+    "short": "Sommer and Paxson (2010)",
+    "reference": "Sommer, R., & Paxson, V. (2010). Outside the closed world: On using machine learning for network intrusion detection. IEEE Symposium on Security and Privacy, 305–316.",
+    "url": "https://doi.org/10.1109/SP.2010.25",
+    "access_url": "https://doi.org/10.1109/SP.2010.25",
+    "access_scope": "Bibliographic/conceptual reference; no reproduced numerical claims.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 5,
+    "short": "Cantone et al. (2024)",
+    "reference": "Cantone, M., Marrocco, C., & Bria, A. (2024). Machine learning in network intrusion detection: A cross-dataset generalization study. IEEE Access, 12, 144489–144508.",
+    "url": "https://doi.org/10.1109/ACCESS.2024.3472907",
+    "access_url": "https://arxiv.org/html/2402.10974v1",
+    "access_scope": "Author preprint methods/results inspected; v1 has different title and is not assumed text-identical to final publication.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 6,
+    "short": "Catillo et al. (2023)",
+    "reference": "Catillo, M., Pecchia, A., & Villano, U. (2023). A deep learning method for lightweight and cross-device IoT botnet detection. Applied Sciences, 13(2), 837.",
+    "url": "https://doi.org/10.3390/app13020837",
+    "access_url": "https://www.mdpi.com/2076-3417/13/2/837",
+    "access_scope": "Publisher-indexed methods inspected; direct XML/HTML returned429. Access limitation retained.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 7,
+    "short": "Yue et al. (2026)",
+    "reference": "Yue, J., Lu, Y., & Xie, Y. (2026). Detecting unseen IoT attacks with calibrated dual evidence under low false-positive budget. Entropy, 28(9), 1026.",
+    "url": "https://doi.org/10.3390/e28091026",
+    "access_url": "https://pubmed.ncbi.nlm.nih.gov/42793938/",
+    "access_scope": "PubMed metadata/abstract and publisher-indexed design inspected; direct publisher429. No result reproduction.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 8,
+    "short": "Saka et al. (2025)",
+    "reference": "Saka, S., Selis, V., & Marshall, A. (2025). AlignAD-VAE: A variational autoencoder with MMD-based dataset alignment for network anomaly detection. IEEE TrustCom, 861–867.",
+    "url": "https://doi.org/10.1109/Trustcom66490.2025.00100",
+    "access_url": "https://livrepository.liverpool.ac.uk/3196920/",
+    "access_scope": "University metadata and indexed author-PDF abstract inspected; direct PDF406. No quantitative comparison to our models.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 9,
+    "short": "Saito and Rehmsmeier (2015)",
+    "reference": "Saito, T., & Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLOS ONE, 10(3), e0118432.",
+    "url": "https://doi.org/10.1371/journal.pone.0118432",
+    "access_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432",
+    "access_scope": "Publisher theoretical/evaluation text inspected.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 10,
+    "short": "Breiman (2001)",
+    "reference": "Breiman, L. (2001). Random forests. Machine Learning, 45, 5–32.",
+    "url": "https://doi.org/10.1023/A:1010933404324",
+    "access_url": "https://link.springer.com/article/10.1023/A:1010933404324",
+    "access_scope": "Publisher abstract and metadata inspected.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 11,
+    "short": "Liu et al. (2008)",
+    "reference": "Liu, F. T., Ting, K. M., & Zhou, Z.-H. (2008). Isolation forest. IEEE ICDM, 413–422.",
+    "url": "https://doi.org/10.1109/ICDM.2008.17",
+    "access_url": "https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/icdm08b.pdf",
+    "access_scope": "Established algorithm citation; current author PDF timed out; detailed new claims avoided.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 12,
+    "short": "Lundberg and Lee (2017)",
+    "reference": "Lundberg, S. M., & Lee, S.-I. (2017). A unified approach to interpreting model predictions. Advances in Neural Information Processing Systems, 30.",
+    "url": "https://papers.nips.cc/paper_files/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html",
+    "access_url": "https://papers.nips.cc/paper/7062-a-unified-approach-to-interpreting-model-predictions.pdf",
+    "access_scope": "Primary proceedings abstract/additive explanation definition inspected.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 13,
+    "short": "Lundberg et al. (2020)",
+    "reference": "Lundberg, S. M., et al. (2020). From local explanations to global understanding with explainable AI for trees. Nature Machine Intelligence, 2, 56–67.",
+    "url": "https://doi.org/10.1038/s42256-019-0138-9",
+    "access_url": "https://www.nature.com/articles/s42256-019-0138-9",
+    "access_scope": "Publisher abstract/metadata inspected; local numerical explanation checks are our evidence.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 14,
+    "short": "Garcia et al. (2020)",
+    "reference": "Garcia, S., Parmisano, A., & Erquiaga, M. J. (2020). IoT-23: A labeled dataset with malicious and benign IoT network traffic (Version1.0.0) [Dataset]. Zenodo.",
+    "url": "https://doi.org/10.5281/zenodo.4743746",
+    "access_url": "https://www.stratosphereips.org/datasets-iot23",
+    "access_scope": "Official citation/design/flow-label explanation inspected; our v2 pilot is separately file-hash pinned.",
+    "checked_date": "2026-10-29"
+  },
+  {
+    "id": 15,
+    "short": "Tabassi (2023)",
+    "reference": "Tabassi, E. (2023). Artificial intelligence risk management framework AI RMF1.0 (NIST AI100-1). NIST.",
+    "url": "https://doi.org/10.6028/NIST.AI.100-1",
+    "access_url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "access_scope": "Official voluntary framework; conceptual audit vocabulary, no certification claim.",
+    "checked_date": "2026-10-29"
+  }
+]

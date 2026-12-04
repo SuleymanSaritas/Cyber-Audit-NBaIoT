@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "status": "specified_before_extension_scores_after_core_results",
+  "seeds": [17,42,2026],
+  "budget": 25000,
+  "backend": "cuDF/CuPy/cuML only; no CPU estimator fallback",
+  "variants": ["no_longest", "alternate_calibration", "retain_overlap", "holdout_mirai", "holdout_gafgyt", "random_row"],
+  "expected_records": 468,
+  "no_longest": "exclude 23 L0.01 features; reuse original source-only settings",
+  "alternate_calibration": "cyclic offset 2; new three-fold source-device inner selection",
+  "retain_overlap": "retain exact-vector overlaps only; device roles unchanged",
+  "holdout": "exploratory; exclude withheld family from fitting; test benign plus withheld family; fixed C=.1, depth=12 never selected with withheld-family labels",
+  "random_row": "seeded per-row 60/20/20 across all nine devices; purge fitting vs calibration/test hashes and calibration vs test; test rows preserved; balanced fitting quotas; fixed C=.1/depth12; device conditional metrics; shared deterministic samples, device entries are not independent model replicates",
+  "thresholds": [0.001,0.01,0.05],
+  "primary_threshold": "higher 99th source-benign percentile; strict >",
+  "unique_metric": "secondary per-device first original-vector identity, original test unchanged",
+  "interpretation": "descriptive sensitivity; no causal leakage estimate, zero-day or deployment claim; no primary protocol replacement"
+}

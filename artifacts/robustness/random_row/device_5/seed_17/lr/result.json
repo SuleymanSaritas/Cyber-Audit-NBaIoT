@@ -1,0 +1,200 @@
+{
+  "n": 165525,
+  "tn": 12204,
+  "fp": 119,
+  "fn": 47,
+  "tp": 153155,
+  "ap": 0.9999840881966239,
+  "pr_auc": 0.9999837330454688,
+  "roc_auc": 0.9998186018834732,
+  "recall": 0.9996932154932703,
+  "fpr": 0.009656739430333523,
+  "precision": 0.9992236126153163,
+  "threshold": 0.015337024943366381,
+  "variant": "random_row",
+  "device_id": 5,
+  "calibration_device": 0,
+  "seed": 17,
+  "model": "lr",
+  "parameter": 0.1,
+  "fit_seconds": 0.0582855469997412,
+  "fit_rows": 25000,
+  "quotas": [
+    {
+      "device": 1,
+      "label": 0,
+      "eligible": 24575,
+      "sampled": 1389
+    },
+    {
+      "device": 1,
+      "label": 1,
+      "eligible": 251715,
+      "sampled": 1389
+    },
+    {
+      "device": 2,
+      "label": 0,
+      "eligible": 7808,
+      "sampled": 1389
+    },
+    {
+      "device": 2,
+      "label": 1,
+      "eligible": 121754,
+      "sampled": 1389
+    },
+    {
+      "device": 3,
+      "label": 0,
+      "eligible": 21175,
+      "sampled": 1389
+    },
+    {
+      "device": 3,
+      "label": 1,
+      "eligible": 5042,
+      "sampled": 1389
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 99660,
+      "sampled": 1389
+    },
+    {
+      "device": 4,
+      "label": 1,
+      "eligible": 225277,
+      "sampled": 1389
+    },
+    {
+      "device": 5,
+      "label": 0,
+      "eligible": 33175,
+      "sampled": 1389
+    },
+    {
+      "device": 5,
+      "label": 1,
+      "eligible": 167817,
+      "sampled": 1389
+    },
+    {
+      "device": 6,
+      "label": 0,
+      "eligible": 56564,
+      "sampled": 1389
+    },
+    {
+      "device": 6,
+      "label": 1,
+      "eligible": 159473,
+      "sampled": 1389
+    },
+    {
+      "device": 7,
+      "label": 0,
+      "eligible": 29838,
+      "sampled": 1389
+    },
+    {
+      "device": 7,
+      "label": 1,
+      "eligible": 6767,
+      "sampled": 1389
+    },
+    {
+      "device": 8,
+      "label": 0,
+      "eligible": 25766,
+      "sampled": 1389
+    },
+    {
+      "device": 8,
+      "label": 1,
+      "eligible": 120073,
+      "sampled": 1389
+    },
+    {
+      "device": 9,
+      "label": 0,
+      "eligible": 10734,
+      "sampled": 1388
+    },
+    {
+      "device": 9,
+      "label": 1,
+      "eligible": 125760,
+      "sampled": 1388
+    }
+  ],
+  "calibration_rows": 106234,
+  "calibration_fpr": 0.009996799518045071,
+  "profile_sha256": "defe85dd239853601673a4eaf2239f13e97e4c19231f17058ac3415d7545d7dd",
+  "cpu_fallback": false,
+  "gpu_class": "cuml.linear_model.logistic_regression",
+  "n_features": 115,
+  "hash_overlap_allowed": false,
+  "unique_test_metrics": {
+    "n": 164481,
+    "tn": 11770,
+    "fp": 103,
+    "fn": 47,
+    "tp": 152561,
+    "ap": 0.9999881668414631,
+    "pr_auc": 0.999987992869374,
+    "roc_auc": 0.9998545869803998,
+    "recall": 0.9996920213881317,
+    "fpr": 0.00867514528762739,
+    "precision": 0.9993253157260389,
+    "threshold": 0.015337024943366381
+  },
+  "sensitivity": [
+    {
+      "source_target_fpr": 0.001,
+      "n": 165525,
+      "tn": 12307,
+      "fp": 16,
+      "fn": 218,
+      "tp": 152984,
+      "ap": 0.9999840881966239,
+      "pr_auc": 0.9999837330454688,
+      "roc_auc": 0.9998186018834732,
+      "recall": 0.9985770420751687,
+      "fpr": 0.0012983851334902215,
+      "precision": 0.9998954248366013,
+      "threshold": 0.7984822388412254
+    },
+    {
+      "source_target_fpr": 0.01,
+      "n": 165525,
+      "tn": 12204,
+      "fp": 119,
+      "fn": 47,
+      "tp": 153155,
+      "ap": 0.9999840881966239,
+      "pr_auc": 0.9999837330454688,
+      "roc_auc": 0.9998186018834732,
+      "recall": 0.9996932154932703,
+      "fpr": 0.009656739430333523,
+      "precision": 0.9992236126153163,
+      "threshold": 0.015337024943366381
+    },
+    {
+      "source_target_fpr": 0.05,
+      "n": 165525,
+      "tn": 11669,
+      "fp": 654,
+      "fn": 40,
+      "tp": 153162,
+      "ap": 0.9999840881966239,
+      "pr_auc": 0.9999837330454688,
+      "roc_auc": 0.9998186018834732,
+      "recall": 0.9997389068027832,
+      "fpr": 0.053071492331412805,
+      "precision": 0.9957481666406616,
+      "threshold": 0.0029981088639617496
+    }
+  ]
+}

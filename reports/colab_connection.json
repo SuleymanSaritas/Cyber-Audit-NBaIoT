@@ -1,0 +1,13 @@
+{
+  "connected": true,
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "logical_cpus": 2,
+  "gpu": "Tesla T4, 15360 MiB",
+  "scope": "connection smoke test only",
+  "cli_version": "0.7.5",
+  "local_distribution": "Ubuntu-24.04 (WSL2)",
+  "runtime_stopped_after_test": true,
+  "active_assignments_after_test": 0,
+  "project_training_executed": false
+}

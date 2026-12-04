@@ -1,0 +1,159 @@
+{
+  "n": 375222,
+  "benign": 52150,
+  "attack": 323072,
+  "tn": 52150,
+  "fp": 0,
+  "fn": 744,
+  "tp": 322328,
+  "ap": 0.999994058777438,
+  "roc_auc": 0.9999624546646062,
+  "pr_auc": 0.999994059299311,
+  "recall": 0.9976971077654516,
+  "precision": 1.0,
+  "f1": 0.9988472265261853,
+  "fpr": 0.0,
+  "fp_per_10000": 0.0,
+  "attack_prevalence": 0.8610156120909754,
+  "threshold": 0.7477578463203461,
+  "undefined_reason": null,
+  "run_id": "device_7_seed_17_rf",
+  "status": "complete",
+  "device_id": 7,
+  "device_name": "Samsung_SNH_1011_N_Webcam",
+  "calibration_device": 8,
+  "fitting_devices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9
+  ],
+  "model": "rf",
+  "seed": 17,
+  "parameter": 24,
+  "fitting_rows": 25000,
+  "quotas": [
+    {
+      "device": 1,
+      "label": 0,
+      "eligible": 49548,
+      "sampled": 1786
+    },
+    {
+      "device": 1,
+      "label": 1,
+      "eligible": 658755,
+      "sampled": 1786
+    },
+    {
+      "device": 2,
+      "label": 0,
+      "eligible": 13113,
+      "sampled": 1786
+    },
+    {
+      "device": 2,
+      "label": 1,
+      "eligible": 18357,
+      "sampled": 1786
+    },
+    {
+      "device": 3,
+      "label": 0,
+      "eligible": 39100,
+      "sampled": 1786
+    },
+    {
+      "device": 3,
+      "label": 1,
+      "eligible": 4578,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 175240,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 1,
+      "eligible": 617222,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 0,
+      "eligible": 62154,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 1,
+      "eligible": 447719,
+      "sampled": 1786
+    },
+    {
+      "device": 6,
+      "label": 0,
+      "eligible": 98514,
+      "sampled": 1785
+    },
+    {
+      "device": 6,
+      "label": 1,
+      "eligible": 430562,
+      "sampled": 1785
+    },
+    {
+      "device": 9,
+      "label": 0,
+      "eligible": 19528,
+      "sampled": 1785
+    },
+    {
+      "device": 9,
+      "label": 1,
+      "eligible": 32818,
+      "sampled": 1785
+    }
+  ],
+  "calibration_rows": 46585,
+  "calibration_fpr": 0.009745626274551894,
+  "calibration_excluded_overlap": 0,
+  "fit_seconds": 2.265140700000302,
+  "score_seconds": 1.8711560000001555,
+  "total_seconds": 4.184839999999895,
+  "rss_bytes": 6034628608,
+  "config_sha256": "bfe1c219acfeb9cf19c37bd7aafeb79991edfab516c0ebceee7473246bbe095e",
+  "model_sha256": "1ad627307fe0057c335166a07ac59e2befafc96b417a5fd55e141df4fc75ead6",
+  "inventory_sha256": "8bd03a879cc2ee9ca442732c5b76d8db8acdc5fd42d59d4652a2484231107b67",
+  "completed_utc": "2026-10-28T13:40:48.112362+00:00",
+  "subtype_recall": {
+    "gafgyt.combo": 0.9992500298283591,
+    "gafgyt.junk": 0.9989754460342696,
+    "gafgyt.scan": 0.9832478879341469,
+    "gafgyt.tcp": 0.9990284609799249,
+    "gafgyt.udp": 0.998987497400942,
+    "mirai.ack": null,
+    "mirai.scan": null,
+    "mirai.syn": null,
+    "mirai.udp": null,
+    "mirai.udpplain": null
+  },
+  "threshold_sensitivity": {
+    "0.001": {
+      "threshold": 0.7811655844155844,
+      "fpr": 0.0,
+      "recall": 0.9970656695721077
+    },
+    "0.05": {
+      "threshold": 0.2147589285714286,
+      "fpr": 0.0011697027804410355,
+      "recall": 0.9993964193740095
+    }
+  }
+}

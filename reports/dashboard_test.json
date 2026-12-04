@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "exceptions": 0,
+  "core_evaluations": 81,
+  "scope": "Streamlit AppTest and local health HTTP 200"
+}

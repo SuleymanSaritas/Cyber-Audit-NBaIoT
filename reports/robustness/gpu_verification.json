@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "verified_records": 468,
+  "profile_sha256": "defe85dd239853601673a4eaf2239f13e97e4c19231f17058ac3415d7545d7dd",
+  "checks": [
+    "saved-score metrics",
+    "strict source quantiles",
+    "feature dimension",
+    "sample budget",
+    "benign-only IF",
+    "test row and label preservation",
+    "device separation except disclosed random-row",
+    "exact hash separation except retain-overlap reference",
+    "family absent from fitting",
+    "alternate calibration inner device separation",
+    "unique-vector metric reconstruction"
+  ],
+  "core_cpu_untouched": true
+}

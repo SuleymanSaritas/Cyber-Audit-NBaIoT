@@ -1,0 +1,8 @@
+{
+  "thresholds": {
+    "source_only": 0.5598960554898599,
+    "pooled_benign": 0.6555887064420085
+  },
+  "rows_each": 10000,
+  "profile_sha256": "687c9707e32e1d1023f70e4196aeecd26ee850d07d26046f51f966e871f60f1b"
+}

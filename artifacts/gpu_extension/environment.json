@@ -1,0 +1,21 @@
+{
+  "cuml": "26.10.00",
+  "cupy": "14.2.0",
+  "cudf": "26.10.00",
+  "gpu": "Tesla T4, 15360 MiB",
+  "selftests": {
+    "lr": {
+      "module": "cuml.linear_model.logistic_regression",
+      "output": "cupy"
+    },
+    "rf": {
+      "module": "cuml.ensemble.randomforestclassifier",
+      "output": "cupy"
+    },
+    "if": {
+      "module": "cuml.ensemble.isolation_forest",
+      "output": "cupy"
+    }
+  },
+  "cpu_fallback": false
+}

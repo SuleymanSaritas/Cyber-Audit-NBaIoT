@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "created_utc": "2026-10-28T13:30:05.695897+00:00",
+  "status": "frozen_before_outer_test_scores",
+  "dataset_inventory_sha256": "8bd03a879cc2ee9ca442732c5b76d8db8acdc5fd42d59d4652a2484231107b67",
+  "device_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "calibration_offset": 1,
+  "seeds": [
+    17,
+    42,
+    2026
+  ],
+  "supervised_budget": 25000,
+  "if_benign_budget": 25000,
+  "inner_group_folds": 3,
+  "inner_validation_max_rows_per_device": 10000,
+  "inner_validation_policy": "uniform without replacement, natural class prevalence, outer pair excluded",
+  "sample_policy": "balanced device/binary class quotas; capacity redistributed; matched LR/RF",
+  "score_batch": 50000,
+  "threads": 4,
+  "trees": 200,
+  "lr_C": [
+    0.1,
+    1.0
+  ],
+  "rf_depth": [
+    12,
+    24
+  ],
+  "rf_min_samples_leaf": 5,
+  "if_max_samples": 256,
+  "lr_transform": "sign(x)*log1p(abs(x)); train-fitted StandardScaler",
+  "if_transform": "fixed sign(x)*log1p(abs(x)); no learned scaling",
+  "nonfinite_policy": "abort; no imputation, no silent exclusions",
+  "predictors": "inventory.features only",
+  "exact_overlap_policy": "fit excludes calibration/test hash matches; calibration excludes test matches; test unchanged; inner fit excludes validation matches too",
+  "hash_policy": "SHA256, ordered float64 little endian, signed zero normalisation",
+  "calibration": {
+    "benign_only": true,
+    "quantile": 0.99,
+    "method": "higher",
+    "flag": "score > threshold"
+  },
+  "primary_metric": "average_precision",
+  "aggregation": "equal device weights; seeds averaged within device",
+  "unsupported_metric_policy": "NA with reason, no zero substitution",
+  "uncertainty": "descriptive nine-device table; no row-based significance test",
+  "resource_decision": "25,000 rows per fit to prioritise complete 81-run core today; reduced from proposal ceiling before outer results",
+  "pilot": {
+    "measures": [
+      {
+        "budget": 25000,
+        "model": "lr",
+        "rows": 25000,
+        "fit_seconds": 0.424681800000144,
+        "rss_bytes": 353165312
+      },
+      {
+        "budget": 25000,
+        "model": "rf",
+        "rows": 25000,
+        "fit_seconds": 1.9781945999993695,
+        "rss_bytes": 358588416
+      },
+      {
+        "budget": 25000,
+        "model": "if",
+        "rows": 12500,
+        "fit_seconds": 0.3713577999997142,
+        "rss_bytes": 377720832
+      },
+      {
+        "budget": 100000,
+        "model": "lr",
+        "rows": 100000,
+        "fit_seconds": 1.5999923999997918,
+        "rss_bytes": 679370752
+      },
+      {
+        "budget": 100000,
+        "model": "rf",
+        "rows": 100000,
+        "fit_seconds": 10.687067799999568,
+        "rss_bytes": 692318208
+      },
+      {
+        "budget": 100000,
+        "model": "if",
+        "rows": 52241,
+        "fit_seconds": 0.4761459000001196,
+        "rss_bytes": 730226688
+      }
+    ],
+    "created_utc": "2026-10-28T13:30:05.623011+00:00",
+    "test_performance_accessed": false
+  },
+  "secondary": {
+    "calibration_targets": [
+      0.001,
+      0.05
+    ],
+    "alternative_calibration_offset": 2,
+    "training_budgets": [
+      25000,
+      100000
+    ],
+    "exclude_longest_decay": true,
+    "common_subtypes": true,
+    "retain_overlap_reference": true,
+    "random_row_split": [
+      0.6,
+      0.2,
+      0.2
+    ]
+  },
+  "numerical_tolerances": {
+    "metric_reconstruction": 1e-12,
+    "refit_scores": 1e-10
+  },
+  "user_scope": "main experiment today; trusted local Kaggle data; proposal continuation and project presentation; no defence",
+  "approval_and_ethics": "not evidenced by local files; not inferred"
+}

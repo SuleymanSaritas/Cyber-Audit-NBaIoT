@@ -1,0 +1,11 @@
+{
+  "scenario": "B",
+  "seed": 42,
+  "model": "if",
+  "fit_rows": 25000,
+  "fit_seconds": 0.023960949999946024,
+  "parameter": null,
+  "gpu_class": "cuml.ensemble.isolation_forest",
+  "compute_dtype": "float32",
+  "profile_sha256": "687c9707e32e1d1023f70e4196aeecd26ee850d07d26046f51f966e871f60f1b"
+}

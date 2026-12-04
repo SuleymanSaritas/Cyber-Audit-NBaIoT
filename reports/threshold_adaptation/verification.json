@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "thresholds": 36,
+  "paired_conditions": 216,
+  "input_score_files_sha256_verified": 126,
+  "profile_sha256": "43f9354fb52cb793c25b59ff07ff632b303ca6a8ede8ab72e02aca9e2dc498a3",
+  "new_fits": 0,
+  "new_inference": 0,
+  "independent_sorted_quantile_and_confusion_checks": true,
+  "capture_disjoint_calibration_test": true,
+  "source_fold": 1,
+  "exploratory_after_external_results": true
+}

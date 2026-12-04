@@ -1,0 +1,7 @@
+{
+  "logical_rows": 7062606,
+  "unique_gpu_vectors": 2482676,
+  "gpu_feature_bytes": 1142030960,
+  "feature_dtype": "float32",
+  "test_rows_removed": 0
+}

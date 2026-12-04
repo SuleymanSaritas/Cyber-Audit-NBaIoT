@@ -1,0 +1,176 @@
+{
+  "n": 850826,
+  "tn": 19252,
+  "fp": 276,
+  "fn": 10,
+  "tp": 831288,
+  "ap": 0.9999999699926192,
+  "pr_auc": 0.9999999699925964,
+  "roc_auc": 0.9999987225251229,
+  "recall": 0.9999879706194409,
+  "fpr": 0.01413355182302335,
+  "precision": 0.9996680952999408,
+  "threshold": 0.016091270372271538,
+  "variant": "retain_overlap",
+  "device_id": 9,
+  "calibration_device": 1,
+  "seed": 42,
+  "model": "rf",
+  "parameter": 24,
+  "fit_seconds": 2.2562207579999267,
+  "fit_rows": 25000,
+  "quotas": [
+    {
+      "device": 2,
+      "label": 0,
+      "eligible": 13113,
+      "sampled": 1786
+    },
+    {
+      "device": 2,
+      "label": 1,
+      "eligible": 822763,
+      "sampled": 1786
+    },
+    {
+      "device": 3,
+      "label": 0,
+      "eligible": 39100,
+      "sampled": 1786
+    },
+    {
+      "device": 3,
+      "label": 1,
+      "eligible": 316400,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 0,
+      "eligible": 175240,
+      "sampled": 1786
+    },
+    {
+      "device": 4,
+      "label": 1,
+      "eligible": 923437,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 0,
+      "eligible": 62154,
+      "sampled": 1786
+    },
+    {
+      "device": 5,
+      "label": 1,
+      "eligible": 766106,
+      "sampled": 1786
+    },
+    {
+      "device": 6,
+      "label": 0,
+      "eligible": 98514,
+      "sampled": 1786
+    },
+    {
+      "device": 6,
+      "label": 1,
+      "eligible": 738377,
+      "sampled": 1786
+    },
+    {
+      "device": 7,
+      "label": 0,
+      "eligible": 52150,
+      "sampled": 1785
+    },
+    {
+      "device": 7,
+      "label": 1,
+      "eligible": 323072,
+      "sampled": 1785
+    },
+    {
+      "device": 8,
+      "label": 0,
+      "eligible": 46585,
+      "sampled": 1785
+    },
+    {
+      "device": 8,
+      "label": 1,
+      "eligible": 816471,
+      "sampled": 1785
+    }
+  ],
+  "calibration_rows": 49548,
+  "calibration_fpr": 0.009990312424315815,
+  "profile_sha256": "defe85dd239853601673a4eaf2239f13e97e4c19231f17058ac3415d7545d7dd",
+  "cpu_fallback": false,
+  "gpu_class": "cuml.ensemble.randomforestclassifier",
+  "n_features": 115,
+  "hash_overlap_allowed": true,
+  "unique_test_metrics": {
+    "n": 836326,
+    "tn": 17795,
+    "fp": 141,
+    "fn": 10,
+    "tp": 818380,
+    "ap": 0.9999999855021682,
+    "pr_auc": 0.9999999855021572,
+    "roc_auc": 0.9999993384947113,
+    "recall": 0.9999877808868632,
+    "fpr": 0.00786128456735058,
+    "precision": 0.9998277380788031,
+    "threshold": 0.016091270372271538
+  },
+  "sensitivity": [
+    {
+      "source_target_fpr": 0.001,
+      "n": 850826,
+      "tn": 19440,
+      "fp": 88,
+      "fn": 69,
+      "tp": 831229,
+      "ap": 0.9999999699926192,
+      "pr_auc": 0.9999999699925964,
+      "roc_auc": 0.9999987225251229,
+      "recall": 0.9999169972741424,
+      "fpr": 0.004506349856616141,
+      "precision": 0.9998941438705091,
+      "threshold": 0.10393650829792023
+    },
+    {
+      "source_target_fpr": 0.01,
+      "n": 850826,
+      "tn": 19252,
+      "fp": 276,
+      "fn": 10,
+      "tp": 831288,
+      "ap": 0.9999999699926192,
+      "pr_auc": 0.9999999699925964,
+      "roc_auc": 0.9999987225251229,
+      "recall": 0.9999879706194409,
+      "fpr": 0.01413355182302335,
+      "precision": 0.9996680952999408,
+      "threshold": 0.016091270372271538
+    },
+    {
+      "source_target_fpr": 0.05,
+      "n": 850826,
+      "tn": 18937,
+      "fp": 591,
+      "fn": 0,
+      "tp": 831298,
+      "ap": 0.9999999699926192,
+      "pr_auc": 0.9999999699925964,
+      "roc_auc": 0.9999987225251229,
+      "recall": 1.0,
+      "fpr": 0.030264235968865218,
+      "precision": 0.999289568680437,
+      "threshold": 0.007499999832361937
+    }
+  ]
+}

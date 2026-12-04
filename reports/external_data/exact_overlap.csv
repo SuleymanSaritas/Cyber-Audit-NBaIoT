@@ -1,0 +1,8 @@
+capture,rows,matching_any_original_source_rows,matching_frozen_cpu_fitting_sample_union
+iot23_CTU-Honeypot-Capture-4-1,21664,0,0
+iot23_CTU-Honeypot-Capture-5-1,398312,0,0
+iot23_CTU-IoT-Malware-Capture-20-1,50156,0,0
+iot23_CTU-IoT-Malware-Capture-34-1,233865,0,0
+iot23_CTU-IoT-Malware-Capture-8-1,23623,0,0
+kitsune_fuzzing,2244139,0,0
+kitsune_os_scan,1697851,0,0

@@ -1,0 +1,10 @@
+{
+  "bytes": 736962560,
+  "sha256": "6c3bcb2546269a023d22f0cfaa4cb82510fe0b4c662b9490934d63ee8f745d8e",
+  "logical_rows": 7062606,
+  "unique_vectors": 2482676,
+  "feature_transport_dtype": "float32",
+  "hash_identity": "original float64 SHA256, preserved through rowmap",
+  "no_test_rows_removed": true,
+  "credentials_included": false
+}

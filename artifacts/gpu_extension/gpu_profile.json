@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "status": "numerical_revision_before_revised_results",
+  "experiment": "GPU-native backend and training-budget extension",
+  "training_budgets": [
+    25000,
+    100000
+  ],
+  "seeds": [
+    17,
+    42,
+    2026
+  ],
+  "expected_runs": 162,
+  "batch_rows": 50000,
+  "backend": "direct cuML 26.10 GPU-native LR/RF/IF; no cuml.accel and no CPU fallback",
+  "preprocessing": "CuPy signed-log; GPU training-only mean/std for LR; RF raw, IF fixed signed-log",
+  "data": "all 7062606 logical rows, original SHA256 overlap exclusions and row provenance preserved",
+  "transport": "unique original-float64 vector identities plus row maps, GPU values float32",
+  "bundle_sha256": "6c3bcb2546269a023d22f0cfaa4cb82510fe0b4c662b9490934d63ee8f745d8e",
+  "selection": "reuse each fold/seed CPU inner-source selected C/depth for both budgets; no GPU retuning",
+  "calibration": "all eligible benign source rows; higher empirical 99th percentile; strict >",
+  "gpu_rf": {
+    "n_estimators": 200,
+    "min_samples_leaf": 5,
+    "n_bins": 128,
+    "n_streams": 1
+  },
+  "gpu_if": {
+    "n_estimators": 200,
+    "max_samples": 256,
+    "benign_only": true
+  },
+  "gpu_lr": {
+    "max_iter": 1500,
+    "tol": 0.0001,
+    "penalty_normalized": true,
+    "compute_dtype": "float64"
+  },
+  "benchmark": "bounded CPU reference only for test-device 1/seed17, both budgets, matched float32 fitting rows and 50000 uniform test records",
+  "comparability": "cuML RF quantile splits and LR solver/numerics differ from sklearn; timing ratios compare workflows, not identical estimators",
+  "verification": "GPU metrics crosschecked with sklearn; all saved predictions reconstructed locally; model modules and CuPy outputs required",
+  "baseline": "local frozen 81-run experiment stays unchanged",
+  "result_folder": "results_v2",
+  "reuse_unchanged_from": "results",
+  "reuse_models": [
+    "rf",
+    "if"
+  ],
+  "revision_reason": "LR float32 line-search warning and batch-dependent rounding; use GPU float64 and default-scale tolerance, no accuracy-based selection"
+}

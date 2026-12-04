@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "records": 126,
+  "per_backend": 63,
+  "source_fold": 1,
+  "profile_sha256": "b9a4ff38bd489c812a37604dc2a74f2c44a5f7b59e04bc746ed175e14ad19f0b",
+  "metric_tolerance": 1e-12,
+  "new_estimator_fits": 0,
+  "checks": [
+    "115-feature held-out packet fixture",
+    "flow support label checks",
+    "full row preservation",
+    "saved original source thresholds",
+    "saved-score metrics reconstruction",
+    "CPU/GPU target label identity",
+    "unknown labels excluded only from denominators",
+    "GPU native outputs and model modules"
+  ]
+}

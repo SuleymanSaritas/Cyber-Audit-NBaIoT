@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "records": 63,
+  "profile_sha256": "b9a4ff38bd489c812a37604dc2a74f2c44a5f7b59e04bc746ed175e14ad19f0b",
+  "new_estimator_fits": 0,
+  "cuml": "26.10.00",
+  "cupy": "14.2.0"
+}

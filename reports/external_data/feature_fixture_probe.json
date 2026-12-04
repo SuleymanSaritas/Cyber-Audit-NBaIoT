@@ -1,0 +1,52 @@
+{
+  "heldout_validation": {
+    "development_packets": 1000,
+    "heldout_packets": 20000,
+    "mismatched_values": 0,
+    "rtol": 1e-05,
+    "atol": 1e-05,
+    "all_features": 115
+  },
+  "True": [
+    {
+      "columns": [
+        0,
+        15
+      ],
+      "max_abs": 1.862645149230957e-09,
+      "close_fraction": 1.0
+    },
+    {
+      "columns": [
+        15,
+        30
+      ],
+      "max_abs": 1.862645149230957e-09,
+      "close_fraction": 1.0
+    },
+    {
+      "columns": [
+        30,
+        65
+      ],
+      "max_abs": 1.9073486328125e-06,
+      "close_fraction": 0.9999061224489796
+    },
+    {
+      "columns": [
+        65,
+        80
+      ],
+      "max_abs": 8.0,
+      "close_fraction": 1.0
+    },
+    {
+      "columns": [
+        80,
+        115
+      ],
+      "max_abs": 1.9073486328125e-06,
+      "close_fraction": 0.9999061224489796
+    }
+  ]
+}

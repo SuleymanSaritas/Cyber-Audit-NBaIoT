@@ -1,0 +1,138 @@
+{
+  "complete": true,
+  "fits": 18,
+  "records": 216,
+  "reload_checks": [
+    {
+      "scenario": "A",
+      "seed": 17,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "A",
+      "seed": 17,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "A",
+      "seed": 17,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "A",
+      "seed": 42,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "A",
+      "seed": 42,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "A",
+      "seed": 42,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "A",
+      "seed": 2026,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "A",
+      "seed": 2026,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "A",
+      "seed": 2026,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "B",
+      "seed": 17,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "B",
+      "seed": 17,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "B",
+      "seed": 17,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "B",
+      "seed": 42,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "B",
+      "seed": 42,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "B",
+      "seed": 42,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "B",
+      "seed": 2026,
+      "model": "lr",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "B",
+      "seed": 2026,
+      "model": "rf",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    },
+    {
+      "scenario": "B",
+      "seed": 2026,
+      "model": "if",
+      "rows": 50000,
+      "max_abs_error": 0.0
+    }
+  ],
+  "profile_sha256": "687c9707e32e1d1023f70e4196aeecd26ee850d07d26046f51f966e871f60f1b",
+  "gpu": "Tesla T4, 15360 MiB",
+  "cuml": "26.10.00",
+  "cupy": "14.2.0",
+  "cudf": "26.10.00"
+}

@@ -1,0 +1,958 @@
+{
+  "selected": {
+    "lr": 0.1,
+    "rf": 24
+  },
+  "details": [
+    {
+      "fold": 0,
+      "model": "lr",
+      "parameter": 0.1,
+      "devices": [
+        {
+          "device_id": 3,
+          "n": 10000,
+          "ap": 0.9886746615201814
+        },
+        {
+          "device_id": 6,
+          "n": 10000,
+          "ap": 0.9999400215424861
+        },
+        {
+          "device_id": 9,
+          "n": 10000,
+          "ap": 0.9994538694613037
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 4,
+          "label": 0,
+          "eligible": 175240,
+          "sampled": 3489
+        },
+        {
+          "device": 4,
+          "label": 1,
+          "eligible": 2188,
+          "sampled": 2188
+        },
+        {
+          "device": 5,
+          "label": 0,
+          "eligible": 62154,
+          "sampled": 3489
+        },
+        {
+          "device": 5,
+          "label": 1,
+          "eligible": 15114,
+          "sampled": 3489
+        },
+        {
+          "device": 7,
+          "label": 0,
+          "eligible": 52150,
+          "sampled": 3489
+        },
+        {
+          "device": 7,
+          "label": 1,
+          "eligible": 1949,
+          "sampled": 1949
+        },
+        {
+          "device": 8,
+          "label": 0,
+          "eligible": 46585,
+          "sampled": 3489
+        },
+        {
+          "device": 8,
+          "label": 1,
+          "eligible": 3418,
+          "sampled": 3418
+        }
+      ],
+      "seconds": 0.3285204000003432
+    },
+    {
+      "fold": 0,
+      "model": "lr",
+      "parameter": 1.0,
+      "devices": [
+        {
+          "device_id": 3,
+          "n": 10000,
+          "ap": 0.971827727440321
+        },
+        {
+          "device_id": 6,
+          "n": 10000,
+          "ap": 0.9999467462699447
+        },
+        {
+          "device_id": 9,
+          "n": 10000,
+          "ap": 0.9986800107494702
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 4,
+          "label": 0,
+          "eligible": 175240,
+          "sampled": 3489
+        },
+        {
+          "device": 4,
+          "label": 1,
+          "eligible": 2188,
+          "sampled": 2188
+        },
+        {
+          "device": 5,
+          "label": 0,
+          "eligible": 62154,
+          "sampled": 3489
+        },
+        {
+          "device": 5,
+          "label": 1,
+          "eligible": 15114,
+          "sampled": 3489
+        },
+        {
+          "device": 7,
+          "label": 0,
+          "eligible": 52150,
+          "sampled": 3489
+        },
+        {
+          "device": 7,
+          "label": 1,
+          "eligible": 1949,
+          "sampled": 1949
+        },
+        {
+          "device": 8,
+          "label": 0,
+          "eligible": 46585,
+          "sampled": 3489
+        },
+        {
+          "device": 8,
+          "label": 1,
+          "eligible": 3418,
+          "sampled": 3418
+        }
+      ],
+      "seconds": 0.3899978999997984
+    },
+    {
+      "fold": 0,
+      "model": "rf",
+      "parameter": 12,
+      "devices": [
+        {
+          "device_id": 3,
+          "n": 10000,
+          "ap": 0.999986262870926
+        },
+        {
+          "device_id": 6,
+          "n": 10000,
+          "ap": 1.0
+        },
+        {
+          "device_id": 9,
+          "n": 10000,
+          "ap": 0.999995148520674
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 4,
+          "label": 0,
+          "eligible": 175240,
+          "sampled": 3489
+        },
+        {
+          "device": 4,
+          "label": 1,
+          "eligible": 2188,
+          "sampled": 2188
+        },
+        {
+          "device": 5,
+          "label": 0,
+          "eligible": 62154,
+          "sampled": 3489
+        },
+        {
+          "device": 5,
+          "label": 1,
+          "eligible": 15114,
+          "sampled": 3489
+        },
+        {
+          "device": 7,
+          "label": 0,
+          "eligible": 52150,
+          "sampled": 3489
+        },
+        {
+          "device": 7,
+          "label": 1,
+          "eligible": 1949,
+          "sampled": 1949
+        },
+        {
+          "device": 8,
+          "label": 0,
+          "eligible": 46585,
+          "sampled": 3489
+        },
+        {
+          "device": 8,
+          "label": 1,
+          "eligible": 3418,
+          "sampled": 3418
+        }
+      ],
+      "seconds": 2.2045915999997305
+    },
+    {
+      "fold": 0,
+      "model": "rf",
+      "parameter": 24,
+      "devices": [
+        {
+          "device_id": 3,
+          "n": 10000,
+          "ap": 0.999986262870926
+        },
+        {
+          "device_id": 6,
+          "n": 10000,
+          "ap": 1.0
+        },
+        {
+          "device_id": 9,
+          "n": 10000,
+          "ap": 0.999995349747141
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 4,
+          "label": 0,
+          "eligible": 175240,
+          "sampled": 3489
+        },
+        {
+          "device": 4,
+          "label": 1,
+          "eligible": 2188,
+          "sampled": 2188
+        },
+        {
+          "device": 5,
+          "label": 0,
+          "eligible": 62154,
+          "sampled": 3489
+        },
+        {
+          "device": 5,
+          "label": 1,
+          "eligible": 15114,
+          "sampled": 3489
+        },
+        {
+          "device": 7,
+          "label": 0,
+          "eligible": 52150,
+          "sampled": 3489
+        },
+        {
+          "device": 7,
+          "label": 1,
+          "eligible": 1949,
+          "sampled": 1949
+        },
+        {
+          "device": 8,
+          "label": 0,
+          "eligible": 46585,
+          "sampled": 3489
+        },
+        {
+          "device": 8,
+          "label": 1,
+          "eligible": 3418,
+          "sampled": 3418
+        }
+      ],
+      "seconds": 2.294256599999244
+    },
+    {
+      "fold": 1,
+      "model": "lr",
+      "parameter": 0.1,
+      "devices": [
+        {
+          "device_id": 4,
+          "n": 10000,
+          "ap": 0.9990405991774138
+        },
+        {
+          "device_id": 7,
+          "n": 10000,
+          "ap": 0.9938561916975777
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 3,
+          "label": 0,
+          "eligible": 39100,
+          "sampled": 2622
+        },
+        {
+          "device": 3,
+          "label": 1,
+          "eligible": 1408,
+          "sampled": 1408
+        },
+        {
+          "device": 5,
+          "label": 0,
+          "eligible": 62154,
+          "sampled": 2622
+        },
+        {
+          "device": 5,
+          "label": 1,
+          "eligible": 441369,
+          "sampled": 2622
+        },
+        {
+          "device": 6,
+          "label": 0,
+          "eligible": 98514,
+          "sampled": 2621
+        },
+        {
+          "device": 6,
+          "label": 1,
+          "eligible": 429342,
+          "sampled": 2621
+        },
+        {
+          "device": 8,
+          "label": 0,
+          "eligible": 46585,
+          "sampled": 2621
+        },
+        {
+          "device": 8,
+          "label": 1,
+          "eligible": 17085,
+          "sampled": 2621
+        },
+        {
+          "device": 9,
+          "label": 0,
+          "eligible": 19528,
+          "sampled": 2621
+        },
+        {
+          "device": 9,
+          "label": 1,
+          "eligible": 31257,
+          "sampled": 2621
+        }
+      ],
+      "seconds": 0.3055709999998726
+    },
+    {
+      "fold": 1,
+      "model": "lr",
+      "parameter": 1.0,
+      "devices": [
+        {
+          "device_id": 4,
+          "n": 10000,
+          "ap": 0.9989667910174821
+        },
+        {
+          "device_id": 7,
+          "n": 10000,
+          "ap": 0.994040473797596
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 3,
+          "label": 0,
+          "eligible": 39100,
+          "sampled": 2622
+        },
+        {
+          "device": 3,
+          "label": 1,
+          "eligible": 1408,
+          "sampled": 1408
+        },
+        {
+          "device": 5,
+          "label": 0,
+          "eligible": 62154,
+          "sampled": 2622
+        },
+        {
+          "device": 5,
+          "label": 1,
+          "eligible": 441369,
+          "sampled": 2622
+        },
+        {
+          "device": 6,
+          "label": 0,
+          "eligible": 98514,
+          "sampled": 2621
+        },
+        {
+          "device": 6,
+          "label": 1,
+          "eligible": 429342,
+          "sampled": 2621
+        },
+        {
+          "device": 8,
+          "label": 0,
+          "eligible": 46585,
+          "sampled": 2621
+        },
+        {
+          "device": 8,
+          "label": 1,
+          "eligible": 17085,
+          "sampled": 2621
+        },
+        {
+          "device": 9,
+          "label": 0,
+          "eligible": 19528,
+          "sampled": 2621
+        },
+        {
+          "device": 9,
+          "label": 1,
+          "eligible": 31257,
+          "sampled": 2621
+        }
+      ],
+      "seconds": 0.31438040000011824
+    },
+    {
+      "fold": 1,
+      "model": "rf",
+      "parameter": 12,
+      "devices": [
+        {
+          "device_id": 4,
+          "n": 10000,
+          "ap": 0.9978885345601722
+        },
+        {
+          "device_id": 7,
+          "n": 10000,
+          "ap": 0.9999821219074838
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 3,
+          "label": 0,
+          "eligible": 39100,
+          "sampled": 2622
+        },
+        {
+          "device": 3,
+          "label": 1,
+          "eligible": 1408,
+          "sampled": 1408
+        },
+        {
+          "device": 5,
+          "label": 0,
+          "eligible": 62154,
+          "sampled": 2622
+        },
+        {
+          "device": 5,
+          "label": 1,
+          "eligible": 441369,
+          "sampled": 2622
+        },
+        {
+          "device": 6,
+          "label": 0,
+          "eligible": 98514,
+          "sampled": 2621
+        },
+        {
+          "device": 6,
+          "label": 1,
+          "eligible": 429342,
+          "sampled": 2621
+        },
+        {
+          "device": 8,
+          "label": 0,
+          "eligible": 46585,
+          "sampled": 2621
+        },
+        {
+          "device": 8,
+          "label": 1,
+          "eligible": 17085,
+          "sampled": 2621
+        },
+        {
+          "device": 9,
+          "label": 0,
+          "eligible": 19528,
+          "sampled": 2621
+        },
+        {
+          "device": 9,
+          "label": 1,
+          "eligible": 31257,
+          "sampled": 2621
+        }
+      ],
+      "seconds": 1.8672970999996323
+    },
+    {
+      "fold": 1,
+      "model": "rf",
+      "parameter": 24,
+      "devices": [
+        {
+          "device_id": 4,
+          "n": 10000,
+          "ap": 0.9978885345601722
+        },
+        {
+          "device_id": 7,
+          "n": 10000,
+          "ap": 0.9999821219074838
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 3,
+          "label": 0,
+          "eligible": 39100,
+          "sampled": 2622
+        },
+        {
+          "device": 3,
+          "label": 1,
+          "eligible": 1408,
+          "sampled": 1408
+        },
+        {
+          "device": 5,
+          "label": 0,
+          "eligible": 62154,
+          "sampled": 2622
+        },
+        {
+          "device": 5,
+          "label": 1,
+          "eligible": 441369,
+          "sampled": 2622
+        },
+        {
+          "device": 6,
+          "label": 0,
+          "eligible": 98514,
+          "sampled": 2621
+        },
+        {
+          "device": 6,
+          "label": 1,
+          "eligible": 429342,
+          "sampled": 2621
+        },
+        {
+          "device": 8,
+          "label": 0,
+          "eligible": 46585,
+          "sampled": 2621
+        },
+        {
+          "device": 8,
+          "label": 1,
+          "eligible": 17085,
+          "sampled": 2621
+        },
+        {
+          "device": 9,
+          "label": 0,
+          "eligible": 19528,
+          "sampled": 2621
+        },
+        {
+          "device": 9,
+          "label": 1,
+          "eligible": 31257,
+          "sampled": 2621
+        }
+      ],
+      "seconds": 1.8120859999999084
+    },
+    {
+      "fold": 2,
+      "model": "lr",
+      "parameter": 0.1,
+      "devices": [
+        {
+          "device_id": 5,
+          "n": 10000,
+          "ap": 0.9999787896103594
+        },
+        {
+          "device_id": 8,
+          "n": 10000,
+          "ap": 0.9984510716611448
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 3,
+          "label": 0,
+          "eligible": 39100,
+          "sampled": 2919
+        },
+        {
+          "device": 3,
+          "label": 1,
+          "eligible": 417,
+          "sampled": 417
+        },
+        {
+          "device": 4,
+          "label": 0,
+          "eligible": 175240,
+          "sampled": 2919
+        },
+        {
+          "device": 4,
+          "label": 1,
+          "eligible": 2197,
+          "sampled": 2197
+        },
+        {
+          "device": 6,
+          "label": 0,
+          "eligible": 98514,
+          "sampled": 2919
+        },
+        {
+          "device": 6,
+          "label": 1,
+          "eligible": 7265,
+          "sampled": 2919
+        },
+        {
+          "device": 7,
+          "label": 0,
+          "eligible": 52150,
+          "sampled": 2919
+        },
+        {
+          "device": 7,
+          "label": 1,
+          "eligible": 1955,
+          "sampled": 1955
+        },
+        {
+          "device": 9,
+          "label": 0,
+          "eligible": 19528,
+          "sampled": 2918
+        },
+        {
+          "device": 9,
+          "label": 1,
+          "eligible": 14414,
+          "sampled": 2918
+        }
+      ],
+      "seconds": 0.3020323000000644
+    },
+    {
+      "fold": 2,
+      "model": "lr",
+      "parameter": 1.0,
+      "devices": [
+        {
+          "device_id": 5,
+          "n": 10000,
+          "ap": 0.9999904223957192
+        },
+        {
+          "device_id": 8,
+          "n": 10000,
+          "ap": 0.9993734635924905
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 3,
+          "label": 0,
+          "eligible": 39100,
+          "sampled": 2919
+        },
+        {
+          "device": 3,
+          "label": 1,
+          "eligible": 417,
+          "sampled": 417
+        },
+        {
+          "device": 4,
+          "label": 0,
+          "eligible": 175240,
+          "sampled": 2919
+        },
+        {
+          "device": 4,
+          "label": 1,
+          "eligible": 2197,
+          "sampled": 2197
+        },
+        {
+          "device": 6,
+          "label": 0,
+          "eligible": 98514,
+          "sampled": 2919
+        },
+        {
+          "device": 6,
+          "label": 1,
+          "eligible": 7265,
+          "sampled": 2919
+        },
+        {
+          "device": 7,
+          "label": 0,
+          "eligible": 52150,
+          "sampled": 2919
+        },
+        {
+          "device": 7,
+          "label": 1,
+          "eligible": 1955,
+          "sampled": 1955
+        },
+        {
+          "device": 9,
+          "label": 0,
+          "eligible": 19528,
+          "sampled": 2918
+        },
+        {
+          "device": 9,
+          "label": 1,
+          "eligible": 14414,
+          "sampled": 2918
+        }
+      ],
+      "seconds": 0.38522759999978007
+    },
+    {
+      "fold": 2,
+      "model": "rf",
+      "parameter": 12,
+      "devices": [
+        {
+          "device_id": 5,
+          "n": 10000,
+          "ap": 1.0
+        },
+        {
+          "device_id": 8,
+          "n": 10000,
+          "ap": 0.9999838623921681
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 3,
+          "label": 0,
+          "eligible": 39100,
+          "sampled": 2919
+        },
+        {
+          "device": 3,
+          "label": 1,
+          "eligible": 417,
+          "sampled": 417
+        },
+        {
+          "device": 4,
+          "label": 0,
+          "eligible": 175240,
+          "sampled": 2919
+        },
+        {
+          "device": 4,
+          "label": 1,
+          "eligible": 2197,
+          "sampled": 2197
+        },
+        {
+          "device": 6,
+          "label": 0,
+          "eligible": 98514,
+          "sampled": 2919
+        },
+        {
+          "device": 6,
+          "label": 1,
+          "eligible": 7265,
+          "sampled": 2919
+        },
+        {
+          "device": 7,
+          "label": 0,
+          "eligible": 52150,
+          "sampled": 2919
+        },
+        {
+          "device": 7,
+          "label": 1,
+          "eligible": 1955,
+          "sampled": 1955
+        },
+        {
+          "device": 9,
+          "label": 0,
+          "eligible": 19528,
+          "sampled": 2918
+        },
+        {
+          "device": 9,
+          "label": 1,
+          "eligible": 14414,
+          "sampled": 2918
+        }
+      ],
+      "seconds": 1.920513399999436
+    },
+    {
+      "fold": 2,
+      "model": "rf",
+      "parameter": 24,
+      "devices": [
+        {
+          "device_id": 5,
+          "n": 10000,
+          "ap": 1.0
+        },
+        {
+          "device_id": 8,
+          "n": 10000,
+          "ap": 0.9999838623921681
+        }
+      ],
+      "fit_rows": 25000,
+      "quotas": [
+        {
+          "device": 3,
+          "label": 0,
+          "eligible": 39100,
+          "sampled": 2919
+        },
+        {
+          "device": 3,
+          "label": 1,
+          "eligible": 417,
+          "sampled": 417
+        },
+        {
+          "device": 4,
+          "label": 0,
+          "eligible": 175240,
+          "sampled": 2919
+        },
+        {
+          "device": 4,
+          "label": 1,
+          "eligible": 2197,
+          "sampled": 2197
+        },
+        {
+          "device": 6,
+          "label": 0,
+          "eligible": 98514,
+          "sampled": 2919
+        },
+        {
+          "device": 6,
+          "label": 1,
+          "eligible": 7265,
+          "sampled": 2919
+        },
+        {
+          "device": 7,
+          "label": 0,
+          "eligible": 52150,
+          "sampled": 2919
+        },
+        {
+          "device": 7,
+          "label": 1,
+          "eligible": 1955,
+          "sampled": 1955
+        },
+        {
+          "device": 9,
+          "label": 0,
+          "eligible": 19528,
+          "sampled": 2918
+        },
+        {
+          "device": 9,
+          "label": 1,
+          "eligible": 14414,
+          "sampled": 2918
+        }
+      ],
+      "seconds": 1.8954611999997724
+    }
+  ],
+  "candidate_device_mean_ap": {
+    "lr:0.1": 0.9970564578100667,
+    "lr:1.0": 0.9946893764661462,
+    "rf:12": 0.9996908471787748,
+    "rf:24": 0.999690875925413
+  }
+}

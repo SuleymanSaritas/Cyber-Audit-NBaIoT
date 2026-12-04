@@ -1,0 +1,62 @@
+[
+  {
+    "cpu_fit_seconds": 7.231150839000065,
+    "cpu_predict_50000_seconds": 0.2831961090000732,
+    "scope": "one device/seed, same float32 rows, 2 CPU threads; estimators differ from cuML",
+    "model": "rf",
+    "budget": 25000,
+    "gpu_fit_seconds": 2.374064890999989,
+    "gpu_predict_50000_seconds": 0.0028096300000015617,
+    "fit_workflow_speed_ratio": 3.0458943504085116
+  },
+  {
+    "cpu_fit_seconds": 0.5485895899998923,
+    "cpu_predict_50000_seconds": 0.5198464550001063,
+    "scope": "one device/seed, same float32 rows, 2 CPU threads; estimators differ from cuML",
+    "model": "if",
+    "budget": 25000,
+    "gpu_fit_seconds": 0.03062518799993086,
+    "gpu_predict_50000_seconds": 0.0062211659999320545,
+    "fit_workflow_speed_ratio": 17.913019505419225
+  },
+  {
+    "cpu_fit_seconds": 41.25347706899993,
+    "cpu_predict_50000_seconds": 0.2933584789998349,
+    "scope": "one device/seed, same float32 rows, 2 CPU threads; estimators differ from cuML",
+    "model": "rf",
+    "budget": 100000,
+    "gpu_fit_seconds": 3.442235215999972,
+    "gpu_predict_50000_seconds": 0.002844649000053323,
+    "fit_workflow_speed_ratio": 11.984502650268704
+  },
+  {
+    "cpu_fit_seconds": 0.6812729079999826,
+    "cpu_predict_50000_seconds": 0.4364522040000338,
+    "scope": "one device/seed, same float32 rows, 2 CPU threads; estimators differ from cuML",
+    "model": "if",
+    "budget": 100000,
+    "gpu_fit_seconds": 0.039050826999982746,
+    "gpu_predict_50000_seconds": 0.006027276000168058,
+    "fit_workflow_speed_ratio": 17.445799752212256
+  },
+  {
+    "cpu_fit_seconds": 0.3542257509998308,
+    "cpu_predict_50000_seconds": 0.28749851599991416,
+    "scope": "one device/seed, same float32 rows, 2 CPU threads; estimators differ from cuML",
+    "model": "lr",
+    "budget": 25000,
+    "gpu_fit_seconds": 0.07579947400017772,
+    "gpu_predict_50000_seconds": 0.01416065700004765,
+    "fit_workflow_speed_ratio": 4.673195370709304
+  },
+  {
+    "cpu_fit_seconds": 1.9556986000000052,
+    "cpu_predict_50000_seconds": 0.16386315899990223,
+    "scope": "one device/seed, same float32 rows, 2 CPU threads; estimators differ from cuML",
+    "model": "lr",
+    "budget": 100000,
+    "gpu_fit_seconds": 0.17922488699991845,
+    "gpu_predict_50000_seconds": 0.01432532299986633,
+    "fit_workflow_speed_ratio": 10.911981213863982
+  }
+]

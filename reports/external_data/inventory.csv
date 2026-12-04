@@ -1,0 +1,8 @@
+dataset,capture,rows,features
+iot23_v2,CTU-Honeypot-Capture-4-1,452,14
+iot23_v2,CTU-Honeypot-Capture-5-1,1374,14
+iot23_v2,CTU-IoT-Malware-Capture-8-1,10403,14
+iot23_v2,CTU-IoT-Malware-Capture-20-1,3209,14
+iot23_v2,CTU-IoT-Malware-Capture-34-1,23145,14
+kitsune,os_scan,1697851,115
+kitsune,fuzzing,2244139,115

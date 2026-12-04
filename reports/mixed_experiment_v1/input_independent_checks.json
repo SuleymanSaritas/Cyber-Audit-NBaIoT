@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "training_groups": [
+    {
+      "scenario": "A",
+      "seed": 17,
+      "group": "supervised",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    },
+    {
+      "scenario": "A",
+      "seed": 17,
+      "group": "benign",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    },
+    {
+      "scenario": "A",
+      "seed": 42,
+      "group": "supervised",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    },
+    {
+      "scenario": "A",
+      "seed": 42,
+      "group": "benign",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    },
+    {
+      "scenario": "A",
+      "seed": 2026,
+      "group": "supervised",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    },
+    {
+      "scenario": "A",
+      "seed": 2026,
+      "group": "benign",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    },
+    {
+      "scenario": "B",
+      "seed": 17,
+      "group": "supervised",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    },
+    {
+      "scenario": "B",
+      "seed": 17,
+      "group": "benign",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    },
+    {
+      "scenario": "B",
+      "seed": 42,
+      "group": "supervised",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    },
+    {
+      "scenario": "B",
+      "seed": 42,
+      "group": "benign",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    },
+    {
+      "scenario": "B",
+      "seed": 2026,
+      "group": "supervised",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    },
+    {
+      "scenario": "B",
+      "seed": 2026,
+      "group": "benign",
+      "rows": 25000,
+      "full_fit_cal_test_exact_overlap": 0
+    }
+  ],
+  "calibration_disjoint_from_full_tests": true,
+  "original_row_labels_equal": true,
+  "uniform_test_samples_reconstructed": true
+}

@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "logical_rows": 7062606,
+  "sampled_feature_rows_checked": 9000,
+  "comparison_dtype": "float32",
+  "all_rowmap_ranges_checked": true
+}
