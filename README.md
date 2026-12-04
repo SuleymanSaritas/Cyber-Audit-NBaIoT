@@ -16,13 +16,15 @@ This repository contains the implemented research project and retained evidence 
 | Threshold adaptation | 36 thresholds and 216 paired conditions |
 | Separate mixed training | 18 GPU fits and 216 conditions |
 
-These counts have different units and must not be added as independent experiments. See each `reports/*/verification.json` for the historical checks and `PROJECT_STATUS.md` for current limitations.
+These counts have different units and must not be added as independent experiments. See the `reports/*/verification.json` files in the evidence archive for the historical checks and `PROJECT_STATUS.md` for current limitations.
 
 The primary Random Forest device-macro AP is 0.9999937054, attack recall 99.9658%, and FPR 2.5269%. The nominal source calibration target was 1%. Strong within-benchmark ranking did not imply reliable external operation. Negative external and adaptation findings remain in the reports.
 
 ## Reports and presentation
 
 The [4 December 2026 report](deliverables/2026-12-04/PROJECT_REPORT_2026-12-04.docx) records completed work and open research objectives. Full RQ5 workload measurements and clean-environment reproduction are still open. Institutional approval is not asserted.
+
+The [experiment evidence archive](deliverables/2026-12-04/experiment-evidence.zip) contains 1,403 retained summary, run-record, and figure files. The archive preserves the `artifacts/` and `reports/` paths.
 
 ## Installation and result review
 
