@@ -6,4 +6,10 @@ Bugünkü kontrol: 81 model SHA256, 27 LR/RF örnek çifti, cihaz rolleri, eğit
 
 Taşınabilir DATA/CACHE/ARTIFACTS ortam değişkenleri ve eksik tahmin dosyası için dashboard bildirimi eklendi. İki yol testi geçti. Tam ML testleri, yeni fit ve Word görsel kontrolü bu oturumun çalıştırma/erişim sınırları nedeniyle yapılmadı.
 
-Sonraki bilimsel adım: çalışan yetkili ortamda T18/RQ5 ölçüm matrisi ve T21 kontrollü tekrar; ardından gerçek final raporu/sunum ve görsel doğrulama. Referans belgeleri final diye yeniden adlandırma. Ana CPU deneyini gereksiz yeniden başlatma; yeni eğitim GPU-native kurallarına bağlıdır.
+Devam oturumunda kod, yapılandırma, sonuç özetleri ve grafikler özel `SuleymanSaritas/Cyber-Audit-NBaIoT` deposunun `delivery/2026-12-04` dalına aktarıldı. `main` dalı değiştirilmedi. Ham veri, modeller, büyük tahmin dosyaları ve eski referans DOCX/PPTX dosyaları aktarım dışında kaldı.
+
+Güncel belgeler `deliverables/2026-12-04/` içinde. Rapor mevcut bulguları ve tamamlanmamış hedefleri açıklar; özgün sonuç tabloları, şekiller ve stiller korundu. Word sayfa düzeni/içindekiler kontrolü tamamlanamadı. Sunum 16 slayt; tüm slayt önizlemeleri incelendi, özgün düzenlenebilir grafikler ve Excel veri kitapları korundu. 4 Aralık belge güncelleme tarihidir; deney tarihleri Ekim olarak kaldı. Yeni eğitim yapılmadı.
+
+Kontrol komutları: `python tools/update_presentation_package_2026_12_04.py` (özgün yerel referans sunumunu gerektirir); `python tools/validate_delivery_2026_12_04.py`. Paket ve görsel kontrol kayıtları `reports/presentation_validation_2026-12-04.json` ve `reports/delivery_validation_2026-12-04.json` içindedir.
+
+Sonraki adım: çalışan yetkili Word ortamında güncel raporun alanlarını yenileyip her sayfayı görsel doğrula. Bilimsel olarak T18/RQ5 ölçüm matrisi ve T21 temiz ortam tekrarı açık. Ana CPU deneyini gereksiz yeniden başlatma; yeni eğitim GPU-native kurallarına bağlıdır.

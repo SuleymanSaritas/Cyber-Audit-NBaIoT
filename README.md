@@ -22,7 +22,12 @@ The primary Random Forest device-macro AP is 0.9999937054, attack recall 99.9658
 
 ## Reports and presentation
 
-The dated documents in `reference-deliverables/` are preserved prior versions, not newly completed final submissions. `docs/PROPOSAL_CONTINUATION.md` contains the research narrative. Full RQ5 workload measurements and clean-environment reproduction are still open. Institutional approval is not asserted.
+The updated report and presentation are in `deliverables/2026-12-04/`:
+
+- [Project report](deliverables/2026-12-04/PROJECT_REPORT_2026-12-04.docx). Experimental tables, figures and original styles are preserved. Word page layout and the refreshed table of contents have not been visually revalidated.
+- [Project presentation](deliverables/2026-12-04/PROJECT_PRESENTATION_2026-12-04.pptx). Sixteen slides, editable charts and tables, and speaker notes. The presentation update preserves the original chart workbooks.
+
+Research experiments retain their recorded October dates. 4 December is the document update date. Full RQ5 workload measurements and clean-environment reproduction remain open. Institutional approval is not asserted. Historical DOCX/PPTX reference files remain in the preserved local project and are not part of this GitHub upload.
 
 ## Installation and result review
 

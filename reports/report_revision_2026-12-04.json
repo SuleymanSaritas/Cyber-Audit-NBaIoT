@@ -1,0 +1,33 @@
+{
+  "source_sha256": "307c49fa452ecb76e9ba55bb3f20b689ad833bf0df529a8c4fc12c12615bf8c1",
+  "candidate_sha256": "c8ffea9fc72d6a4068d83855be05f49390890e2cef293d547733ff7bafaadabe",
+  "date": "2026-12-04",
+  "paragraphs_updated": [
+    5,
+    10,
+    11,
+    14,
+    24,
+    30,
+    31,
+    35,
+    36,
+    111,
+    174,
+    176,
+    184,
+    220,
+    223,
+    227,
+    253,
+    254,
+    255,
+    257,
+    259,
+    261
+  ],
+  "sections": 4,
+  "tables": 4,
+  "experimental_result_tables_unchanged": true,
+  "render_status": "pending"
+}

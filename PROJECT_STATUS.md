@@ -16,8 +16,8 @@ The original local project contains completed core, GPU, robustness, explanation
 |---|---|
 | Full RQ5 engineering matrix | Open: 10/50/100% ingestion, equivalent CSV/Parquet queries, batch size, memory and cache-state comparisons |
 | Clean-environment reproduction | Open: historical one-device refit exists, but is not a fresh-machine replication |
-| Newly completed final report | Pending remaining work and visual validation; preserved 32-page revised proposal is not relabelled final |
-| Newly completed final presentation | Pending; preserved 16-slide English deck is a prior version |
+| Updated project report | Created as `deliverables/2026-12-04/PROJECT_REPORT_2026-12-04.docx`; factual and structural checks complete, Word page layout/TOC visual verification still open |
+| Updated project presentation | Updated 16-slide English deck, with original charts/workbooks preserved and all rendered slides reviewed; native PowerPoint execution not repeated |
 | Independent unused normal target | Future external-validation extension; no new blind claim from already observed captures |
 | Advisor/ethics/programme approval | Unconfirmed; not inferred from technical completion |
 
@@ -25,4 +25,10 @@ The original local project contains completed core, GPU, robustness, explanation
 
 The installed project Python 3.11 launcher could not start in this session. WSL returned E_ACCESSDENIED. Word COM rendering returned E_ACCESSDENIED. The bundled Python 3.12 can perform the independent NumPy/standard-library audit, but lacks the project's compiled ML/Parquet stack. Local download attempts returned DNS failures. No security settings were changed to work around these limits.
 
-Next scientific step: run the registered RQ5 matrix and controlled reproduction in a working authorised environment, then regenerate and visually verify the final DOCX and PPTX. Do not repeat the full core or retune test thresholds merely to produce a new report.
+## Delivery continuation
+
+Code, configurations, evidence summaries and figures are uploaded to the private `SuleymanSaritas/Cyber-Audit-NBaIoT` repository on `delivery/2026-12-04`. The default branch was not changed. Historical proposal and reference-document binaries were excluded from the upload. The dated report and presentation state the uncompleted objectives explicitly.
+
+The presentation's initial export lost workbook relationships. The release preserves the original chart and workbook bytes, with two updated slide texts and their speaker notes. Its cover image was compressed as JPEG at unchanged dimensions for reliable transfer. All slides were rendered again; slides 2–16 match the reviewed renders exactly, and the compressed cover was visually rechecked. Document and presentation checks are recorded in `reports/delivery_validation_2026-12-04.json` and `reports/presentation_validation_2026-12-04.json`.
+
+Next scientific step: run the registered RQ5 matrix and controlled reproduction in a working authorised environment. Before formal submission, render the revised DOCX in Word, update its fields and check every page. Do not repeat the full core or retune test thresholds merely to produce a new report.
