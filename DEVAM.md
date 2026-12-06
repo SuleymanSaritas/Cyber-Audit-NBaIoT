@@ -15,3 +15,7 @@ Güncel Word ve PDF sürümleri `deliverables/2026-12-07/` içinde. RQ5, bu rapo
 `pytest` sekiz testi, `python -m unittest discover -s tests -p test_portable_paths.py` iki yol testini geçti. Çalıştırma ortamı Python 3.12.16 idi. PDF'de ön bölüm ve ana metin sayfa geçişleri, Word'de tablo ve şekil numaraları ve iki özetteki sayfa toplamı kontrol edildi. Tarihsel veri, model ve deney çıktıları korunmuştur.
 
 Teslimden önce danışmanla kapak sırası, varsa özgeçmiş ve ana metin uzunluğu şartı, onay formu ve imza usulü teyit edilmeli.
+
+## 7 Aralık 2026 — v3 teslim kopyası
+
+Kapak sırası ve onay sayfası düzeltildi. Başlıklar, seri virgüller ve ekler gözden geçirildi. Word dosyasından alınan PDF 32 sayfadır (ix + 22 ve dış kapak). Önceki sürümle karşılaştırmada iki özet, beş tablonun içeriği, 15 kaynak ve dizinlerdeki sayfa numaraları eşleşti. `pytest` sekiz testi, `python -m unittest discover -s tests -p test_portable_paths.py` iki yol testini geçti. Sonraki adım, teslim için imza ve tarih alanlarını yetkili kişilerle tamamlamaktır.

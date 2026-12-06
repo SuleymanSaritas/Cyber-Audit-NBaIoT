@@ -22,7 +22,7 @@ The primary Random Forest device-macro AP is 0.9999937054, attack recall 99.9658
 
 ## Reports and presentation
 
-The current BAU manuscript is available as [editable Word](deliverables/2026-12-07/BAU_Project_Report_Suleyman_Saritas_v2.docx) and [PDF](deliverables/2026-12-07/BAU_Project_Report_Suleyman_Saritas_v2.pdf). The revised RQ5 covers the observed CPU and GPU fitting times and the recall and false-positive rates at GPU training budgets of 25,000 and 100,000 rows. This is a retrospective scope change. The original protocol and results are preserved.
+The current BAU manuscript is available as [editable Word](deliverables/2026-12-07/BAU_Project_Report_Suleyman_Saritas_v3.docx) and [PDF](deliverables/2026-12-07/BAU_Project_Report_Suleyman_Saritas_v3.pdf). The revised RQ5 covers the observed CPU and GPU fitting times and the recall and false-positive rates at GPU training budgets of 25,000 and 100,000 rows. This is a retrospective scope change. The original protocol and results are preserved.
 
 The [December 4 report](deliverables/2026-12-04/PROJECT_REPORT_2026-12-04.docx) and [presentation](deliverables/2026-12-04/IOT_INTRUSION_DETECTION_PRESENTATION_2026-12-04.pptx) remain available.
 
